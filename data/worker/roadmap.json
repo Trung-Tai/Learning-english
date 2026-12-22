@@ -1,0 +1,102 @@
+{
+  "track": "worker_fast_track",
+  "title": "Tiếng Anh Cấp Tốc Cho Người Đi Làm (3 - 5 Tháng)",
+  "targetAudience": "Người mất gốc cần nghe - nói - đọc hiểu cơ bản để dùng ngay trong công việc",
+  "targetLevel": "A1 -> B1 (thực dụng công sở)",
+  "dailyStudyMinutes": 20,
+  "stages": [
+    {
+      "stage": 1,
+      "name": "Chặng 1: Phá băng & Câu đơn (Tuần 1 - 3)",
+      "goal": "Đọc đúng IPA cơ bản, ghép được câu đơn S + V + O, hỏi đáp thông tin cá nhân và công việc cơ bản.",
+      "units": [
+        {
+          "id": "worker-u01",
+          "title": "Giới thiệu bản thân & Công việc hàng ngày",
+          "level": "A1",
+          "vocabCount": 12,
+          "grammar": "Hiện tại đơn vs Hiện tại tiếp diễn (công sở)",
+          "speakingFocus": "Chào hỏi đầu ngày & báo tiến độ ngắn",
+          "dataFile": "data/worker/unit-01-daily-work.json"
+        },
+        {
+          "id": "worker-u02",
+          "title": "Giờ giấc, Lịch họp & Deadline",
+          "level": "A1",
+          "vocabCount": 15,
+          "grammar": "Giới từ thời gian (at/on/in) & Câu hỏi Wh-",
+          "speakingFocus": "Hỏi lịch họp và xác nhận giờ hẹn"
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "Chặng 2: 5 Thì Sinh Tồn Nơi Công Sở (Tuần 4 - 8)",
+      "goal": "Nắm chắc 5 thì dùng nhiều nhất khi đi làm: Hiện tại đơn, Hiện tại tiếp diễn, Quá khứ đơn, Tương lai, Hiện tại hoàn thành.",
+      "units": [
+        {
+          "id": "worker-u03",
+          "title": "Báo cáo việc đã làm hôm qua",
+          "level": "A2",
+          "vocabCount": 15,
+          "grammar": "Quá khứ đơn (V2/ed) & Bẫy didn't + V-nguyên",
+          "speakingFocus": "Kể lại sự cố hoặc công việc đã xử lý"
+        },
+        {
+          "id": "worker-u04",
+          "title": "Kế hoạch tuần tới & Đề xuất nhanh",
+          "level": "A2",
+          "vocabCount": 15,
+          "grammar": "Will vs Be going to (kế hoạch có sẵn vs quyết định ngay)",
+          "speakingFocus": "Hứa xử lý việc và đặt lịch tiếp theo"
+        },
+        {
+          "id": "worker-u05",
+          "title": "Việc đã xong chưa? (Báo cáo kết quả)",
+          "level": "A2",
+          "vocabCount": 15,
+          "grammar": "Hiện tại hoàn thành (already, yet, just) vs Quá khứ đơn",
+          "speakingFocus": "Xác nhận đã gửi file, hoàn thành task"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "Chặng 3: Giao Tiếp Công Việc Thực Chiến (Tuần 9 - 14)",
+      "goal": "Biết nhờ vả lịch sự, xin nghỉ phép, họp ngắn (Daily standup) và viết tin nhắn/email ngắn.",
+      "units": [
+        {
+          "id": "worker-u06",
+          "title": "Nhờ hỗ trợ & Xin phép lịch sự",
+          "level": "A2+",
+          "vocabCount": 15,
+          "grammar": "Động từ khuyết thiếu (Can, Could, Would you mind, Have to)",
+          "speakingFocus": "Nhờ đồng nghiệp check file, xin nghỉ phép"
+        },
+        {
+          "id": "worker-u07",
+          "title": "Họp nhóm & Xử lý vấn đề (Troubleshooting)",
+          "level": "B1",
+          "vocabCount": 15,
+          "grammar": "Câu điều kiện loại 1 & Câu bị động cơ bản trong quy trình",
+          "speakingFocus": "Nêu vấn đề, đề xuất giải pháp ngắn"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "Chặng 4: Phản Xạ & Phỏng Vấn (Tuần 15 - 20)",
+      "goal": "Nói liền mạch 1-2 phút có từ nối, trả lời câu hỏi phỏng vấn và trao đổi tự nhiên.",
+      "units": [
+        {
+          "id": "worker-u08",
+          "title": "Trình bày ý kiến & Trả lời phỏng vấn cơ bản",
+          "level": "B1",
+          "vocabCount": 15,
+          "grammar": "Liên từ nối ý (because, so, however, although) & Mệnh đề quan hệ",
+          "speakingFocus": "Giới thiệu kinh nghiệm, điểm mạnh và xử lý tình huống"
+        }
+      ]
+    }
+  ]
+}

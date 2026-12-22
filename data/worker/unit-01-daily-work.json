@@ -1,0 +1,498 @@
+{
+  "unitId": "worker-u01",
+  "track": "worker_fast_track",
+  "stage": 1,
+  "level": "A1-A2",
+  "title": "Công việc hàng ngày & Báo cáo tiến độ",
+  "estimatedMinutes": 20,
+  "learningGoal": "Nắm 12 từ công sở dùng mỗi ngày, phân biệt khi nào dùng Hiện tại đơn vs Hiện tại tiếp diễn lúc đi làm, và nói được 2 đoạn hội thoại báo cáo ngắn.",
+  "vocabulary": [
+    {
+      "id": "w-task",
+      "word": "task",
+      "ipa": "/tæsk/",
+      "pos": "noun",
+      "level": "A1",
+      "meaningVi": "nhiệm vụ, đầu việc",
+      "collocations": ["assign a task", "finish a task", "daily tasks"],
+      "exampleEn": "I have three main tasks to finish today.",
+      "exampleVi": "Hôm nay tôi có ba đầu việc chính cần hoàn thành.",
+      "audioFile": "audio/worker/u01/task.mp3"
+    },
+    {
+      "id": "w-deadline",
+      "word": "deadline",
+      "ipa": "/ˈded.laɪn/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "hạn chót nộp việc",
+      "collocations": ["meet a deadline", "miss a deadline", "extend the deadline"],
+      "exampleEn": "The deadline for this report is 5 PM Friday.",
+      "exampleVi": "Hạn chót cho báo cáo này là 5 giờ chiều thứ Sáu.",
+      "audioFile": "audio/worker/u01/deadline.mp3"
+    },
+    {
+      "id": "w-schedule",
+      "word": "schedule",
+      "ipa": "/ˈskedʒ.uːl/",
+      "pos": "noun / verb",
+      "level": "A2",
+      "meaningVi": "lịch trình; lên lịch",
+      "collocations": ["on schedule", "behind schedule", "schedule a meeting"],
+      "exampleEn": "Let's schedule a quick call at 2 PM.",
+      "exampleVi": "Hãy lên lịch một cuộc gọi nhanh lúc 2 giờ chiều nhé.",
+      "audioFile": "audio/worker/u01/schedule.mp3"
+    },
+    {
+      "id": "w-confirm",
+      "word": "confirm",
+      "ipa": "/kənˈfɜːrm/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "xác nhận",
+      "collocations": ["confirm the time", "confirm by email"],
+      "exampleEn": "Please confirm if you can join the meeting.",
+      "exampleVi": "Vui lòng xác nhận xem bạn có thể tham gia cuộc họp không.",
+      "audioFile": "audio/worker/u01/confirm.mp3"
+    },
+    {
+      "id": "w-update",
+      "word": "update",
+      "ipa": "/ʌpˈdeɪt/",
+      "pos": "verb / noun",
+      "level": "A2",
+      "meaningVi": "cập nhật; bản cập nhật",
+      "collocations": ["give an update", "update the file", "quick update"],
+      "exampleEn": "I am updating the sales sheet right now.",
+      "exampleVi": "Tôi đang cập nhật bảng doanh số ngay bây giờ.",
+      "audioFile": "audio/worker/u01/update.mp3"
+    },
+    {
+      "id": "w-check",
+      "word": "check",
+      "ipa": "/tʃek/",
+      "pos": "verb",
+      "level": "A1",
+      "meaningVi": "kiểm tra, xem lại",
+      "collocations": ["double-check", "check email", "let me check"],
+      "exampleEn": "I always check my emails every morning.",
+      "exampleVi": "Tôi luôn kiểm tra email vào mỗi buổi sáng.",
+      "audioFile": "audio/worker/u01/check.mp3"
+    },
+    {
+      "id": "w-reply",
+      "word": "reply",
+      "ipa": "/rɪˈplaɪ/",
+      "pos": "verb / noun",
+      "level": "A2",
+      "meaningVi": "trả lời, phản hồi",
+      "collocations": ["reply to an email", "wait for a reply"],
+      "exampleEn": "She usually replies to clients within an hour.",
+      "exampleVi": "Cô ấy thường phản hồi khách hàng trong vòng một giờ.",
+      "audioFile": "audio/worker/u01/reply.mp3"
+    },
+    {
+      "id": "w-meeting",
+      "word": "meeting",
+      "ipa": "/ˈmiː.tɪŋ/",
+      "pos": "noun",
+      "level": "A1",
+      "meaningVi": "cuộc họp",
+      "collocations": ["have a meeting", "join a meeting", "in a meeting"],
+      "exampleEn": "Sorry, my manager is in a meeting right now.",
+      "exampleVi": "Xin lỗi, quản lý của tôi hiện đang trong cuộc họp.",
+      "audioFile": "audio/worker/u01/meeting.mp3"
+    },
+    {
+      "id": "w-issue",
+      "word": "issue",
+      "ipa": "/ˈɪʃ.uː/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "vấn đề, sự cố",
+      "collocations": ["fix an issue", "technical issue", "face an issue"],
+      "exampleEn": "We are fixing a small issue with the login page.",
+      "exampleVi": "Chúng tôi đang sửa một lỗi nhỏ ở trang đăng nhập.",
+      "audioFile": "audio/worker/u01/issue.mp3"
+    },
+    {
+      "id": "w-support",
+      "word": "support",
+      "ipa": "/səˈpɔːrt/",
+      "pos": "verb / noun",
+      "level": "A2",
+      "meaningVi": "hỗ trợ",
+      "collocations": ["need support", "customer support", "support the team"],
+      "exampleEn": "Do you need any support with this task?",
+      "exampleVi": "Bạn có cần hỗ trợ gì cho đầu việc này không?",
+      "audioFile": "audio/worker/u01/support.mp3"
+    },
+    {
+      "id": "w-on-track",
+      "word": "on track",
+      "ipa": "/ɒn træk/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "đúng tiến độ",
+      "collocations": ["stay on track", "be on track"],
+      "exampleEn": "Everything is on track for the launch.",
+      "exampleVi": "Mọi thứ đều đang đúng tiến độ cho buổi ra mắt.",
+      "audioFile": "audio/worker/u01/on-track.mp3"
+    },
+    {
+      "id": "w-in-progress",
+      "word": "in progress",
+      "ipa": "/ɪn ˈprəʊ.ɡres/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "đang tiến hành (chưa xong)",
+      "collocations": ["work in progress", "currently in progress"],
+      "exampleEn": "The design is still in progress.",
+      "exampleVi": "Bản thiết kế vẫn đang được tiến hành.",
+      "audioFile": "audio/worker/u01/in-progress.mp3"
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv-01",
+      "type": "matching",
+      "instruction": "Ghép động từ bên trái với danh từ bên phải để thành cụm nói tự nhiên khi đi làm:",
+      "pairs": [
+        { "left": "meet", "right": "a deadline", "meaningVi": "kịp hạn chót", "exampleEn": "We must meet the Friday deadline." },
+        { "left": "fix", "right": "an issue", "meaningVi": "xử lý, sửa một sự cố", "exampleEn": "IT is helping us fix the issue." },
+        { "left": "give", "right": "an update", "meaningVi": "báo cáo tình hình mới", "exampleEn": "Can you give me a quick update?" },
+        { "left": "check", "right": "emails", "meaningVi": "kiểm tra email", "exampleEn": "I check my emails at 8:30 AM." },
+        { "left": "need", "right": "support", "meaningVi": "cần sự hỗ trợ", "exampleEn": "Let me know if you need support." }
+      ]
+    },
+    {
+      "id": "wv-02",
+      "type": "context_fill",
+      "question": "Sorry, my manager cannot talk right now. She is in a ______.",
+      "options": ["deadline", "meeting", "task", "reply"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Sorry, my manager cannot talk right now. She is in a meeting.",
+      "sentenceVi": "Xin lỗi, quản lý của tôi không thể nói chuyện lúc này. Chị ấy đang trong cuộc họp.",
+      "explanationVi": "Cụm cố định 'in a meeting' = đang trong cuộc họp.",
+      "whyWrong": {
+        "0": "'deadline' là hạn chót, không dùng 'in a deadline'.",
+        "2": "'task' là đầu việc, không nói 'in a task' khi báo đang bận họp.",
+        "3": "'reply' là câu trả lời/phản hồi, không hợp nghĩa."
+      }
+    },
+    {
+      "id": "wv-03",
+      "type": "context_fill",
+      "question": "Please ______ by email if you can join the call tomorrow.",
+      "options": ["confirm", "issue", "support", "on track"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Please confirm by email if you can join the call tomorrow.",
+      "sentenceVi": "Vui lòng xác nhận qua email xem bạn có thể tham gia cuộc gọi ngày mai không.",
+      "explanationVi": "'confirm' = xác nhận; sau 'Please' cần một động từ nguyên mẫu.",
+      "whyWrong": {
+        "1": "'issue' là danh từ (vấn đề), không đứng sau 'Please' ở đây.",
+        "2": "'support' là hỗ trợ, không khớp với nghĩa 'nếu bạn có thể tham gia'.",
+        "3": "'on track' là cụm giới từ/tính từ (đúng tiến độ), không phải động từ."
+      }
+    },
+    {
+      "id": "wv-04",
+      "type": "context_fill",
+      "question": "The report is not finished yet; it is still ______.",
+      "options": ["on track", "in progress", "schedule", "check"],
+      "answerIndex": 1,
+      "sentenceCompleted": "The report is not finished yet; it is still in progress.",
+      "sentenceVi": "Báo cáo vẫn chưa xong; nó vẫn đang được tiến hành.",
+      "explanationVi": "Câu trước nói 'not finished yet' (chưa xong) -> vế sau dùng 'in progress' (đang tiến hành).",
+      "whyWrong": {
+        "0": "'on track' nghĩa là đúng tiến độ (không nhấn mạnh ý chưa hoàn thành).",
+        "2": "'schedule' đứng một mình không dùng sau 'is still' theo nghĩa đang tiến hành.",
+        "3": "'check' là động từ (kiểm tra), sai ngữ pháp và nghĩa."
+      }
+    },
+    {
+      "id": "wv-05",
+      "type": "context_fill",
+      "question": "Don't worry, everything is ______ for the product launch.",
+      "options": ["in progress", "on track", "reply", "issue"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Don't worry, everything is on track for the product launch.",
+      "sentenceVi": "Đừng lo, mọi thứ đều đang đúng tiến độ cho buổi ra mắt sản phẩm.",
+      "explanationVi": "Có 'Don't worry' (Đừng lo) -> trấn an rằng mọi việc đang 'on track' (đúng tiến độ).",
+      "whyWrong": {
+        "0": "'in progress' chỉ nói đang làm dở, chưa mang nghĩa trấn an đúng kế hoạch bằng 'on track'.",
+        "2": "'reply' (trả lời) không hợp nghĩa.",
+        "3": "'issue' (sự cố) trái nghĩa với câu trấn an 'Don't worry'."
+      }
+    },
+    {
+      "id": "wv-06",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'hạn chót nộp việc'",
+      "hintFirstLetter": "d_______",
+      "answer": "deadline",
+      "acceptVariants": ["deadline"],
+      "sentenceCompleted": "The deadline for this report is 5 PM Friday.",
+      "sentenceVi": "Hạn chót cho báo cáo này là 5 giờ chiều thứ Sáu.",
+      "explanationVi": "deadline (/ˈded.laɪn/) = hạn chót. Hay đi cùng động từ: meet a deadline (kịp hạn), miss a deadline (trễ hạn)."
+    },
+    {
+      "id": "wv-07",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'cập nhật (dữ liệu/tình hình)'",
+      "hintFirstLetter": "u_____",
+      "answer": "update",
+      "acceptVariants": ["update"],
+      "sentenceCompleted": "I am updating the sales sheet right now.",
+      "sentenceVi": "Tôi đang cập nhật bảng doanh số ngay bây giờ.",
+      "explanationVi": "update (/ʌpˈdeɪt/) vừa là động từ (cập nhật), vừa là danh từ (bản cập nhật)."
+    }
+  ],
+  "grammar": {
+    "id": "g-present-simple-vs-continuous",
+    "title": "Hiện tại đơn vs Hiện tại tiếp diễn (Trong công việc)",
+    "summary": "Hiện tại đơn dùng cho việc lặp lại mỗi ngày và trách nhiệm công việc; Hiện tại tiếp diễn dùng cho việc đang làm ngay lúc nói hoặc dự án đang chạy tuần/tháng này.",
+    "tenses": [
+      {
+        "name": "Hiện tại đơn (Present Simple)",
+        "formulas": {
+          "positive": "S + V(s/es)  |  S + am/is/are + ...",
+          "negative": "S + do/does + not + V-nguyên  |  S + am/is/are + not + ...",
+          "question": "Do/Does + S + V-nguyên?  |  Am/Is/Are + S + ...?"
+        },
+        "signals": ["every day", "usually", "often", "always", "on Mondays"],
+        "whenToUse": [
+          {
+            "situation": "Nói về vai trò, nhiệm vụ cố định ở công ty",
+            "en": "I work in the marketing team. I manage our Facebook page.",
+            "vi": "Tôi làm ở team marketing. Tôi phụ trách trang Facebook của công ty."
+          },
+          {
+            "situation": "Thói quen, lịch trình lặp đi lặp lại",
+            "en": "We have a quick meeting every Monday at 9 AM.",
+            "vi": "Chúng tôi họp nhanh vào mỗi sáng thứ Hai lúc 9 giờ."
+          }
+        ]
+      },
+      {
+        "name": "Hiện tại tiếp diễn (Present Continuous)",
+        "formulas": {
+          "positive": "S + am/is/are + V-ing",
+          "negative": "S + am/is/are + not + V-ing",
+          "question": "Am/Is/Are + S + V-ing?"
+        },
+        "signals": ["now", "right now", "at the moment", "today", "this week"],
+        "whenToUse": [
+          {
+            "situation": "Việc đang làm ngay lúc sếp/đồng nghiệp hỏi",
+            "en": "I am checking the client's email right now.",
+            "vi": "Ngay lúc này tôi đang kiểm tra email của khách hàng."
+          },
+          {
+            "situation": "Dự án hoặc việc tạm thời đang xử lý tuần/tháng này",
+            "en": "This week, we are preparing for a big client presentation.",
+            "vi": "Tuần này chúng tôi đang chuẩn bị cho buổi thuyết trình với khách hàng lớn."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG chia V-ing với động từ chỉ trạng thái / nhận thức (Stative Verbs)",
+        "verbs": ["know", "need", "want", "understand", "like", "have (sở hữu)"],
+        "explanation": "Dù nói về ngay lúc này, các động từ này vẫn chia Hiện tại đơn.",
+        "wrong": "I am needing your help right now.",
+        "right": "I need your help right now."
+      },
+      {
+        "rule": "KHÔNG dùng Hiện tại đơn khi muốn báo việc mình đang làm ngay lúc nói",
+        "explanation": "Nếu sếp hỏi 'Em đang làm gì thế?', phải dùng V-ing thay vì động từ nguyên mẫu.",
+        "wrong": "I update the file now.",
+        "right": "I am updating the file now."
+      },
+      {
+        "rule": "KHÔNG quên 'to be' (am/is/are) trước V-ing hoặc quên 's/es' với He/She/It",
+        "explanation": "Lỗi phổ biến nhất của người mất gốc khi nói nhanh.",
+        "wrong": "She working on the report. / He check email every day.",
+        "right": "She is working on the report. / He checks email every day."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg-01",
+        "type": "multiple_choice",
+        "question": "My team ______ a weekly meeting every Friday afternoon.",
+        "options": ["has", "is having", "have", "having"],
+        "answerIndex": 0,
+        "sentenceCompleted": "My team has a weekly meeting every Friday afternoon.",
+        "sentenceVi": "Nhóm của tôi có một cuộc họp hàng tuần vào mỗi chiều thứ Sáu.",
+        "explanationVi": "Có dấu hiệu 'every Friday afternoon' (lặp lại hàng tuần) -> dùng Hiện tại đơn. 'My team' là một tập thể (số ít) -> chia 'has'.",
+        "whyWrong": {
+          "1": "'is having' là Hiện tại tiếp diễn (đang diễn ra ngay lúc này), không dùng cho lịch lặp lại 'every Friday'.",
+          "2": "'have' dùng cho số nhiều (we/they), còn 'My team' chia số ít.",
+          "3": "'having' đứng một mình thiếu 'is/are'."
+        }
+      },
+      {
+        "id": "wg-02",
+        "type": "multiple_choice",
+        "question": "Hold on, I ______ the updated file to you right now.",
+        "options": ["send", "sends", "am sending", "am send"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Hold on, I am sending the updated file to you right now.",
+        "sentenceVi": "Chờ chút nhé, tôi đang gửi file đã cập nhật cho bạn ngay đây.",
+        "explanationVi": "Có 'Hold on' (chờ chút) và 'right now' (ngay lúc nói) -> dùng Hiện tại tiếp diễn 'am sending'.",
+        "whyWrong": {
+          "0": "'send' là Hiện tại đơn (chỉ thói quen), không diễn tả việc đang làm ngay lúc này.",
+          "1": "'sends' sai cả thì lẫn ngôi (chủ ngữ 'I' không thêm 's').",
+          "3": "'am send' sai công thức! Sau 'am/is/are' động từ hành động phải thêm '-ing' -> 'am sending'."
+        }
+      },
+      {
+        "id": "wg-03",
+        "type": "multiple_choice",
+        "question": "Sorry, I ______ more time to finish this task today.",
+        "options": ["am needing", "need", "needs", "needing"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Sorry, I need more time to finish this task today.",
+        "sentenceVi": "Xin lỗi, hôm nay tôi cần thêm thời gian để hoàn thành đầu việc này.",
+        "explanationVi": "'need' là động từ chỉ nhu cầu/trạng thái nên KHÔNG chia tiếp diễn (-ing), chủ ngữ 'I' -> chọn 'need'.",
+        "whyWrong": {
+          "0": "'am needing' sai vì 'need' là động từ trạng thái (stative verb), không dùng V-ing.",
+          "2": "'needs' chỉ dùng cho He/She/It, không dùng cho 'I'.",
+          "3": "'needing' đứng một mình thiếu trợ động từ và sai quy tắc động từ trạng thái."
+        }
+      },
+      {
+        "id": "wg-04",
+        "type": "multiple_choice",
+        "question": "Where is Nam? — He ______ a client on the phone at the moment.",
+        "options": ["calls", "is calling", "call", "calling"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Where is Nam? — He is calling a client on the phone at the moment.",
+        "sentenceVi": "Nam đâu rồi? — Lúc này anh ấy đang gọi điện cho một khách hàng.",
+        "explanationVi": "'at the moment' diễn tả việc đang xảy ra ngay lúc hỏi -> dùng Hiện tại tiếp diễn 'is calling'.",
+        "whyWrong": {
+          "0": "'calls' chỉ thói quen hàng ngày, không trả lời cho câu hỏi 'Nam đang ở đâu/làm gì lúc này'.",
+          "2": "'call' vừa sai thì, vừa thiếu 's' cho ngôi 'He'.",
+          "3": "'calling' bị thiếu động từ to be 'is' ở phía trước."
+        }
+      },
+      {
+        "id": "wg-05",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp để nhắn cho đồng nghiệp:",
+        "options": [
+          "I am understand the issue now.",
+          "I understand the issue now.",
+          "I understanding the issue now.",
+          "I understands the issue now."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "I understand the issue now.",
+        "sentenceVi": "Bây giờ tôi đã hiểu vấn đề rồi.",
+        "explanationVi": "'understand' là động từ nhận thức nên luôn chia Hiện tại đơn, kể cả khi có 'now'.",
+        "whyWrong": {
+          "0": "Sai vì ghép 'am' với động từ nguyên mẫu 'understand'.",
+          "2": "Sai vì 'understand' không chia V-ing và câu cũng thiếu 'am'.",
+          "3": "Sai vì chủ ngữ 'I' không thêm 's' vào động từ."
+        }
+      },
+      {
+        "id": "wg-06",
+        "type": "word_order",
+        "instruction": "Sắp xếp các từ sau thành câu báo tiến độ hoàn chỉnh:",
+        "scrambledWords": ["updating", "I", "right now.", "am", "the schedule"],
+        "answerSentence": "I am updating the schedule right now.",
+        "sentenceCompleted": "I am updating the schedule right now.",
+        "sentenceVi": "Ngay lúc này tôi đang cập nhật lịch trình.",
+        "explanationVi": "Trật tự câu khẳng định Hiện tại tiếp diễn: Chủ ngữ (I) + to be (am) + V-ing (updating) + Tân ngữ (the schedule) + Thời gian (right now)."
+      },
+      {
+        "id": "wg-07",
+        "type": "word_order",
+        "instruction": "Sắp xếp các từ sau thành câu hỏi đồng nghiệp:",
+        "scrambledWords": ["need", "Do", "with this task?", "any support", "you"],
+        "answerSentence": "Do you need any support with this task?",
+        "sentenceCompleted": "Do you need any support with this task?",
+        "sentenceVi": "Bạn có cần hỗ trợ gì cho đầu việc này không?",
+        "explanationVi": "Câu hỏi Hiện tại đơn với động từ thường: Do + Chủ ngữ (you) + V-nguyên (need) + Tân ngữ (any support) + Cụm bổ sung (with this task)?"
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk-01",
+        "title": "Hội thoại 1: Báo cáo tiến độ buổi sáng (Daily Check-in)",
+        "context": "Quản lý hỏi thăm công việc đầu ngày của bạn.",
+        "turns": [
+          {
+            "speaker": "Manager",
+            "en": "Morning! How is the weekly report going?",
+            "vi": "Chào buổi sáng! Báo cáo tuần tiến triển sao rồi?",
+            "pronunciationTip": "Nhấn mạnh từ 'Morning' và 'report'; nối nhẹ 'How is' -> /haʊ.ɪz/."
+          },
+          {
+            "speaker": "You",
+            "en": "Morning! It is still in progress. I am checking the final numbers now.",
+            "vi": "Chào anh/chị! Báo cáo vẫn đang làm ạ. Em đang kiểm tra lại số liệu cuối cùng đây.",
+            "pronunciationTip": "Tách rõ 2 nhịp: 'in PRO-gress' và 'CHECK-ing the FI-nal NUM-bers'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "Got it. Can you meet the 3 PM deadline?",
+            "vi": "Ok hiểu rồi. Em kịp hạn chót 3 giờ chiều không?",
+            "pronunciationTip": "Nhấn '3 PM' và 'DEAD-line'; lên giọng nhẹ ở cuối câu hỏi Yes/No."
+          },
+          {
+            "speaker": "You",
+            "en": "Yes, everything is on track. I will send it before 3 PM.",
+            "vi": "Dạ kịp ạ, mọi thứ vẫn đúng tiến độ. Em sẽ gửi trước 3 giờ chiều.",
+            "pronunciationTip": "Đọc liền cụm 'on TRACK' và 'be-FORE 3 PM'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Đóng vai nhân viên: Hãy tự nói 2 câu trả lời bằng tiếng Anh khi sếp hỏi bạn đang làm gì và có kịp deadline không.",
+          "suggestedPattern": "It is still in progress. I am [V-ing]... Yes, everything is on track."
+        }
+      },
+      {
+        "id": "spk-02",
+        "title": "Hội thoại 2: Báo sự cố nhỏ & Nhờ hỗ trợ",
+        "context": "Bạn gặp lỗi hệ thống và nhờ đồng nghiệp IT/Team hỗ trợ.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "Hi Linh, do you have a minute? I need some support.",
+            "vi": "Chào Linh, bạn có rảnh một phút không? Mình cần nhờ hỗ trợ chút.",
+            "pronunciationTip": "Giọng thân thiện, ngắt nhẹ sau 'minute'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "Sure. What issue are you facing?",
+            "vi": "Được chứ. Bạn đang gặp vấn đề gì thế?",
+            "pronunciationTip": "'issue' đọc /ˈɪʃ.uː/, không đọc là 'i-su'."
+          },
+          {
+            "speaker": "You",
+            "en": "I cannot open the shared schedule. Can you check it for me?",
+            "vi": "Mình không mở được file lịch chung. Bạn kiểm tra giúp mình với được không?",
+            "pronunciationTip": "Nhấn 'CAN-not OPEN' và 'CHECK it'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "Let me check right now. I will confirm with you in five minutes.",
+            "vi": "Để mình kiểm tra ngay. Mình sẽ xác nhận lại với bạn trong 5 phút nhé.",
+            "pronunciationTip": "Cụm 'Let me' nói tự nhiên, nhấn vào 'CHECK' và 'con-FIRM'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự luyện nói: Hỏi nhờ một đồng nghiệp kiểm tra giúp email hoặc file báo cáo.",
+          "suggestedPattern": "Hi [Name], do you have a minute? I need some support. Can you check [something] for me?"
+        }
+      }
+    ]
+  }
+}

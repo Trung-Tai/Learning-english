@@ -1,0 +1,407 @@
+{
+  "unitId": "thpt-lv3-u01",
+  "track": "thpt_8plus",
+  "level": 3,
+  "targetScore": "8.0 - 8.5+",
+  "cefr": "B1+ - B2",
+  "title": "Sống Xanh & Trí Tuệ Nhân Tạo (Chủ đề trọng tâm Lớp 12)",
+  "vocabulary": [
+    {
+      "id": "thpt-adopt",
+      "word": "adopt",
+      "ipa": "/əˈdɒpt/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "áp dụng, thực hiện theo (lối sống, công nghệ)",
+      "wordFamily": ["adoption (n)", "adoptive (adj)"],
+      "collocations": ["adopt a green lifestyle", "adopt new technology"],
+      "exampleEn": "Many companies are adopting AI tools to reduce energy waste.",
+      "exampleVi": "Nhiều công ty đang áp dụng công cụ AI để giảm lãng phí năng lượng."
+    },
+    {
+      "id": "thpt-sustainable",
+      "word": "sustainable",
+      "ipa": "/səˈsteɪ.nə.bəl/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "bền vững (không gây hại lâu dài cho môi trường)",
+      "wordFamily": ["sustain (v)", "sustainability (n)", "sustainably (adv)"],
+      "collocations": ["sustainable development", "sustainable energy"],
+      "exampleEn": "Solar power is a sustainable alternative to fossil fuels.",
+      "exampleVi": "Năng lượng mặt trời là một lựa chọn thay thế bền vững cho nhiên liệu hóa thạch."
+    },
+    {
+      "id": "thpt-carbon-footprint",
+      "word": "carbon footprint",
+      "ipa": "/ˌkɑː.bən ˈfʊt.prɪnt/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "lượng khí thải các-bon thải ra môi trường",
+      "collocations": ["reduce one's carbon footprint", "measure carbon footprint"],
+      "exampleEn": "Using public transport helps reduce your carbon footprint.",
+      "exampleVi": "Sử dụng phương tiện công cộng giúp giảm lượng khí thải các-bon của bạn."
+    },
+    {
+      "id": "thpt-cut-down-on",
+      "word": "cut down on",
+      "ipa": "/kʌt daʊn ɒn/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "cắt giảm",
+      "collocations": ["cut down on plastic", "cut down on energy use"],
+      "exampleEn": "Students are encouraged to cut down on single-use plastic.",
+      "exampleVi": "Học sinh được khuyến khích cắt giảm nhựa dùng một lần."
+    },
+    {
+      "id": "thpt-integrate",
+      "word": "integrate",
+      "ipa": "/ˈɪn.tɪ.ɡreɪt/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "tích hợp, hòa nhập",
+      "wordFamily": ["integration (n)", "integrated (adj)"],
+      "collocations": ["integrate A into B"],
+      "exampleEn": "Schools are integrating AI assistants into daily lessons.",
+      "exampleVi": "Các trường học đang tích hợp trợ lý AI vào các bài học hàng ngày."
+    },
+    {
+      "id": "thpt-reliable",
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪ.ə.bəl/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "đáng tin cậy",
+      "wordFamily": ["rely (v)", "reliability (n)", "reliably (adv)"],
+      "collocations": ["a reliable source of information"],
+      "exampleEn": "Always verify facts from a reliable source before sharing.",
+      "exampleVi": "Luôn kiểm chứng thông tin từ một nguồn đáng tin cậy trước khi chia sẻ."
+    },
+    {
+      "id": "thpt-carry-out",
+      "word": "carry out",
+      "ipa": "/ˈkær.i aʊt/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "tiến hành, thực hiện (nghiên cứu, chiến dịch)",
+      "collocations": ["carry out a survey", "carry out a campaign"],
+      "exampleEn": "Researchers carried out a study on smart grids.",
+      "exampleVi": "Các nhà nghiên cứu đã tiến hành một nghiên cứu về lưới điện thông minh."
+    },
+    {
+      "id": "thpt-pose-a-threat",
+      "word": "pose a threat to",
+      "ipa": "/pəʊz ə θret tuː/",
+      "pos": "collocation",
+      "level": "B2",
+      "meaningVi": "gây ra mối đe dọa đối với",
+      "collocations": ["pose a serious threat to"],
+      "exampleEn": "Air pollution poses a serious threat to public health.",
+      "exampleVi": "Ô nhiễm không khí gây ra mối đe dọa nghiêm trọng đối với sức khỏe cộng đồng."
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "tv-01",
+      "type": "word_family",
+      "question": "Solar power is a ______ alternative to fossil fuels.",
+      "options": ["sustain", "sustainable", "sustainability", "sustainably"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Solar power is a sustainable alternative to fossil fuels.",
+      "sentenceVi": "Năng lượng mặt trời là một giải pháp thay thế bền vững cho nhiên liệu hóa thạch.",
+      "explanationVi": "Đứng giữa mạo từ 'a' và danh từ 'alternative' cần một tính từ (Adj) -> chọn 'sustainable'.",
+      "whyWrong": {
+        "0": "'sustain' là động từ (duy trì), không đứng bổ nghĩa trước danh từ 'alternative'.",
+        "2": "'sustainability' là danh từ (tính bền vững), không ghép thành 'a sustainability alternative'.",
+        "3": "'sustainably' là trạng từ, không bổ nghĩa cho danh từ."
+      }
+    },
+    {
+      "id": "tv-02",
+      "type": "word_family",
+      "question": "The smooth ______ of AI tools into classrooms helps teachers save time.",
+      "options": ["integrate", "integrated", "integration", "integrative"],
+      "answerIndex": 2,
+      "sentenceCompleted": "The smooth integration of AI tools into classrooms helps teachers save time.",
+      "sentenceVi": "Việc tích hợp mượt mà các công cụ AI vào lớp học giúp giáo viên tiết kiệm thời gian.",
+      "explanationVi": "Sau 'The + tính từ (smooth)' và trước giới từ 'of' cần một danh từ -> chọn 'integration'.",
+      "whyWrong": {
+        "0": "'integrate' là động từ, không đứng làm chủ ngữ sau 'The smooth'.",
+        "1": "'integrated' là tính từ/phân từ, thiếu danh từ chính cho cụm chủ ngữ.",
+        "3": "'integrative' là tính từ, không đứng một mình trước 'of' làm danh từ."
+      }
+    },
+    {
+      "id": "tv-03",
+      "type": "collocation_phrasal",
+      "question": "Students should ______ single-use plastic to protect the campus environment.",
+      "options": ["cut down on", "carry out", "put up with", "look up to"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Students should cut down on single-use plastic to protect the campus environment.",
+      "sentenceVi": "Học sinh nên cắt giảm nhựa dùng một lần để bảo vệ môi trường trường học.",
+      "explanationVi": "'cut down on' = cắt giảm (rác thải, chi phí, đường/muối...).",
+      "whyWrong": {
+        "1": "'carry out' = tiến hành (nghiên cứu, kế hoạch), không đi với nhựa dùng một lần.",
+        "2": "'put up with' = chịu đựng, không hợp nghĩa.",
+        "3": "'look up to' = kính trọng ai đó, sai nghĩa hoàn toàn."
+      }
+    },
+    {
+      "id": "tv-04",
+      "type": "collocation_phrasal",
+      "question": "Plastic waste in the ocean ______ a serious threat to marine life.",
+      "options": ["makes", "does", "poses", "takes"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Plastic waste in the ocean poses a serious threat to marine life.",
+      "sentenceVi": "Rác thải nhựa ở đại dương gây ra mối đe dọa nghiêm trọng đối với sinh vật biển.",
+      "explanationVi": "Collocation cố định mức 8+: 'pose a threat to...' = gây ra mối đe dọa đối với...",
+      "whyWrong": {
+        "0": "Không dùng 'make a threat to' trong văn viết học thuật chuẩn.",
+        "1": "'do' không kết hợp với 'threat'.",
+        "3": "'take' không đi với 'a threat to'."
+      }
+    },
+    {
+      "id": "tv-05",
+      "type": "collocation_phrasal",
+      "question": "Before sharing news online, make sure it comes from a ______ source.",
+      "options": ["reliable", "rely", "reliability", "reliably"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Before sharing news online, make sure it comes from a reliable source.",
+      "sentenceVi": "Trước khi chia sẻ tin tức lên mạng, hãy chắc chắn nó đến từ một nguồn đáng tin cậy.",
+      "explanationVi": "Trước danh từ 'source' (nguồn) cần tính từ 'reliable' (đáng tin cậy) -> collocation 'a reliable source'.",
+      "whyWrong": {
+        "1": "'rely' là động từ (dựa vào, tin cậy), luôn đi với 'on'.",
+        "2": "'reliability' là danh từ (độ tin cậy), không đứng trước danh từ 'source' ở đây.",
+        "3": "'reliably' là trạng từ, không bổ nghĩa cho danh từ 'source'."
+      }
+    }
+  ],
+  "grammar": {
+    "id": "thpt-g-reduced-relative",
+    "title": "Rút gọn Mệnh đề Quan hệ (Điểm ăn chắc trong bài Đọc điền Thông báo & Tờ rơi)",
+    "summary": "Thay thế 'who/which/that + V' bằng V-ing (chủ động), V3/ed (bị động), hoặc to-V (sau số thứ tự/so sánh nhất) để câu ngắn gọn.",
+    "whenToUse": [
+      {
+        "type": "Chủ động -> Dùng V-ing",
+        "rule": "Khi danh từ đứng trước tự thực hiện hành động.",
+        "exampleEn": "Students who participate in the club -> Students participating in the club.",
+        "exampleVi": "Những học sinh tham gia câu lạc bộ..."
+      },
+      {
+        "type": "Bị động -> Dùng V3/ed",
+        "rule": "Khi danh từ đứng trước chịu tác động của hành động.",
+        "exampleEn": "Products which are made from bamboo -> Products made from bamboo.",
+        "exampleVi": "Các sản phẩm được làm từ tre..."
+      },
+      {
+        "type": "Có the first / second / last / only / so sánh nhất -> Dùng to-V",
+        "rule": "Rút gọn sau từ chỉ thứ tự hoặc duy nhất.",
+        "exampleEn": "She was the first student to win the green award.",
+        "exampleVi": "Cô ấy là học sinh đầu tiên giành giải thưởng xanh."
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG rút gọn khi đại từ quan hệ đóng vai trò Tân ngữ mà chủ ngữ phía sau là đối tượng khác",
+        "wrong": "The report writing by Tom is clear.",
+        "right": "The report written by Tom is clear. (bị động -> V3/ed)"
+      },
+      {
+        "rule": "KHÔNG dùng V-ing nếu động từ chính đang chia bị động ngầm",
+        "explanation": "Trong bài đọc điền Thông báo/Tờ rơi, đề thường bẫy chọn giữa V-ing và V3/ed. Hãy kiểm tra xem phía sau chỗ trống có tân ngữ trực tiếp hay có giới từ 'by/from/in' không.",
+        "wrong": "Items recycling at this station must be clean.",
+        "right": "Items recycled at this station must be clean."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "tg-01",
+        "type": "reduced_relative_mcq",
+        "question": "Students ______ in the Green Club will clean the school garden this Saturday.",
+        "options": ["participate", "participating", "participated", "to participating"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Students participating in the Green Club will clean the school garden this Saturday.",
+        "sentenceVi": "Những học sinh tham gia Câu lạc bộ Xanh sẽ dọn dẹp vườn trường vào thứ Bảy này.",
+        "explanationVi": "Rút gọn mệnh đề quan hệ chủ động ('who participate' -> 'participating') vì học sinh tự thực hiện hành động tham gia, và phía sau đã có động từ chính 'will clean'.",
+        "whyWrong": {
+          "0": "'participate' là động từ chia thì; nếu chọn sẽ khiến câu có 2 động từ chính ('participate' và 'will clean') không nối với nhau.",
+          "2": "'participated' mang nghĩa bị động, trong khi học sinh chủ động tham gia.",
+          "3": "'to participating' sai cấu trúc rút gọn."
+        }
+      },
+      {
+        "id": "tg-02",
+        "type": "reduced_relative_mcq",
+        "question": "All bags ______ from recycled paper are sold at half price today.",
+        "options": ["making", "made", "make", "to make"],
+        "answerIndex": 1,
+        "sentenceCompleted": "All bags made from recycled paper are sold at half price today.",
+        "sentenceVi": "Tất cả túi được làm từ giấy tái chế đều được bán giảm nửa giá hôm nay.",
+        "explanationVi": "'bags' (túi) chịu tác động 'được làm từ...' -> rút gọn mệnh đề quan hệ bị động ('which are made' -> 'made').",
+        "whyWrong": {
+          "0": "'making' dùng cho nghĩa chủ động (túi không thể tự làm ra thứ khác).",
+          "2": "'make' không phải dạng rút gọn và làm câu bị thừa động từ chính bên cạnh 'are sold'.",
+          "3": "'to make' chỉ mục đích hoặc sau số thứ tự (the first/last...), không dùng ở đây."
+        }
+      },
+      {
+        "id": "tg-03",
+        "type": "reduced_relative_mcq",
+        "question": "Minh was the first student ______ an AI chatbot for our school library.",
+        "options": ["building", "built", "to build", "build"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Minh was the first student to build an AI chatbot for our school library.",
+        "sentenceVi": "Minh là học sinh đầu tiên xây dựng chatbot AI cho thư viện trường chúng tôi.",
+        "explanationVi": "Danh từ phía trước có cụm số thứ tự 'the first' -> rút gọn mệnh đề quan hệ bằng 'to-V' ('to build').",
+        "whyWrong": {
+          "0": "Khi có 'the first / second / last / only / so sánh nhất', chuẩn ngữ pháp thi THPT ưu tiên dùng 'to-V' thay cho 'V-ing'.",
+          "1": "'built' là bị động, nhưng Minh là người chủ động xây dựng chatbot (có tân ngữ 'an AI chatbot' phía sau).",
+          "3": "'build' nguyên mẫu đứng sau danh từ là sai ngữ pháp."
+        }
+      },
+      {
+        "id": "tg-04",
+        "type": "sentence_rewrite",
+        "question": "Chọn câu rút gọn đúng nghĩa nhất cho: 'The data which is collected by smart sensors helps save electricity.'",
+        "options": [
+          "The data collecting by smart sensors helps save electricity.",
+          "The data collected by smart sensors helps save electricity.",
+          "The data to collect by smart sensors helps save electricity.",
+          "The data is collected by smart sensors helps save electricity."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "The data collected by smart sensors helps save electricity.",
+        "sentenceVi": "Dữ liệu được thu thập bởi các cảm biến thông minh giúp tiết kiệm điện.",
+        "explanationVi": "Mệnh đề 'which is collected' ở thể bị động (có 'by smart sensors') -> lược bỏ 'which is', giữ lại V3/ed là 'collected'.",
+        "whyWrong": {
+          "0": "Sai vì dùng 'collecting' (chủ động) cho nghĩa bị động ('by smart sensors').",
+          "2": "Sai vì dùng 'to collect' khi không có dấu hiệu số thứ tự/mục đích.",
+          "3": "Sai vì bỏ 'which' nhưng giữ nguyên 'is collected', tạo ra 2 động từ chính 'is collected' và 'helps' trong cùng 1 câu đơn."
+        }
+      }
+    ]
+  },
+  "examPractice": {
+    "noticeCloze": {
+      "title": "Dạng 1: Đọc điền Thông báo (Chuẩn đề GDPT 2018)",
+      "passage": "GREEN SCHOOL WEEK ANNOUNCEMENT\nJoin our Green School Week starting next Monday! All students (1) ______ in reducing waste are invited to bring used paper and plastic bottles to the main hall. Any items (2) ______ at our recycling booth will be converted into funds for planting trees. Remember to cut (3) ______ single-use cups during the event!",
+      "questions": [
+        {
+          "number": 1,
+          "options": ["interested", "interesting", "interest", "to interest"],
+          "answerIndex": 0,
+          "sentenceCompleted": "All students interested in reducing waste are invited to bring used paper and plastic bottles to the main hall.",
+          "sentenceVi": "Tất cả học sinh quan tâm đến việc giảm rác thải được mời mang giấy đã qua sử dụng và chai nhựa đến hội trường chính.",
+          "explanationVi": "Cấu trúc rút gọn mệnh đề quan hệ bị động với cụm cố định 'be interested in' -> bỏ 'who are', giữ lại 'interested'.",
+          "whyWrong": {
+            "1": "'interesting' mang nghĩa 'gây thú vị' (chỉ tính chất sự vật), còn chỉ cảm giác quan tâm của người phải dùng 'interested in'.",
+            "2": "'interest' là danh từ/động từ nguyên thể, sai cấu trúc rút gọn trước 'in'.",
+            "3": "'to interest' không đi với giới từ 'in' theo nghĩa quan tâm."
+          }
+        },
+        {
+          "number": 2,
+          "options": ["collecting", "collected", "to collect", "collect"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Any items collected at our recycling booth will be converted into funds for planting trees.",
+          "sentenceVi": "Mọi món đồ được thu gom tại gian hàng tái chế của chúng tôi sẽ được chuyển thành quỹ trồng cây.",
+          "explanationVi": "'items' (đồ vật) được thu gom -> nghĩa bị động -> dùng phân từ quá khứ 'collected'.",
+          "whyWrong": {
+            "0": "'collecting' mang nghĩa chủ động (đồ vật không thể tự thu gom).",
+            "2": "'to collect' sai nghĩa bị động.",
+            "3": "'collect' là động từ chia thì, sẽ làm câu bị thừa động từ chính bên cạnh 'will be converted'."
+          }
+        },
+        {
+          "number": 3,
+          "options": ["up with", "down on", "out of", "off from"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Remember to cut down on single-use cups during the event!",
+          "sentenceVi": "Hãy nhớ cắt giảm ly dùng một lần trong suốt sự kiện nhé!",
+          "explanationVi": "Cụm động từ 'cut down on' = cắt giảm (rất hay xuất hiện trong chủ đề Sống xanh lớp 12).",
+          "whyWrong": {
+            "0": "Không có cụm 'cut up with' mang nghĩa cắt giảm (thường nhầm với 'put up with' = chịu đựng).",
+            "2": "'cut out of' = cắt bỏ khỏi cái gì, không dùng cho 'giảm số lượng cốc nhựa'.",
+            "3": "'cut off from' = bị cắt đứt/cô lập khỏi ai đó."
+          }
+        }
+      ]
+    },
+    "arrangement": {
+      "title": "Dạng 3: Sắp xếp đoạn văn logic (Mức 7.5 - 8.5+)",
+      "items": [
+        {
+          "id": "arr-01",
+          "instruction": "Sắp xếp các câu sau thành một đoạn văn hoàn chỉnh về AI trong học tập:",
+          "sentences": {
+            "a": "First, these smart tools can provide instant feedback on essays and pronunciation.",
+            "b": "However, students must avoid relying too heavily on them and always verify information.",
+            "c": "Artificial intelligence is transforming how high school students prepare for exams.",
+            "d": "In addition, AI apps create personalized study plans based on each learner's weak points.",
+            "e": "In short, when used responsibly, AI serves as a powerful study companion."
+          },
+          "options": [
+            "c - a - d - b - e",
+            "c - d - a - e - b",
+            "a - d - c - b - e",
+            "c - a - b - d - e"
+          ],
+          "answerIndex": 0,
+          "explanationVi": "Câu (c) mở đoạn nêu chủ đề chung -> (a) 'First' nêu lợi ích 1 -> (d) 'In addition' bổ sung lợi ích 2 -> (b) 'However' chuyển ý lưu ý mặt hạn chế -> (e) 'In short' kết luận."
+        }
+      ]
+    },
+    "readingShort": {
+      "title": "Dạng 5: Đọc hiểu chuẩn 8+ (Có đối chiếu bằng chứng)",
+      "passage": "Artificial intelligence is no longer limited to tech labs; it is now actively helping cities become greener. In several smart cities, AI-powered grids monitor electricity demand in real time and automatically balance power from solar and wind farms. By predicting peak usage hours, these systems prevent energy waste before it happens.\n\nIn the transport sector, intelligent traffic lights analyze camera data to reduce waiting times at intersections, which cuts down on fuel consumption and carbon emissions. Nevertheless, experts warn that training large AI models requires enormous amounts of electricity and cooling water. Therefore, tech firms must adopt renewable energy to ensure that AI remains a sustainable solution rather than a hidden environmental cost.",
+      "questions": [
+        {
+          "number": 1,
+          "skill": "Detail (Thông tin chi tiết)",
+          "question": "According to paragraph 1, how do AI-powered grids prevent energy waste?",
+          "options": [
+            "By turning off solar farms at night",
+            "By predicting peak usage hours and balancing power",
+            "By limiting electricity for households",
+            "By replacing all wind farms with smart meters"
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "By predicting peak usage hours, these systems prevent energy waste before it happens.",
+          "explanationVi": "Đoạn 1 nêu rõ hệ thống lưới điện AI cân bằng nguồn điện và dự đoán giờ cao điểm để ngăn lãng phí năng lượng."
+        },
+        {
+          "number": 2,
+          "skill": "Reference (Quy chiếu đại từ)",
+          "question": "The word 'it' in paragraph 1 refers to ______.",
+          "options": ["artificial intelligence", "electricity demand", "energy waste", "power"],
+          "answerIndex": 2,
+          "evidenceQuote": "By predicting peak usage hours, these systems prevent energy waste before it happens.",
+          "explanationVi": "'prevent energy waste before it happens' -> 'it' thay thế cho danh từ không đếm được đứng ngay trước là 'energy waste'."
+        },
+        {
+          "number": 3,
+          "skill": "Vocabulary in Context (Từ đồng nghĩa ngữ cảnh)",
+          "question": "The word 'enormous' in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": ["tiny", "huge", "affordable", "clean"],
+          "answerIndex": 1,
+          "evidenceQuote": "Nevertheless, experts warn that training large AI models requires enormous amounts of electricity and cooling water.",
+          "explanationVi": "Ngữ cảnh cảnh báo việc huấn luyện AI tiêu tốn lượng điện và nước làm mát 'enormous' = khổng lồ, rất lớn (= huge)."
+        },
+        {
+          "number": 4,
+          "skill": "Paraphrasing / Inference (Diễn giải ý - Câu phân loại 8+)",
+          "question": "Which of the following best summarizes the warning in paragraph 2?",
+          "options": [
+            "AI traffic lights consume more fuel than regular traffic lights.",
+            "Tech companies should stop training AI models completely.",
+            "AI can harm the environment unless it runs on clean energy.",
+            "Cooling water is no longer needed for smart city systems."
+          ],
+          "answerIndex": 2,
+          "evidenceQuote": "Therefore, tech firms must adopt renewable energy to ensure that AI remains a sustainable solution rather than a hidden environmental cost.",
+          "explanationVi": "Đoạn 2 chỉ ra AI tốn rất nhiều điện/nước, nên các hãng công nghệ phải dùng năng lượng tái tạo nếu không AI sẽ trở thành gánh nặng môi trường ngầm -> khớp đáp án C."
+        }
+      ]
+    }
+  }
+}
