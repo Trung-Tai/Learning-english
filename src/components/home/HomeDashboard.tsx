@@ -4,6 +4,7 @@ import { ArrowRight, BarChart3, Briefcase, CheckCircle2, Clock, GraduationCap, S
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { AnalyticsSummaryDto } from "@/core/interfaces/types";
+import { useApp } from "../providers/AppContext";
 
 interface WorkerUnitMeta {
   id: string;
@@ -46,15 +47,18 @@ export function HomeDashboard({
 }) {
   const [selectedTrack, setSelectedTrack] = useState<"worker" | "thpt">("worker");
   const [summary, setSummary] = useState<AnalyticsSummaryDto | null>(null);
+  const { user } = useApp();
+  const isAdmin = user?.role === "ADMIN";
 
   useEffect(() => {
-    fetch("/api/v1/analytics/summary?days=7")
+    if (!isAdmin) return;
+    fetch("/api/v1/analytics/summary?days=7", { credentials: "include" })
       .then((r) => (r.ok ? r.json() : null))
       .then((json: { data?: AnalyticsSummaryDto } | null) => {
         if (json?.data) setSummary(json.data);
       })
       .catch(() => {});
-  }, []);
+  }, [isAdmin]);
 
   const stages = (workerRoadmap.stages as WorkerStage[] | undefined) ?? [];
   const levels = (thptRoadmap.levels as ThptLevelMeta[] | undefined) ?? [];
@@ -64,7 +68,7 @@ export function HomeDashboard({
       {/* HERO SECTION */}
       <section className="brand-gradient relative overflow-hidden rounded-3xl p-6 text-white shadow-lg sm:p-10">
         <div className="relative z-10 grid items-center gap-6 lg:grid-cols-3">
-          <div className="space-y-4 lg:col-span-2">
+          <div className={`space-y-4 ${isAdmin ? "lg:col-span-2" : "lg:col-span-3"}`}>
             <div className="inline-flex items-center gap-2 rounded-full bg-[#FFF1A6] px-3.5 py-1 text-xs font-extrabold text-[#1E293B]">
               <ShieldCheck className="h-4 w-4 text-[#4682B4]" />
               Lộ trình thực chiến · Lưu tiến độ PostgreSQL · JWT &amp; OAuth 2.0
@@ -95,44 +99,46 @@ export function HomeDashboard({
             </div>
           </div>
 
-          {/* LIVE TELEMETRY MINI-PANEL */}
-          <div className="rounded-2xl border border-white/25 bg-white/10 p-5 backdrop-blur-xs">
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#FFF1A6]">
-                Thống kê hệ thống
-              </span>
-              <Link href="/analytics" className="text-xs font-semibold text-white underline hover:text-[#FFF1A6]">
-                Chi tiết →
-              </Link>
+          {/* LIVE TELEMETRY MINI-PANEL (chỉ admin) */}
+          {isAdmin && (
+            <div className="rounded-2xl border border-white/25 bg-white/10 p-5 backdrop-blur-xs">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#FFF1A6]">
+                  Thống kê hệ thống
+                </span>
+                <Link href="/analytics" className="text-xs font-semibold text-white underline hover:text-[#FFF1A6]">
+                  Chi tiết →
+                </Link>
+              </div>
+              <div className="mt-4 grid grid-cols-2 gap-3">
+                <div className="rounded-xl bg-white/15 p-3">
+                  <div className="flex items-center gap-1.5 text-[11px] text-[#E6F1FA]">
+                    <BarChart3 className="h-3.5 w-3.5 text-[#FFF1A6]" />
+                    Lượt truy cập
+                  </div>
+                  <div className="mt-1 text-2xl font-extrabold">{summary ? summary.totalVisits : "—"}</div>
+                </div>
+                <div className="rounded-xl bg-white/15 p-3">
+                  <div className="flex items-center gap-1.5 text-[11px] text-[#E6F1FA]">
+                    <Users className="h-3.5 w-3.5 text-[#FFF1A6]" />
+                    Người dùng
+                  </div>
+                  <div className="mt-1 text-2xl font-extrabold">{summary ? summary.uniqueVisitors : "—"}</div>
+                </div>
+                <div className="col-span-2 rounded-xl bg-[#FFF1A6] p-3 text-[#1E293B]">
+                  <div className="flex items-center justify-between text-xs font-bold">
+                    <span className="flex items-center gap-1.5">
+                      <Clock className="h-3.5 w-3.5 text-[#4682B4]" />
+                      Tổng thời gian học đã ghi nhận
+                    </span>
+                    <span className="text-base font-extrabold text-[#336691]">
+                      {summary ? formatStudyTime(summary.totalStudySeconds) : "Đang kết nối DB..."}
+                    </span>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div className="mt-4 grid grid-cols-2 gap-3">
-              <div className="rounded-xl bg-white/15 p-3">
-                <div className="flex items-center gap-1.5 text-[11px] text-[#E6F1FA]">
-                  <BarChart3 className="h-3.5 w-3.5 text-[#FFF1A6]" />
-                  Lượt truy cập
-                </div>
-                <div className="mt-1 text-2xl font-extrabold">{summary ? summary.totalVisits : "—"}</div>
-              </div>
-              <div className="rounded-xl bg-white/15 p-3">
-                <div className="flex items-center gap-1.5 text-[11px] text-[#E6F1FA]">
-                  <Users className="h-3.5 w-3.5 text-[#FFF1A6]" />
-                  Người dùng
-                </div>
-                <div className="mt-1 text-2xl font-extrabold">{summary ? summary.uniqueVisitors : "—"}</div>
-              </div>
-              <div className="col-span-2 rounded-xl bg-[#FFF1A6] p-3 text-[#1E293B]">
-                <div className="flex items-center justify-between text-xs font-bold">
-                  <span className="flex items-center gap-1.5">
-                    <Clock className="h-3.5 w-3.5 text-[#4682B4]" />
-                    Tổng thời gian học đã ghi nhận
-                  </span>
-                  <span className="text-base font-extrabold text-[#336691]">
-                    {summary ? formatStudyTime(summary.totalStudySeconds) : "Đang kết nối DB..."}
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
+          )}
         </div>
       </section>
 

@@ -15,11 +15,13 @@ export function Navbar() {
   const pathname = usePathname();
   const { user, sessionSeconds, logout } = useApp();
 
+  const isAdmin = user?.role === "ADMIN";
+
   const navItems = [
     { href: "/", label: "Trang chủ", icon: BookOpen },
     { href: "/learn/worker_fast_track/worker-u01", label: "Đi làm cấp tốc", icon: UserCheck },
     { href: "/learn/thpt_8plus/thpt-lv3-u01", label: "THPT 8+", icon: GraduationCap },
-    { href: "/analytics", label: "Thống kê truy cập", icon: BarChart3 },
+    ...(isAdmin ? [{ href: "/analytics", label: "Thống kê truy cập", icon: BarChart3 }] : []),
   ];
 
   return (
@@ -58,13 +60,15 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2.5">
-          <div
-            title="Thời gian học thực tế trong phiên này"
-            className="flex items-center gap-1.5 rounded-full bg-[#FFF1A6] px-3 py-1 text-xs font-bold text-[#1E293B]"
-          >
-            <Clock className="h-3.5 w-3.5 text-[#4682B4]" />
-            <span>{formatDuration(sessionSeconds)}</span>
-          </div>
+          {isAdmin && (
+            <div
+              title="Thời gian học thực tế trong phiên này"
+              className="flex items-center gap-1.5 rounded-full bg-[#FFF1A6] px-3 py-1 text-xs font-bold text-[#1E293B]"
+            >
+              <Clock className="h-3.5 w-3.5 text-[#4682B4]" />
+              <span>{formatDuration(sessionSeconds)}</span>
+            </div>
+          )}
 
           {user ? (
             <div className="flex items-center gap-2">

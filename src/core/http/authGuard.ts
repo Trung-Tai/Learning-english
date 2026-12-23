@@ -31,6 +31,14 @@ export async function requireAuth(
   return payload;
 }
 
+export async function requireAdmin(req: NextRequest): Promise<JwtPayloadData> {
+  const payload = await requireAuth(req);
+  if (payload.role !== "ADMIN") {
+    throw new ForbiddenError("Chỉ quản trị viên mới xem được nội dung này.");
+  }
+  return payload;
+}
+
 export async function optionalAuth(req: NextRequest): Promise<JwtPayloadData | null> {
   const token = extractAccessToken(req);
   if (!token) return null;

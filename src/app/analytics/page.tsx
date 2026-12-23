@@ -1,7 +1,9 @@
 "use client";
 
-import { Activity, BarChart3, Clock, RefreshCw, Users } from "lucide-react";
+import { Activity, BarChart3, Clock, RefreshCw, ShieldAlert, Users } from "lucide-react";
+import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
+import { useApp } from "@/components/providers/AppContext";
 import type { AnalyticsSummaryDto } from "@/core/interfaces/types";
 
 function formatDuration(seconds: number): string {
@@ -19,11 +21,18 @@ export default function AnalyticsPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
+  const { user, authLoading } = useApp();
+  const isAdmin = user?.role === "ADMIN";
+
   const loadData = useCallback(async () => {
+    if (!isAdmin) return;
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch(`/api/v1/analytics/summary?days=${days}`);
+      const res = await fetch(`/api/v1/analytics/summary?days=${days}`, { credentials: "include" });
+      if (res.status === 401 || res.status === 403) {
+        throw new Error("Phiên đăng nhập không có quyền quản trị. Hãy đăng nhập lại bằng tài khoản admin.");
+      }
       if (!res.ok) {
         throw new Error("Không tải được thống kê từ PostgreSQL (kiểm tra kết nối database).");
       }
@@ -34,13 +43,35 @@ export default function AnalyticsPage() {
     } finally {
       setLoading(false);
     }
-  }, [days]);
+  }, [days, isAdmin]);
 
   useEffect(() => {
     void loadData();
   }, [loadData]);
 
   const maxVisits = Math.max(1, ...(summary?.dailySeries.map((d) => d.visits) ?? [1]));
+
+  if (authLoading) {
+    return <p className="text-sm text-slate-500">Đang kiểm tra quyền truy cập...</p>;
+  }
+
+  if (!isAdmin) {
+    return (
+      <div className="mx-auto max-w-md rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm">
+        <ShieldAlert className="mx-auto h-8 w-8 text-[#4682B4]" />
+        <h1 className="mt-3 text-lg font-extrabold text-[#1E293B]">Trang dành cho quản trị viên</h1>
+        <p className="mt-1.5 text-sm text-slate-600">
+          Thống kê truy cập và thời gian sử dụng chỉ hiển thị với tài khoản admin.
+        </p>
+        <Link
+          href={user ? "/" : "/login"}
+          className="mt-4 inline-block rounded-xl bg-[#4682B4] px-4 py-2 text-sm font-bold text-white hover:bg-[#336691]"
+        >
+          {user ? "Về trang chủ" : "Đăng nhập"}
+        </Link>
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-6">
