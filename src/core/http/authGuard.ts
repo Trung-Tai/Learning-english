@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { tokenService } from "../container";
+import { authService, tokenService } from "../container";
 import { ForbiddenError, UnauthorizedError } from "../errors/AppError";
 import type { JwtPayloadData } from "../interfaces/types";
 
@@ -33,7 +33,10 @@ export async function requireAuth(
 
 export async function requireAdmin(req: NextRequest): Promise<JwtPayloadData> {
   const payload = await requireAuth(req);
-  if (payload.role !== "ADMIN") {
+  // Đọc vai trò hiện tại trong database thay vì trong token, để việc cấp hay thu hồi
+  // quyền admin có hiệu lực ngay chứ không phải chờ token hết hạn.
+  const user = await authService.getCurrentUser(payload.sub);
+  if (user.role !== "ADMIN") {
     throw new ForbiddenError("Chỉ quản trị viên mới xem được nội dung này.");
   }
   return payload;

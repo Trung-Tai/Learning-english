@@ -37,7 +37,22 @@ docker compose up --build -d
 
 ---
 
-## 4. RESTful API (`/api/v1/...`)
+## 4. Tài khoản admin
+
+Đăng ký mới luôn tạo tài khoản thường. Để một tài khoản thành admin (xem được mục **Thống kê truy cập** và đồng hồ thời gian học), hãy đăng ký tài khoản đó trên web trước, rồi chạy lệnh sau trên máy có quyền truy cập database (đọc `DATABASE_URL` từ `.env`):
+
+```powershell
+npm.cmd run admin grant you@example.com
+```
+
+- `npm.cmd run admin revoke you@example.com` — thu hồi quyền admin
+- `npm.cmd run admin list` — liệt kê các admin hiện có
+
+Quyền có hiệu lực ngay, chỉ cần tải lại trang. Khi chạy web bằng Docker, vẫn chạy lệnh này từ máy host vì PostgreSQL đã mở cổng `5432` (cần `npm.cmd install` và `npx.cmd prisma generate` một lần).
+
+---
+
+## 5. RESTful API (`/api/v1/...`)
 
 - **Auth & OAuth 2.0:**
   - `POST /api/v1/auth/register` — Đăng ký tài khoản + cấp JWT & Refresh Token
@@ -54,4 +69,4 @@ docker compose up --build -d
 - **Thống kê truy cập & Thời gian học:**
   - `POST /api/v1/analytics/visit` — Ghi nhận lượt truy cập (`VisitLog`)
   - `POST /api/v1/analytics/session/heartbeat` — Cập nhật thời gian học thực tế (`StudySession`)
-  - `GET /api/v1/analytics/summary?days=7` — Tổng hợp lưu lượng truy cập & thời gian sử dụng
+  - `GET /api/v1/analytics/summary?days=7` — Tổng hợp lưu lượng truy cập & thời gian sử dụng (chỉ admin)

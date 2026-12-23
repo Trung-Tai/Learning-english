@@ -10,7 +10,8 @@
     "db:push": "prisma db push",
     "db:generate": "prisma generate",
     "typecheck": "tsc --noEmit",
-    "validate:lessons": "node scripts/validate-lessons.mjs"
+    "validate:lessons": "node scripts/validate-lessons.mjs",
+    "admin": "node scripts/admin.mjs"
   },
   "dependencies": {
     "@prisma/client": "^6.6.0",
