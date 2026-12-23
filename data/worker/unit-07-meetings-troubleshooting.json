@@ -46,7 +46,7 @@
     {
       "id": "w7-process",
       "word": "process",
-      "ipa": "/ˈprəʊ.ses/",
+      "ipa": "/ˈprɑː.ses/",
       "pos": "noun / verb",
       "level": "B1",
       "meaningVi": "quy trình; xử lý (đơn hàng, thanh toán)",
@@ -58,7 +58,7 @@
     {
       "id": "w7-require",
       "word": "require",
-      "ipa": "/rɪˈkwaɪər/",
+      "ipa": "/rɪˈkwaɪr/",
       "pos": "verb",
       "level": "B1",
       "meaningVi": "yêu cầu, đòi hỏi",
@@ -118,7 +118,7 @@
     {
       "id": "w7-resolve",
       "word": "resolve",
-      "ipa": "/rɪˈzɒlv/",
+      "ipa": "/rɪˈzɑːlv/",
       "pos": "verb",
       "level": "B1",
       "meaningVi": "giải quyết dứt điểm",
@@ -138,7 +138,7 @@
         { "left": "root cause", "right": "nguyên nhân gốc rễ", "meaningVi": "lý do sâu xa gây ra lỗi", "exampleEn": "Let's check the root cause." },
         { "left": "backup plan", "right": "phương án dự phòng", "meaningVi": "kế hoạch B phòng khi gặp trục trặc", "exampleEn": "Always prepare a backup plan." },
         { "left": "affect the deadline", "right": "ảnh hưởng đến hạn chót", "meaningVi": "làm chậm hoặc đổi deadline", "exampleEn": "This bug won't affect the deadline." },
-        { "left": "be resolved", "right": "đã được xử lý xong", "meaningVi": "vấn đề đã giải quyết ổn thỏa", "exampleEn": "The issue has been resolved." }
+        { "left": "be resolved", "right": "được xử lý xong", "meaningVi": "vấn đề được giải quyết ổn thỏa", "exampleEn": "The issue was resolved this morning." }
       ]
     },
     {
@@ -155,6 +155,32 @@
         "2": "'suggest' = đề xuất, không dùng cho hậu quả chậm trễ.",
         "3": "'resolve' = giải quyết, trái nghĩa với hậu quả xấu."
       }
+    },
+    {
+      "id": "wv7-03",
+      "type": "context_fill",
+      "question": "We do not know the root ______ of the problem yet.",
+      "options": ["cause", "solution", "process", "backup"],
+      "answerIndex": 0,
+      "sentenceCompleted": "We do not know the root cause of the problem yet.",
+      "sentenceVi": "Chúng ta vẫn chưa biết nguyên nhân gốc rễ của vấn đề.",
+      "explanationVi": "Cụm cố định 'root cause' = nguyên nhân gốc rễ.",
+      "whyWrong": {
+        "1": "'solution' = giải pháp; không có cụm 'root solution of the problem'.",
+        "2": "'process' = quy trình, không hợp nghĩa tìm nguyên nhân.",
+        "3": "'backup' = phương án dự phòng / bản sao lưu, sai nghĩa."
+      }
+    },
+    {
+      "id": "wv7-04",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'giải pháp (cho một vấn đề)'",
+      "hintFirstLetter": "s_______",
+      "answer": "solution",
+      "acceptVariants": ["solution"],
+      "sentenceCompleted": "Let's work together to find a quick solution.",
+      "sentenceVi": "Hãy cùng nhau tìm một giải pháp nhanh chóng nhé.",
+      "explanationVi": "solution (/səˈluː.ʃən/) = giải pháp. Hay đi với: find a solution, a solution to the problem."
     }
   ],
   "grammar": {
@@ -179,13 +205,20 @@
         "name": "Câu bị động quy trình (Passive Voice)",
         "formulas": {
           "present": "S + am/is/are + V3/ed (quy trình thường xuyên)",
-          "past": "S + was/were + V3/ed (đã được xử lý xong)"
+          "past": "S + was/were + V3/ed (đã được xử lý xong)",
+          "continuous": "S + am/is/are + being + V3/ed (đang được xử lý)",
+          "future": "S + will be + V3/ed (sẽ được xử lý)"
         },
         "whenToUse": [
           {
             "situation": "Giải thích quy trình hệ thống hoặc báo lỗi đã được xử lý",
             "en": "All invoices are checked by accounting before payment is processed.",
             "vi": "Mọi hóa đơn đều được kế toán kiểm tra trước khi thanh toán được xử lý."
+          },
+          {
+            "situation": "Cập nhật tiến độ xử lý sự cố trong cuộc họp",
+            "en": "The bug is being fixed now, and the new version will be tested at 4 PM.",
+            "vi": "Lỗi đang được sửa, và phiên bản mới sẽ được kiểm thử lúc 4 giờ chiều."
           }
         ]
       }
@@ -258,7 +291,42 @@
         "answerSentence": "If we fix this bug, we will meet the deadline.",
         "sentenceCompleted": "If we fix this bug, we will meet the deadline.",
         "sentenceVi": "Nếu chúng ta sửa được lỗi này, chúng ta sẽ kịp hạn chót.",
-        "explanationVi": "Lưu ý: trong câu hoàn chỉnh cần chủ ngữ 'we' ở cả 2 vế (nếu thẻ từ dùng lại từ 'we' hoặc tách rõ: If + S + V, S + will + V)."
+        "explanationVi": "Điều kiện loại 1: If + S (we) + V hiện tại đơn (fix) + tân ngữ (this bug), S (we) + will + V-nguyên (meet the deadline). Vế 'If' đứng trước thì có dấu phẩy ngăn hai vế."
+      },
+      {
+        "id": "wg7-05",
+        "type": "multiple_choice",
+        "question": "The login bug ______ by the tech team last night.",
+        "options": ["fixed", "was fixed", "is fixing", "were fixed"],
+        "answerIndex": 1,
+        "sentenceCompleted": "The login bug was fixed by the tech team last night.",
+        "sentenceVi": "Lỗi đăng nhập đã được đội kỹ thuật sửa tối qua.",
+        "explanationVi": "Có 'by the tech team' (bị động) + mốc 'last night' + chủ ngữ số ít 'The login bug' -> 'was fixed'.",
+        "whyWrong": {
+          "0": "'fixed' là chủ động: lỗi không tự sửa được, và phía sau có 'by the tech team'.",
+          "2": "'is fixing' là chủ động tiếp diễn, sai cả thể lẫn thì.",
+          "3": "'were' dùng cho chủ ngữ số nhiều, còn 'The login bug' là số ít."
+        }
+      },
+      {
+        "id": "wg7-06",
+        "type": "error_spot",
+        "question": "Chọn câu điều kiện ĐÚNG ngữ pháp:",
+        "options": [
+          "If we will order today, the parts arrive on Friday.",
+          "If we order today, the parts will arrive on Friday.",
+          "If we ordered today, the parts will arrive on Friday.",
+          "If we order today, the parts arriving on Friday."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "If we order today, the parts will arrive on Friday.",
+        "sentenceVi": "Nếu hôm nay chúng ta đặt hàng, linh kiện sẽ về vào thứ Sáu.",
+        "explanationVi": "Điều kiện loại 1: vế 'If' chia Hiện tại đơn (order), vế kết quả dùng will + V-nguyên (will arrive).",
+        "whyWrong": {
+          "0": "Sai vì đặt 'will' trong vế 'If', còn vế kết quả lại thiếu 'will'.",
+          "2": "'ordered' (quá khứ) không đi với 'will arrive' trong điều kiện loại 1.",
+          "3": "Vế kết quả thiếu 'will'; 'arriving' đứng một mình không phải động từ chia thì."
+        }
       }
     ]
   },
@@ -284,8 +352,8 @@
           },
           {
             "speaker": "Colleague",
-            "en": "Yes, the issue is being fixed by Nam right now, and it will be tested at 4 PM.",
-            "vi": "Rồi, lỗi đang được Nam sửa ngay lúc này, và sẽ được kiểm thử lúc 4 giờ chiều.",
+            "en": "Yes, a wrong setting caused it. The issue is being fixed by Nam right now, and it will be tested at 4 PM.",
+            "vi": "Rồi, do một cài đặt sai gây ra. Lỗi đang được Nam sửa ngay lúc này, và sẽ được kiểm thử lúc 4 giờ chiều.",
             "pronunciationTip": "Chú ý cụm bị động 'is BE-ing FIXED' và 'will be TES-ted'."
           },
           {

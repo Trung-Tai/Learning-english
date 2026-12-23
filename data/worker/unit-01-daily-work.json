@@ -3,9 +3,9 @@
   "track": "worker_fast_track",
   "stage": 1,
   "level": "A1-A2",
-  "title": "Công việc hàng ngày & Báo cáo tiến độ",
-  "estimatedMinutes": 20,
-  "learningGoal": "Nắm 12 từ công sở dùng mỗi ngày, phân biệt khi nào dùng Hiện tại đơn vs Hiện tại tiếp diễn lúc đi làm, và nói được 2 đoạn hội thoại báo cáo ngắn.",
+  "title": "Giới thiệu bản thân, Công việc hàng ngày & Báo cáo tiến độ",
+  "estimatedMinutes": 25,
+  "learningGoal": "Nắm 12 từ công sở dùng mỗi ngày, phân biệt khi nào dùng Hiện tại đơn vs Hiện tại tiếp diễn lúc đi làm, và nói được 3 đoạn hội thoại ngắn: tự giới thiệu, báo cáo tiến độ, nhờ hỗ trợ.",
   "vocabulary": [
     {
       "id": "w-task",
@@ -130,7 +130,7 @@
     {
       "id": "w-on-track",
       "word": "on track",
-      "ipa": "/ɒn træk/",
+      "ipa": "/ɑːn træk/",
       "pos": "phrase",
       "level": "A2",
       "meaningVi": "đúng tiến độ",
@@ -142,7 +142,7 @@
     {
       "id": "w-in-progress",
       "word": "in progress",
-      "ipa": "/ɪn ˈprəʊ.ɡres/",
+      "ipa": "/ɪn ˈprɑː.ɡres/",
       "pos": "phrase",
       "level": "A2",
       "meaningVi": "đang tiến hành (chưa xong)",
@@ -156,13 +156,13 @@
     {
       "id": "wv-01",
       "type": "matching",
-      "instruction": "Ghép động từ bên trái với danh từ bên phải để thành cụm nói tự nhiên khi đi làm:",
+      "instruction": "Ghép từ bên trái với phần bên phải để thành cụm nói tự nhiên khi đi làm:",
       "pairs": [
         { "left": "meet", "right": "a deadline", "meaningVi": "kịp hạn chót", "exampleEn": "We must meet the Friday deadline." },
         { "left": "fix", "right": "an issue", "meaningVi": "xử lý, sửa một sự cố", "exampleEn": "IT is helping us fix the issue." },
-        { "left": "give", "right": "an update", "meaningVi": "báo cáo tình hình mới", "exampleEn": "Can you give me a quick update?" },
-        { "left": "check", "right": "emails", "meaningVi": "kiểm tra email", "exampleEn": "I check my emails at 8:30 AM." },
-        { "left": "need", "right": "support", "meaningVi": "cần sự hỗ trợ", "exampleEn": "Let me know if you need support." }
+        { "left": "join", "right": "a meeting", "meaningVi": "tham gia cuộc họp", "exampleEn": "Can you join the meeting at 2 PM?" },
+        { "left": "reply", "right": "to an email", "meaningVi": "trả lời email", "exampleEn": "I reply to client emails every morning." },
+        { "left": "stay", "right": "on track", "meaningVi": "giữ đúng tiến độ", "exampleEn": "We need to stay on track this week." }
       ]
     },
     {
@@ -424,8 +424,43 @@
     "mode": "shadowing_and_roleplay",
     "dialogues": [
       {
+        "id": "spk-00",
+        "title": "Hội thoại 1: Chào hỏi & Giới thiệu bản thân với đồng nghiệp mới",
+        "context": "Ngày đầu đi làm, bạn gặp một đồng nghiệp ở team khác và tự giới thiệu.",
+        "turns": [
+          {
+            "speaker": "Colleague",
+            "en": "Hi, I am Linh from the sales team. Are you new here?",
+            "vi": "Chào bạn, mình là Linh bên team kinh doanh. Bạn là người mới ở đây à?",
+            "pronunciationTip": "Có thể đọc gọn 'I am' thành 'I'm' /aɪm/; lên giọng nhẹ ở cuối câu hỏi Yes/No."
+          },
+          {
+            "speaker": "You",
+            "en": "Yes, I am. My name is An. I work in the marketing team.",
+            "vi": "Vâng, đúng rồi. Mình tên là An. Mình làm ở team marketing.",
+            "pronunciationTip": "Bật rõ âm cuối /k/ của 'work' và nhấn 'MAR-ket-ing'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "Nice to meet you, An. What do you do in your team?",
+            "vi": "Rất vui được gặp An. Bạn làm gì trong team của mình?",
+            "pronunciationTip": "Nối 'meet you' thành /ˈmiː.tʃuː/; nhấn vào chữ 'DO' thứ hai."
+          },
+          {
+            "speaker": "You",
+            "en": "Nice to meet you too. I manage our Facebook page and reply to customers every day.",
+            "vi": "Mình cũng rất vui được gặp bạn. Mình quản lý trang Facebook của công ty và trả lời khách hàng mỗi ngày.",
+            "pronunciationTip": "Nhấn 'MAN-age' và 're-PLY'; đọc liền 'every day'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự giới thiệu 3 câu bằng tiếng Anh: tên của bạn, team/phòng ban, và một việc bạn làm mỗi ngày.",
+          "suggestedPattern": "My name is [Name]. I work in the [team] team. I [V] ... every day."
+        }
+      },
+      {
         "id": "spk-01",
-        "title": "Hội thoại 1: Báo cáo tiến độ buổi sáng (Daily Check-in)",
+        "title": "Hội thoại 2: Báo cáo tiến độ buổi sáng (Daily Check-in)",
         "context": "Quản lý hỏi thăm công việc đầu ngày của bạn.",
         "turns": [
           {
@@ -460,7 +495,7 @@
       },
       {
         "id": "spk-02",
-        "title": "Hội thoại 2: Báo sự cố nhỏ & Nhờ hỗ trợ",
+        "title": "Hội thoại 3: Báo sự cố nhỏ & Nhờ hỗ trợ",
         "context": "Bạn gặp lỗi hệ thống và nhờ đồng nghiệp IT/Team hỗ trợ.",
         "turns": [
           {

@@ -5,11 +5,12 @@
   "targetScore": "6.5 - 7.5",
   "cefr": "B1",
   "title": "Đô Thị Tương Lai & Bảo Tồn Di Sản (Lớp 11)",
+  "learningGoal": "Nắm 6 từ vựng chủ đề Đô thị & Di sản (lớp 11), phân biệt V-ing / To-V, chia đúng câu bị động, và luyện 3 dạng: Đọc điền Tờ rơi, Sắp xếp lá thư, Đọc hiểu ngắn.",
   "vocabulary": [
     {
       "id": "thpt2-preserve",
       "word": "preserve",
-      "ipa": "/prɪˈzɜːrv/",
+      "ipa": "/prɪˈzɜːv/",
       "pos": "verb",
       "level": "B1",
       "meaningVi": "bảo tồn, giữ gìn (di sản, văn hóa)",
@@ -21,7 +22,7 @@
     {
       "id": "thpt2-infrastructure",
       "word": "infrastructure",
-      "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+      "ipa": "/ˈɪn.frəˌstrʌk.tʃə/",
       "pos": "noun",
       "level": "B2",
       "meaningVi": "cơ sở hạ tầng (đường sá, điện, mạng)",
@@ -66,7 +67,7 @@
     {
       "id": "thpt2-restore",
       "word": "restore",
-      "ipa": "/rɪˈstɔːr/",
+      "ipa": "/rɪˈstɔː/",
       "pos": "verb",
       "level": "B2",
       "meaningVi": "khôi phục, trùng tu (di tích)",
@@ -120,6 +121,12 @@
         "exampleVi": "Chúng tôi mong được chào đón bạn đến với tour tham quan di sản."
       },
       {
+        "type": "To-V (Động từ nguyên mẫu có 'to')",
+        "rule": "Đứng sau các động từ: want, decide, hope, plan, agree, promise, would like; hoặc dùng để chỉ mục đích (để làm gì).",
+        "exampleEn": "The city plans to build more parks to make life healthier.",
+        "exampleVi": "Thành phố dự định xây thêm công viên để cuộc sống lành mạnh hơn."
+      },
+      {
         "type": "Thể bị động (Passive Voice)",
         "rule": "Khi chủ ngữ là vật/sự việc không tự thực hiện hành động: S + be (chia thì) + V3/ed (+ by ...).",
         "exampleEn": "The old bridge will be restored next year.",
@@ -129,7 +136,7 @@
     "whenNotToUse": [
       {
         "rule": "Bẫy 'look forward to + V-ing' (KHÔNG phải To-V nguyên mẫu)",
-        "explanation": "Trong 'look forward to', 'used to (be used to)', 'be committed to', chữ 'to' là GIỚI TỪ nên theo sau phải là V-ing.",
+        "explanation": "Trong 'look forward to', 'be/get used to', 'be committed to', chữ 'to' là GIỚI TỪ nên theo sau phải là V-ing. (Khác với 'used to + V-nguyên' = đã từng làm gì.)",
         "wrong": "I look forward to see the exhibition.",
         "right": "I look forward to seeing the exhibition."
       }
@@ -163,6 +170,21 @@
           "0": "'restored' là câu chủ động (nhà cổ không thể tự trùng tu chính nó).",
           "2": "'have restored' vừa sai thì (có 'last year') vừa sai thể chủ động.",
           "3": "'restoring' thiếu động từ to be và sai nghĩa bị động."
+        }
+      },
+      {
+        "id": "tg2-03",
+        "type": "to_infinitive_mcq",
+        "question": "The local council has decided ______ the old market into a cultural centre.",
+        "options": ["turning", "to turn", "turn", "turned"],
+        "answerIndex": 1,
+        "sentenceCompleted": "The local council has decided to turn the old market into a cultural centre.",
+        "sentenceVi": "Hội đồng địa phương đã quyết định biến khu chợ cũ thành một trung tâm văn hóa.",
+        "explanationVi": "'decide + to-V' = quyết định làm gì (cùng nhóm: want, plan, hope, agree, promise).",
+        "whyWrong": {
+          "0": "'decide' không đi với V-ing (khác với enjoy, avoid, suggest).",
+          "2": "Thiếu 'to': sau 'decided' không dùng V-nguyên trần.",
+          "3": "'turned' là V2/V3, không đứng sau 'has decided' để chỉ việc sẽ làm."
         }
       }
     ]
@@ -234,6 +256,83 @@
           ],
           "answerIndex": 0,
           "explanationVi": "Mở thư luôn là 'Dear Principal, I am writing to...' (b) -> Ý tưởng 1 'First' (a) -> Ý tưởng 2 'In addition' (d) -> Tác dụng của các hoạt động 'These activities' (e) -> Kết thư 'Best regards' (c)."
+        }
+      ]
+    },
+    "readingShort": {
+      "title": "Dạng 5: Đọc hiểu ngắn (Mức 6.5 - 7.5đ, có đối chiếu dẫn chứng)",
+      "passage": "Hoi An Ancient Town is one of Viet Nam's best-known heritage sites. Every year, millions of tourists visit its old houses, narrow streets and colourful lanterns. Tourism brings jobs and income to local people. However, large crowds also create noise, litter and damage to the old buildings.\n\nTo protect the town, the local government has taken several steps. Cars and motorbikes are not allowed in the centre at certain hours, so visitors can walk or cycle safely. Old houses are repaired with traditional materials instead of modern concrete. In addition, young volunteers are trained to guide tourists and remind them to respect local customs. Thanks to these efforts, Hoi An remains both a lively tourist destination and a well-preserved piece of history.",
+      "questions": [
+        {
+          "number": 1,
+          "skill": "Main Idea (Ý chính)",
+          "question": "What is the passage mainly about?",
+          "options": [
+            "The history of Hoi An's old houses",
+            "How Hoi An protects its heritage while welcoming tourists",
+            "Why tourists should stop visiting Hoi An",
+            "The best time of year to travel to Hoi An"
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "Thanks to these efforts, Hoi An remains both a lively tourist destination and a well-preserved piece of history.",
+          "explanationVi": "Đoạn 1 nêu lợi ích và tác hại của du lịch, đoạn 2 nêu các biện pháp bảo vệ; câu kết tổng hợp lại: vừa đón khách vừa giữ được di sản -> đáp án B bao quát cả bài.",
+          "whyWrong": {
+            "0": "Bài không kể lịch sử các ngôi nhà cổ.",
+            "2": "Bài không kêu gọi ngừng du lịch; du lịch còn mang lại việc làm và thu nhập.",
+            "3": "Bài không nhắc đến thời điểm nên đi du lịch."
+          }
+        },
+        {
+          "number": 2,
+          "skill": "Detail (Thông tin chi tiết)",
+          "question": "According to paragraph 1, what problems do large crowds cause?",
+          "options": [
+            "Fewer jobs for local people",
+            "Noise, litter and damage to old buildings",
+            "Higher prices for lanterns",
+            "A shortage of tour guides"
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "However, large crowds also create noise, litter and damage to the old buildings.",
+          "explanationVi": "Câu cuối đoạn 1 liệt kê đúng ba hệ quả: tiếng ồn, rác thải và hư hại nhà cổ.",
+          "whyWrong": {
+            "0": "Ngược lại: du lịch MANG LẠI việc làm ('brings jobs and income').",
+            "2": "Bài không nói gì về giá đèn lồng.",
+            "3": "Bài không nói thiếu hướng dẫn viên."
+          }
+        },
+        {
+          "number": 3,
+          "skill": "Reference (Quy chiếu đại từ)",
+          "question": "The word 'them' in paragraph 2 refers to ______.",
+          "options": ["young volunteers", "tourists", "old houses", "local customs"],
+          "answerIndex": 1,
+          "evidenceQuote": "In addition, young volunteers are trained to guide tourists and remind them to respect local customs.",
+          "explanationVi": "'guide tourists and remind them to respect...' -> người được nhắc nhở chính là danh từ số nhiều đứng ngay trước: 'tourists'.",
+          "whyWrong": {
+            "0": "'young volunteers' là người đi nhắc, không phải người được nhắc.",
+            "2": "'old houses' nằm ở câu trước và không thể 'tôn trọng phong tục'.",
+            "3": "'local customs' là thứ cần được tôn trọng, đứng sau 'them'."
+          }
+        },
+        {
+          "number": 4,
+          "skill": "Detail – NOT mentioned (Thông tin không được nhắc đến)",
+          "question": "Which of the following is NOT mentioned as a way to protect Hoi An?",
+          "options": [
+            "Limiting vehicles in the centre at certain hours",
+            "Repairing old houses with traditional materials",
+            "Training young volunteers to guide tourists",
+            "Raising ticket prices for foreign visitors"
+          ],
+          "answerIndex": 3,
+          "evidenceQuote": "To protect the town, the local government has taken several steps.",
+          "explanationVi": "Đoạn 2 nêu ba biện pháp: hạn chế xe, sửa nhà bằng vật liệu truyền thống, đào tạo tình nguyện viên. Không có ý nào về tăng giá vé.",
+          "whyWrong": {
+            "0": "Có nhắc: 'Cars and motorbikes are not allowed in the centre at certain hours'.",
+            "1": "Có nhắc: 'Old houses are repaired with traditional materials'.",
+            "2": "Có nhắc: 'young volunteers are trained to guide tourists'."
+          }
         }
       ]
     }

@@ -5,7 +5,7 @@
   "level": "A2",
   "title": "Kế hoạch tuần tới & Đề xuất nhanh (Will vs Be going to)",
   "estimatedMinutes": 20,
-  "learningGoal": "Nắm 10 từ vựng lập kế hoạch công việc, phân biệt khi nào dùng 'will' (quyết định tức thì/lời hứa) vs 'be going to' (kế hoạch đã định sẵn), thực hành 2 hội thoại nhận việc & lên kế hoạch.",
+  "learningGoal": "Nắm 10 từ vựng lập kế hoạch công việc, phân biệt khi nào dùng 'will' (quyết định tức thì/lời hứa) vs 'be going to' (kế hoạch đã định sẵn), thực hành hội thoại nhận việc & chốt kế hoạch tuần tới.",
   "vocabulary": [
     {
       "id": "w4-plan",
@@ -46,7 +46,7 @@
     {
       "id": "w4-follow-up",
       "word": "follow up",
-      "ipa": "/ˈfɒl.əʊ ʌp/",
+      "ipa": "/ˈfɑː.loʊ ʌp/",
       "pos": "phrasal verb",
       "level": "B1",
       "meaningVi": "theo dõi tiếp, hỏi thăm lại tiến độ",
@@ -82,7 +82,7 @@
     {
       "id": "w4-focus-on",
       "word": "focus on",
-      "ipa": "/ˈfəʊ.kəs ɒn/",
+      "ipa": "/ˈfoʊ.kəs ɑːn/",
       "pos": "phrasal verb",
       "level": "A2",
       "meaningVi": "tập trung vào",
@@ -94,7 +94,7 @@
     {
       "id": "w4-priority",
       "word": "priority",
-      "ipa": "/praɪˈɒr.ə.ti/",
+      "ipa": "/praɪˈɔːr.ə.ti/",
       "pos": "noun",
       "level": "B1",
       "meaningVi": "sự ưu tiên, việc ưu tiên hàng đầu",
@@ -165,7 +165,22 @@
       "acceptVariants": ["priority"],
       "sentenceCompleted": "Fixing the payment bug is our top priority today.",
       "sentenceVi": "Sửa lỗi thanh toán là ưu tiên hàng đầu của chúng tôi hôm nay.",
-      "explanationVi": "priority (/praɪˈɒr.ə.ti/) = sự ưu tiên; 'top priority' = ưu tiên hàng đầu."
+      "explanationVi": "priority (/praɪˈɔːr.ə.ti/) = sự ưu tiên; 'top priority' = ưu tiên hàng đầu."
+    },
+    {
+      "id": "wv4-04",
+      "type": "context_fill",
+      "question": "The team leader will ______ the new tasks to each member on Monday.",
+      "options": ["assign", "target", "review", "focus"],
+      "answerIndex": 0,
+      "sentenceCompleted": "The team leader will assign the new tasks to each member on Monday.",
+      "sentenceVi": "Trưởng nhóm sẽ phân công các đầu việc mới cho từng thành viên vào thứ Hai.",
+      "explanationVi": "Cấu trúc 'assign something to someone' = giao việc gì cho ai.",
+      "whyWrong": {
+        "1": "'target' = mục tiêu / nhắm tới, không dùng để giao việc cho người.",
+        "2": "'review' = xem xét lại, không đi với 'to each member'.",
+        "3": "'focus' phải đi với 'on' và không có nghĩa giao việc."
+      }
     }
   ],
   "grammar": {
@@ -205,6 +220,11 @@
             "situation": "Kế hoạch đã bàn bạc / lên lịch sẵn cho tuần tới, tháng tới",
             "en": "Next week, we are going to test the new app with 50 users.",
             "vi": "Tuần tới chúng tôi dự định thử nghiệm app mới với 50 người dùng."
+          },
+          {
+            "situation": "Dự đoán có căn cứ rõ ràng (nhìn số liệu, tình hình hiện tại)",
+            "en": "Look at these numbers. We are going to miss the target this month.",
+            "vi": "Nhìn số liệu này xem. Tháng này chúng ta sẽ hụt chỉ tiêu mất."
           }
         ]
       }
@@ -214,6 +234,12 @@
         "rule": "KHÔNG thêm 'to' sau 'will' và KHÔNG quên 'am/is/are' trước 'going to'",
         "wrong": "I will to send it. / We going to meet tomorrow.",
         "right": "I will send it. / We are going to meet tomorrow."
+      },
+      {
+        "rule": "KHÔNG dùng 'be going to' cho việc vừa nghe xong mới quyết định làm ngay",
+        "explanation": "Phản xạ tức thì (nhận việc, đề nghị giúp) -> dùng 'will / I'll'. 'Be going to' ngầm hiểu là bạn đã tính sẵn từ trước.",
+        "wrong": "(Điện thoại bàn reo) Wait, I am going to answer it.",
+        "right": "(Điện thoại bàn reo) Wait, I'll answer it."
       }
     ],
     "exercises": [
@@ -236,14 +262,14 @@
         "id": "wg4-02",
         "type": "multiple_choice",
         "question": "According to our roadmap, the team ______ the new feature next month.",
-        "options": ["is going to launch", "will to launch", "launches", "launching"],
+        "options": ["is going to launch", "will to launch", "launched", "launching"],
         "answerIndex": 0,
         "sentenceCompleted": "According to our roadmap, the team is going to launch the new feature next month.",
         "sentenceVi": "Theo lộ trình của chúng ta, nhóm sẽ ra mắt tính năng mới vào tháng tới.",
         "explanationVi": "Có cụm 'According to our roadmap' (đã có kế hoạch/lộ trình từ trước) -> dùng 'is going to launch'.",
         "whyWrong": {
           "1": "Sai cấu trúc: sau 'will' dùng V-nguyên, không có 'to'.",
-          "2": "'launches' dùng cho lịch trình cứng kiểu tàu xe, ở đây câu nhấn mạnh kế hoạch dự án theo roadmap.",
+          "2": "'launched' là Quá khứ đơn, trái với mốc tương lai 'next month'.",
           "3": "Thiếu trợ động từ 'is'."
         }
       },
@@ -276,6 +302,21 @@
         "sentenceCompleted": "I will review the draft before 5 PM.",
         "sentenceVi": "Tôi sẽ rà soát bản nháp trước 5 giờ chiều.",
         "explanationVi": "Cấu trúc: S (I) + will + V-nguyên (review) + Tân ngữ (the draft) + Thời gian (before 5 PM)."
+      },
+      {
+        "id": "wg4-05",
+        "type": "multiple_choice",
+        "question": "A: 'Why did you book Room A?' — B: 'We ______ a training session there on Friday. It is already on the calendar.'",
+        "options": ["are going to have", "will to have", "having", "had"],
+        "answerIndex": 0,
+        "sentenceCompleted": "We are going to have a training session there on Friday. It is already on the calendar.",
+        "sentenceVi": "Thứ Sáu này bọn mình sẽ có buổi đào tạo ở đó. Lịch đã lên sẵn rồi.",
+        "explanationVi": "Phòng đã đặt và lịch đã lên từ trước ('already on the calendar') -> kế hoạch có sẵn -> dùng 'be going to'.",
+        "whyWrong": {
+          "1": "Sau 'will' là V-nguyên, không có 'to'.",
+          "2": "'having' đứng một mình thiếu động từ to be 'are'.",
+          "3": "'had' là Quá khứ đơn, trái với mốc tương lai 'on Friday'."
+        }
       }
     ]
   },

@@ -28,7 +28,7 @@
       "name": "Level 2: Thông Hiểu & Liên Kết Văn Bản (Mục tiêu 6.5 - 7.5 điểm)",
       "cefr": "B1",
       "gradeAlignment": "Global Success Lớp 11 (Sức khỏe, Thế hệ, Đô thị tương lai, Di sản, ASEAN)",
-      "focusGrammar": ["Mệnh đề quan hệ", "Rút gọn mệnh đề V-ing / V-ed", "Thể bị động", "Gerund vs To-V", "Phrasal Verbs thông dụng"],
+      "focusGrammar": ["Gerund vs To-V", "Thể bị động", "Mệnh đề quan hệ", "Phrasal Verbs thông dụng"],
       "focusExamTypes": ["leaflet_cloze", "arrangement (lá thư/đoạn văn)", "reading_short"],
       "dataFile": "data/thpt/sample-level-2-intermediate.json"
     },
@@ -37,17 +37,17 @@
       "name": "Level 3: Vận Dụng Cao Chủ Đề Trọng Tâm (Mục tiêu 8.0 - 8.5 điểm)",
       "cefr": "B1+ - B2",
       "gradeAlignment": "Global Success Lớp 12 (AI, Sống xanh, Đô thị hóa, Thế giới việc làm, Học tập suốt đời)",
-      "focusGrammar": ["Cấu trúc phân từ hoàn thành", "Đảo ngữ cơ bản", "Collocations theo chủ điểm", "Mệnh đề danh ngữ & nhượng bộ"],
-      "focusExamTypes": ["cloze_text", "reading_short (paraphrasing)", "reading_long"],
+      "focusGrammar": ["Rút gọn mệnh đề quan hệ (V-ing / V3 / to-V)", "Collocations theo chủ điểm", "Cấu trúc phân từ hoàn thành", "Đảo ngữ cơ bản", "Mệnh đề danh ngữ & nhượng bộ"],
+      "focusExamTypes": ["notice_cloze (rút gọn mệnh đề)", "arrangement (đoạn văn)", "reading_short (paraphrasing)"],
       "dataFile": "data/thpt/sample-level-3-8plus.json"
     },
     {
       "level": 4,
-      "name": "Level 4: Luyện Đề Chiến Thuật 8+ - 9+ (50 phút / 40 câu)",
+      "name": "Level 4: Luyện Dạng Phân Loại 8+ - 9+ (Đọc điền khuyết & Bài đọc dài)",
       "cefr": "B2",
-      "gradeAlignment": "Đề tổng hợp chuẩn Bộ GD&ĐT 2025+",
+      "gradeAlignment": "Hai dạng khó nhất của đề chuẩn Bộ GD&ĐT 2025+ (câu 18-22 và 31-40)",
       "focusGrammar": ["Bẫy từ vựng cùng trường nghĩa", "Sentence insertion (chèn câu vào đoạn)", "Inference (suy luận)"],
-      "focusExamTypes": ["full_mock_exam_40q"],
+      "focusExamTypes": ["cloze_text", "reading_long (sentence insertion & inference)"],
       "dataFile": "data/thpt/sample-level-4-mock-9plus.json"
     }
   ]

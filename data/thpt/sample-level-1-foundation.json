@@ -5,6 +5,7 @@
   "targetScore": "5.0 - 6.0",
   "cefr": "A2",
   "title": "Gia Đình & Bảo Vệ Môi Trường (Nền tảng Lớp 10)",
+  "learningGoal": "Nắm 6 từ vựng chủ đề Gia đình & Môi trường (lớp 10), nhận diện từ loại – giới từ – mạo từ cơ bản, và làm quen 2 dạng dễ lấy điểm: Đọc điền Thông báo và Sắp xếp hội thoại.",
   "vocabulary": [
     {
       "id": "thpt1-responsibility",
@@ -56,7 +57,7 @@
     {
       "id": "thpt1-turn-off",
       "word": "turn off",
-      "ipa": "/tɜːrn ɒf/",
+      "ipa": "/tɜːn ɒf/",
       "pos": "phrasal verb",
       "level": "A2",
       "meaningVi": "tắt (đèn, thiết bị điện)",
@@ -107,12 +108,27 @@
         "2": "'look after' = chăm sóc (thường dùng cho người/vật nuôi).",
         "3": "'give up' = từ bỏ (thói quen), không dùng cho tắt thiết bị điện."
       }
+    },
+    {
+      "id": "tv1-03",
+      "type": "word_family",
+      "question": "Environmental ______ is the duty of every student in our school.",
+      "options": ["protect", "protection", "protective", "protected"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Environmental protection is the duty of every student in our school.",
+      "sentenceVi": "Bảo vệ môi trường là nghĩa vụ của mọi học sinh trong trường chúng ta.",
+      "explanationVi": "Sau tính từ 'Environmental' và làm chủ ngữ của 'is' cần một danh từ -> 'protection' (sự bảo vệ).",
+      "whyWrong": {
+        "0": "'protect' là động từ, không đứng sau tính từ để làm chủ ngữ.",
+        "2": "'protective' là tính từ; hai tính từ đứng liền nhau mà thiếu danh từ chính.",
+        "3": "'protected' là V3/tính từ (được bảo vệ), không làm chủ ngữ của câu."
+      }
     }
   ],
   "grammar": {
     "id": "thpt-g-word-forms-and-prepositions",
-    "title": "Từ loại (N / V / Adj / Adv) & Giới từ cơ bản (Nền tảng 5-6đ)",
-    "summary": "Nhận diện vị trí từ loại trong câu và các giới từ đi kèm quen thuộc để ăn trọn điểm phần Đọc điền Thông báo.",
+    "title": "Từ loại (N / V / Adj / Adv), Giới từ & Mạo từ cơ bản (Nền tảng 5-6đ)",
+    "summary": "Nhận diện vị trí từ loại trong câu, giới từ thời gian / giới từ đi kèm và mạo từ a/an/the để ăn trọn điểm phần Đọc điền Thông báo.",
     "whenToUse": [
       {
         "type": "Vị trí Danh từ (Noun)",
@@ -125,6 +141,12 @@
         "rule": "Adj đứng trước Danh từ hoặc sau 'to be/become/feel'. Adv đứng bổ nghĩa cho Động từ thường hoặc đứng trước Adj.",
         "exampleEn": "They actively join eco-friendly campaigns.",
         "exampleVi": "Họ tích cực tham gia các chiến dịch thân thiện môi trường."
+      },
+      {
+        "type": "Giới từ & Mạo từ cơ bản",
+        "rule": "Thời gian: at + giờ, on + thứ/ngày, in + tháng/năm/buổi. Giới từ đi kèm: responsible for, interested in, look for. Mạo từ: a/an + danh từ đếm được số ít nhắc lần đầu; the + thứ đã xác định.",
+        "exampleEn": "The club meets at 4 PM on Fridays in the school hall.",
+        "exampleVi": "Câu lạc bộ họp lúc 4 giờ chiều các thứ Sáu tại hội trường của trường."
       }
     ],
     "whenNotToUse": [
@@ -132,6 +154,12 @@
         "rule": "KHÔNG dùng Tính từ bổ nghĩa cho Động từ thường",
         "wrong": "Children should talk polite to their parents.",
         "right": "Children should talk politely to their parents."
+      },
+      {
+        "rule": "KHÔNG nhầm giới từ thời gian: at + giờ, on + thứ/ngày, in + tháng/năm/buổi",
+        "explanation": "Khi có thứ đi kèm buổi (Saturday morning) thì theo thứ -> dùng 'on'.",
+        "wrong": "The event starts in 8 AM at Sunday.",
+        "right": "The event starts at 8 AM on Sunday."
       }
     ],
     "exercises": [
@@ -164,13 +192,43 @@
           "2": "'look after' = chăm sóc.",
           "3": "'look up' = tra cứu (từ điển)."
         }
+      },
+      {
+        "id": "tg1-03",
+        "type": "word_form_mcq",
+        "question": "The volunteers worked ______ to clean the beach before sunset.",
+        "options": ["active", "actively", "activity", "activate"],
+        "answerIndex": 1,
+        "sentenceCompleted": "The volunteers worked actively to clean the beach before sunset.",
+        "sentenceVi": "Các tình nguyện viên đã làm việc tích cực để dọn sạch bãi biển trước khi mặt trời lặn.",
+        "explanationVi": "Sau động từ thường 'worked' cần một trạng từ bổ nghĩa -> 'actively'.",
+        "whyWrong": {
+          "0": "'active' là tính từ, không bổ nghĩa cho động từ 'worked'.",
+          "2": "'activity' là danh từ (hoạt động), sai vị trí.",
+          "3": "'activate' là động từ (kích hoạt), trong khi câu đã có động từ chính 'worked'."
+        }
+      },
+      {
+        "id": "tg1-04",
+        "type": "article_mcq",
+        "question": "My sister is ______ honest person who always tells the truth.",
+        "options": ["a", "an", "the", "no article"],
+        "answerIndex": 1,
+        "sentenceCompleted": "My sister is an honest person who always tells the truth.",
+        "sentenceVi": "Chị gái tôi là một người trung thực, luôn nói sự thật.",
+        "explanationVi": "'honest' có chữ 'h' câm, phát âm bắt đầu bằng nguyên âm /ˈɒn.ɪst/ -> dùng 'an'.",
+        "whyWrong": {
+          "0": "'a' đứng trước âm phụ âm; 'honest' bắt đầu bằng âm nguyên âm vì 'h' câm.",
+          "2": "'the' dùng khi người/vật đã xác định; ở đây chỉ giới thiệu chung 'một người trung thực'.",
+          "3": "Danh từ đếm được số ít 'person' không thể thiếu mạo từ."
+        }
       }
     ]
   },
   "examPractice": {
     "noticeCloze": {
-      "title": "Dạng 1: Đọc điền Thông báo (Mức độ Nền tảng)",
-      "passage": "SCHOOL CLEAN-UP DAY\nOur school is organizing a Clean-Up Day (1) ______ Saturday morning! We are looking for active students to help clean the schoolyard and plant flowers. All participants will receive (2) ______ free reusable bottle. Don't forget to (3) ______ your friends along!",
+      "title": "Dạng 1: Đọc điền Thông báo (6 câu - Mức độ Nền tảng)",
+      "passage": "SCHOOL CLEAN-UP DAY\nOur school is organizing a Clean-Up Day (1) ______ Saturday morning! We are looking for active students to help clean the schoolyard and plant flowers. All participants will receive (2) ______ free reusable bottle. Don't forget to (3) ______ your friends along!\nPlease wear old clothes (4) ______ the work can be a little dirty. Gloves and rubbish bags will be provided, so you do not need to bring (5) ______ tools. Sign up at the school office before Thursday. Your (6) ______ will make our school greener!",
       "questions": [
         {
           "number": 1,
@@ -193,7 +251,7 @@
           "sentenceVi": "Tất cả người tham gia sẽ nhận được một bình nước tái sử dụng miễn phí.",
           "explanationVi": "'free reusable bottle' là danh từ đếm được số ít nhắc lần đầu, bắt đầu bằng phụ âm /f/ -> dùng 'a'.",
           "whyWrong": {
-            "1": "'an' chỉ đứng trước âm nguyên âm (a, e, i, o, u).",
+            "1": "'an' chỉ đứng trước từ bắt đầu bằng ÂM nguyên âm (an eco-friendly bag, an hour); 'free' bắt đầu bằng phụ âm /f/.",
             "2": "'the' dùng khi vật đã được xác định cụ thể từ trước.",
             "3": "Danh từ đếm được số ít 'bottle' không thể đứng một mình thiếu mạo từ."
           }
@@ -209,6 +267,45 @@
             "1": "'forget + V-ing' nghĩa là quên việc ĐÃ xảy ra trong quá khứ, không dùng cho lời nhắc nhở sắp tới.",
             "2": "Không dùng V2/ed sau 'to'.",
             "3": "Không chia 's' sau 'to'."
+          }
+        },
+        {
+          "number": 4,
+          "options": ["because", "so", "but", "although"],
+          "answerIndex": 0,
+          "sentenceCompleted": "Please wear old clothes because the work can be a little dirty.",
+          "sentenceVi": "Hãy mặc quần áo cũ vì công việc có thể hơi bẩn.",
+          "explanationVi": "Vế sau giải thích LÝ DO nên mặc đồ cũ -> dùng 'because' (bởi vì).",
+          "whyWrong": {
+            "1": "'so' (nên) đứng trước kết quả; ở đây vế sau là nguyên nhân chứ không phải kết quả.",
+            "2": "'but' (nhưng) chỉ sự đối lập, hai vế ở đây không trái ngược nhau.",
+            "3": "'although' (mặc dù) chỉ sự nhượng bộ, sai quan hệ nghĩa."
+          }
+        },
+        {
+          "number": 5,
+          "options": ["any", "some", "much", "a"],
+          "answerIndex": 0,
+          "sentenceCompleted": "Gloves and rubbish bags will be provided, so you do not need to bring any tools.",
+          "sentenceVi": "Găng tay và túi rác sẽ được phát, nên bạn không cần mang theo dụng cụ nào.",
+          "explanationVi": "Câu phủ định ('do not need') + danh từ đếm được số nhiều 'tools' -> dùng 'any'.",
+          "whyWrong": {
+            "1": "'some' thường dùng trong câu khẳng định, không dùng sau 'do not need to bring'.",
+            "2": "'much' chỉ đi với danh từ không đếm được, còn 'tools' đếm được.",
+            "3": "'a' chỉ đi với danh từ số ít, còn 'tools' là số nhiều."
+          }
+        },
+        {
+          "number": 6,
+          "options": ["participate", "participation", "participant", "participated"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Your participation will make our school greener!",
+          "sentenceVi": "Sự tham gia của bạn sẽ giúp trường chúng ta xanh hơn!",
+          "explanationVi": "Sau tính từ sở hữu 'Your' cần một danh từ; nghĩa 'sự tham gia' -> 'participation'.",
+          "whyWrong": {
+            "0": "'participate' là động từ, không đứng sau 'Your'.",
+            "2": "'participant' là danh từ chỉ NGƯỜI tham gia, sai nghĩa trong câu này.",
+            "3": "'participated' là động từ chia quá khứ, không làm chủ ngữ."
           }
         }
       ]

@@ -10,7 +10,7 @@
     {
       "id": "w8-experience",
       "word": "experience",
-      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "ipa": "/ɪkˈspɪr.i.əns/",
       "pos": "noun",
       "level": "A2",
       "meaningVi": "kinh nghiệm (làm việc)",
@@ -46,7 +46,7 @@
     {
       "id": "w8-responsible-for",
       "word": "responsible for",
-      "ipa": "/rɪˈspɒn.sə.bəl fɔːr/",
+      "ipa": "/rɪˈspɑːn.sə.bəl fɔːr/",
       "pos": "adjective phrase",
       "level": "B1",
       "meaningVi": "chịu trách nhiệm về (công việc gì)",
@@ -82,7 +82,7 @@
     {
       "id": "w8-advantage",
       "word": "advantage",
-      "ipa": "/ədˈvɑːn.tɪdʒ/",
+      "ipa": "/ədˈvæn.tɪdʒ/",
       "pos": "noun",
       "level": "B1",
       "meaningVi": "lợi thế, ưu điểm",
@@ -94,7 +94,7 @@
     {
       "id": "w8-opportunity",
       "word": "opportunity",
-      "ipa": "/ˌɒp.əˈtjuː.nə.ti/",
+      "ipa": "/ˌɑː.pərˈtuː.nə.ti/",
       "pos": "noun",
       "level": "B1",
       "meaningVi": "cơ hội",
@@ -166,6 +166,21 @@
       "sentenceCompleted": "I am taking an English course to improve my speaking skills.",
       "sentenceVi": "Tôi đang học một khóa tiếng Anh để cải thiện kỹ năng nói.",
       "explanationVi": "improve (/ɪmˈpruːv/) = cải thiện, làm tốt hơn."
+    },
+    {
+      "id": "wv8-04",
+      "type": "context_fill",
+      "question": "Thank you for giving me the ______ to interview for this position.",
+      "options": ["opportunity", "experience", "advantage", "opinion"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Thank you for giving me the opportunity to interview for this position.",
+      "sentenceVi": "Cảm ơn anh/chị đã cho tôi cơ hội phỏng vấn cho vị trí này.",
+      "explanationVi": "Cụm 'give someone the opportunity to do something' = cho ai cơ hội làm gì — câu mở/kết buổi phỏng vấn rất hay dùng.",
+      "whyWrong": {
+        "1": "'experience' = kinh nghiệm, là thứ bạn có sẵn chứ không phải thứ được trao để phỏng vấn.",
+        "2": "'advantage' = lợi thế, không đi với 'to interview'.",
+        "3": "'opinion' = quan điểm, sai nghĩa."
+      }
     }
   ],
   "grammar": {
@@ -190,7 +205,8 @@
       {
         "name": "Mệnh đề quan hệ đơn giản (Who / Which)",
         "formulas": {
-          "pattern": "Người + who + V...   |   Vật/Công việc/Công cụ + which + V..."
+          "pattern": "Người + who + V...   |   Vật/Công việc/Công cụ + which + V...",
+          "that": "Khi nói có thể dùng 'that' thay cho cả who lẫn which: a tool that saves time"
         },
         "whenToUse": [
           {
@@ -269,6 +285,36 @@
         "sentenceCompleted": "My main strength is communicating with clients.",
         "sentenceVi": "Điểm mạnh chính của tôi là giao tiếp với khách hàng.",
         "explanationVi": "Cấu trúc: My main strength (Chủ ngữ) + is (to be) + communicating with clients (Danh động từ bổ ngữ)."
+      },
+      {
+        "id": "wg8-05",
+        "type": "multiple_choice",
+        "question": "The client moved the deadline to Friday, ______ we had to work overtime.",
+        "options": ["so", "because", "although", "however"],
+        "answerIndex": 0,
+        "sentenceCompleted": "The client moved the deadline to Friday, so we had to work overtime.",
+        "sentenceVi": "Khách hàng dời hạn chót lên thứ Sáu, nên chúng tôi phải làm thêm giờ.",
+        "explanationVi": "Vế sau là KẾT QUẢ của vế trước (dời hạn -> phải làm thêm) -> dùng ', so' (cho nên).",
+        "whyWrong": {
+          "1": "'because' đứng trước NGUYÊN NHÂN, nhưng 'làm thêm giờ' là kết quả chứ không phải nguyên nhân.",
+          "2": "'although' chỉ sự tương phản, không hợp quan hệ nguyên nhân – kết quả.",
+          "3": "'however' chỉ sự tương phản và phải mở câu mới ('. However, ...'), không nối hai vế bằng dấu phẩy."
+        }
+      },
+      {
+        "id": "wg8-06",
+        "type": "multiple_choice",
+        "question": "I built a tracking sheet ______ helps my team manage all the orders.",
+        "options": ["who", "which", "where", "whose"],
+        "answerIndex": 1,
+        "sentenceCompleted": "I built a tracking sheet which helps my team manage all the orders.",
+        "sentenceVi": "Tôi đã tạo một bảng theo dõi giúp nhóm quản lý toàn bộ đơn hàng.",
+        "explanationVi": "'a tracking sheet' là vật -> dùng 'which' (hoặc 'that') làm chủ ngữ cho động từ 'helps'.",
+        "whyWrong": {
+          "0": "'who' chỉ dùng cho người.",
+          "2": "'where' chỉ nơi chốn và phía sau phải có chủ ngữ riêng (where we work...).",
+          "3": "'whose' chỉ sở hữu, phía sau phải là danh từ (whose team...)."
+        }
       }
     ]
   },
@@ -277,7 +323,7 @@
     "dialogues": [
       {
         "id": "spk8-01",
-        "title": "Hội thoại: Trả lời phỏng vấn giới thiệu kinh nghiệm & điểm mạnh",
+        "title": "Hội thoại 1: Trả lời phỏng vấn giới thiệu kinh nghiệm & điểm mạnh",
         "context": "Nhà tuyển dụng hỏi bạn về kinh nghiệm trước đây và điểm mạnh của bạn.",
         "turns": [
           {
@@ -308,6 +354,41 @@
         "roleplayChallenge": {
           "promptVi": "Tự nói một đoạn ngắn 3 câu giới thiệu bản thân phỏng vấn: Số năm kinh nghiệm -> Đầu việc từng phụ trách -> Điểm mạnh của bạn.",
           "suggestedPattern": "I have [X] years of experience in... I was responsible for... My main strength is..."
+        }
+      },
+      {
+        "id": "spk8-02",
+        "title": "Hội thoại 2: Nêu ý kiến có lý do trong cuộc họp",
+        "context": "Quản lý hỏi ý kiến bạn về hai phương án ngày ra mắt sản phẩm.",
+        "turns": [
+          {
+            "speaker": "Manager",
+            "en": "We have two options for the launch: this Friday or next Monday. What do you think?",
+            "vi": "Chúng ta có hai phương án ra mắt: thứ Sáu này hoặc thứ Hai tuần sau. Em nghĩ sao?",
+            "pronunciationTip": "Ngắt nhẹ sau 'launch'; nhấn vào 'YOU' trong 'What do YOU think?'."
+          },
+          {
+            "speaker": "You",
+            "en": "In my opinion, next Monday is better because we need more time to test.",
+            "vi": "Theo em, thứ Hai tuần sau tốt hơn vì mình cần thêm thời gian để kiểm thử.",
+            "pronunciationTip": "Ngắt nhẹ sau 'In my o-PIN-ion'; nói liền 'better because' không nghỉ."
+          },
+          {
+            "speaker": "Manager",
+            "en": "However, the client wants to see the product this week.",
+            "vi": "Tuy nhiên, khách hàng muốn xem sản phẩm ngay trong tuần này.",
+            "pronunciationTip": "Ngắt rõ sau 'How-EV-er' (chỗ có dấu phẩy)."
+          },
+          {
+            "speaker": "You",
+            "en": "I understand. Although Friday is possible, it is risky. I suggest sending the client a short demo first.",
+            "vi": "Em hiểu ạ. Mặc dù thứ Sáu vẫn kịp, nhưng khá rủi ro. Em đề xuất gửi khách một bản demo ngắn trước.",
+            "pronunciationTip": "Lên giọng nhẹ ở 'possible' rồi xuống giọng ở 'RISK-y'; 'sug-GEST SEND-ing' (suggest + V-ing)."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Nêu ý kiến của bạn về một lựa chọn trong công việc bằng 2 câu: có lý do (because) và một ý tương phản (although / however).",
+          "suggestedPattern": "In my opinion, ... is better because ... Although ..., ..."
         }
       }
     ]

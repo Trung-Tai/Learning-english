@@ -5,6 +5,7 @@
   "targetScore": "8.0 - 8.5+",
   "cefr": "B1+ - B2",
   "title": "Sống Xanh & Trí Tuệ Nhân Tạo (Chủ đề trọng tâm Lớp 12)",
+  "learningGoal": "Nắm 8 từ vựng & collocation chủ đề Sống xanh – AI (lớp 12), rút gọn mệnh đề quan hệ bằng V-ing / V3 / to-V, và luyện Đọc điền Thông báo, Sắp xếp đoạn văn, Đọc hiểu có câu diễn giải ý.",
   "vocabulary": [
     {
       "id": "thpt-adopt",
@@ -155,14 +156,14 @@
       "sentenceVi": "Rác thải nhựa ở đại dương gây ra mối đe dọa nghiêm trọng đối với sinh vật biển.",
       "explanationVi": "Collocation cố định mức 8+: 'pose a threat to...' = gây ra mối đe dọa đối với...",
       "whyWrong": {
-        "0": "Không dùng 'make a threat to' trong văn viết học thuật chuẩn.",
+        "0": "'make a threat' = buông lời đe dọa ai đó (chủ ngữ là người), không dùng cho nghĩa 'gây ra mối nguy'.",
         "1": "'do' không kết hợp với 'threat'.",
         "3": "'take' không đi với 'a threat to'."
       }
     },
     {
       "id": "tv-05",
-      "type": "collocation_phrasal",
+      "type": "word_family",
       "question": "Before sharing news online, make sure it comes from a ______ source.",
       "options": ["reliable", "rely", "reliability", "reliably"],
       "answerIndex": 0,
@@ -202,13 +203,14 @@
     ],
     "whenNotToUse": [
       {
-        "rule": "KHÔNG rút gọn khi đại từ quan hệ đóng vai trò Tân ngữ mà chủ ngữ phía sau là đối tượng khác",
-        "wrong": "The report writing by Tom is clear.",
-        "right": "The report written by Tom is clear. (bị động -> V3/ed)"
+        "rule": "KHÔNG đổi thành V-ing / V3 khi đại từ quan hệ làm TÂN NGỮ (phía sau còn một chủ ngữ khác)",
+        "explanation": "Trường hợp này chỉ được lược bỏ 'which/that/whom', phải giữ nguyên chủ ngữ và động từ của mệnh đề quan hệ.",
+        "wrong": "The app developing my brother helps students learn English.",
+        "right": "The app (which) my brother developed helps students learn English."
       },
       {
-        "rule": "KHÔNG dùng V-ing nếu động từ chính đang chia bị động ngầm",
-        "explanation": "Trong bài đọc điền Thông báo/Tờ rơi, đề thường bẫy chọn giữa V-ing và V3/ed. Hãy kiểm tra xem phía sau chỗ trống có tân ngữ trực tiếp hay có giới từ 'by/from/in' không.",
+        "rule": "KHÔNG dùng V-ing khi danh từ đứng trước CHỊU tác động của hành động (nghĩa bị động)",
+        "explanation": "Đề thường bẫy chọn giữa V-ing và V3/ed. Mẹo: sau chỗ trống CÓ tân ngữ trực tiếp -> thường là V-ing; sau chỗ trống là giới từ 'by / from / at / in' -> thường là V3/ed.",
         "wrong": "Items recycling at this station must be clean.",
         "right": "Items recycled at this station must be clean."
       }
@@ -292,7 +294,7 @@
           "answerIndex": 0,
           "sentenceCompleted": "All students interested in reducing waste are invited to bring used paper and plastic bottles to the main hall.",
           "sentenceVi": "Tất cả học sinh quan tâm đến việc giảm rác thải được mời mang giấy đã qua sử dụng và chai nhựa đến hội trường chính.",
-          "explanationVi": "Cấu trúc rút gọn mệnh đề quan hệ bị động với cụm cố định 'be interested in' -> bỏ 'who are', giữ lại 'interested'.",
+          "explanationVi": "Rút gọn mệnh đề quan hệ 'who are interested in' -> bỏ 'who are', giữ lại tính từ 'interested' (cụm cố định 'be interested in' = quan tâm đến).",
           "whyWrong": {
             "1": "'interesting' mang nghĩa 'gây thú vị' (chỉ tính chất sự vật), còn chỉ cảm giác quan tâm của người phải dùng 'interested in'.",
             "2": "'interest' là danh từ/động từ nguyên thể, sai cấu trúc rút gọn trước 'in'.",

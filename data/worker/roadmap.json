@@ -16,16 +16,16 @@
           "level": "A1",
           "vocabCount": 12,
           "grammar": "Hiện tại đơn vs Hiện tại tiếp diễn (công sở)",
-          "speakingFocus": "Chào hỏi đầu ngày & báo tiến độ ngắn",
+          "speakingFocus": "Tự giới thiệu, báo tiến độ ngắn & nhờ hỗ trợ",
           "dataFile": "data/worker/unit-01-daily-work.json"
         },
         {
           "id": "worker-u02",
-          "title": "Giờ giấc, Lịch họp & Deadline",
+          "title": "Giờ giấc, Lịch họp & Đặt hẹn",
           "level": "A1",
           "vocabCount": 12,
           "grammar": "Giới từ thời gian (at/on/in) & Câu hỏi Wh-",
-          "speakingFocus": "Hỏi lịch họp và xác nhận giờ hẹn",
+          "speakingFocus": "Đặt lịch họp và xin dời hẹn",
           "dataFile": "data/worker/unit-02-schedule-meetings.json"
         }
       ]
@@ -40,7 +40,7 @@
           "title": "Báo cáo việc đã làm hôm qua",
           "level": "A2",
           "vocabCount": 10,
-          "grammar": "Quá khứ đơn (V2/ed) & Bẫy didn't + V-nguyên",
+          "grammar": "Quá khứ đơn (V2/ed, was/were) & Bẫy 'didn't + V2'",
           "speakingFocus": "Kể lại sự cố hoặc công việc đã xử lý",
           "dataFile": "data/worker/unit-03-past-report.json"
         },
@@ -67,14 +67,14 @@
     {
       "stage": 3,
       "name": "Chặng 3: Giao Tiếp Công Việc Thực Chiến (Tuần 9 - 14)",
-      "goal": "Biết nhờ vả lịch sự, xin nghỉ phép, họp ngắn (Daily standup) và viết tin nhắn/email ngắn.",
+      "goal": "Biết nhờ vả lịch sự, xin nghỉ phép, nêu vấn đề và đề xuất giải pháp trong cuộc họp ngắn.",
       "units": [
         {
           "id": "worker-u06",
           "title": "Nhờ hỗ trợ & Xin phép lịch sự",
           "level": "A2+",
           "vocabCount": 10,
-          "grammar": "Động từ khuyết thiếu (Can, Could, Would you mind, Have to)",
+          "grammar": "Nhờ vả & xin phép lịch sự (Could, Would you mind, May I) & Have to / Must",
           "speakingFocus": "Nhờ đồng nghiệp check file, xin nghỉ phép",
           "dataFile": "data/worker/unit-06-requests-leave.json"
         },
@@ -100,7 +100,7 @@
           "level": "B1",
           "vocabCount": 10,
           "grammar": "Liên từ nối ý (because, so, however, although) & Mệnh đề quan hệ",
-          "speakingFocus": "Giới thiệu kinh nghiệm, điểm mạnh và xử lý tình huống",
+          "speakingFocus": "Giới thiệu kinh nghiệm, điểm mạnh & nêu ý kiến có lý do",
           "dataFile": "data/worker/unit-08-opinions-interview.json"
         }
       ]

@@ -10,7 +10,7 @@
     {
       "id": "w6-day-off",
       "word": "day off",
-      "ipa": "/deɪ ɒf/",
+      "ipa": "/deɪ ɔːf/",
       "pos": "noun phrase",
       "level": "A2",
       "meaningVi": "ngày nghỉ phép",
@@ -34,7 +34,7 @@
     {
       "id": "w6-work-from-home",
       "word": "work from home",
-      "ipa": "/wɜːrk frəm həʊm/",
+      "ipa": "/wɜːrk frəm hoʊm/",
       "pos": "verb phrase",
       "level": "A2",
       "meaningVi": "làm việc từ xa tại nhà (WFH)",
@@ -46,7 +46,7 @@
     {
       "id": "w6-hand-over",
       "word": "hand over",
-      "ipa": "/hænd ˈəʊ.vər/",
+      "ipa": "/hænd ˈoʊ.vər/",
       "pos": "phrasal verb",
       "level": "B1",
       "meaningVi": "bàn giao (công việc cho người khác)",
@@ -145,14 +145,14 @@
       "id": "wv6-02",
       "type": "context_fill",
       "question": "I cannot open the Google Doc. Could you grant me ______ to view it?",
-      "options": ["permission", "favor", "leave", "urgent"],
+      "options": ["permission", "favor", "day off", "urgent"],
       "answerIndex": 0,
       "sentenceCompleted": "I cannot open the Google Doc. Could you grant me permission to view it?",
       "sentenceVi": "Tôi không mở được Google Doc. Bạn có thể cấp quyền cho tôi xem tài liệu được không?",
       "explanationVi": "Cụm 'grant someone permission to do something' = cấp quyền cho ai làm gì.",
       "whyWrong": {
         "1": "'favor' là sự giúp đỡ, không đi với 'grant me favor to view'.",
-        "2": "'leave' là nghỉ phép.",
+        "2": "'day off' là ngày nghỉ, không hợp nghĩa cấp quyền xem tài liệu.",
         "3": "'urgent' là tính từ (khẩn cấp), không phải danh từ."
       }
     },
@@ -166,12 +166,27 @@
       "sentenceCompleted": "I will hand over my urgent tasks to Lan before my leave.",
       "sentenceVi": "Tôi sẽ bàn giao các việc gấp cho Lan trước khi nghỉ phép.",
       "explanationVi": "hand over = bàn giao lại cho người khác phụ trách."
+    },
+    {
+      "id": "wv6-04",
+      "type": "context_fill",
+      "question": "Could you ______ for me on Friday? I will be on annual leave.",
+      "options": ["cover", "assist", "hand", "favor"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Could you cover for me on Friday? I will be on annual leave.",
+      "sentenceVi": "Thứ Sáu bạn trực thay mình được không? Mình sẽ nghỉ phép năm.",
+      "explanationVi": "'cover for someone' = làm thay, trực thay khi ai đó vắng mặt.",
+      "whyWrong": {
+        "1": "'assist' đi thẳng với tân ngữ (assist me), không có 'for'.",
+        "2": "'hand' phải đi với 'over' (hand over tasks) và mang nghĩa bàn giao.",
+        "3": "'favor' là danh từ (do me a favor), không dùng như động từ sau 'Could you'."
+      }
     }
   ],
   "grammar": {
     "id": "g-polite-requests-modals",
     "title": "Động từ khuyết thiếu & Câu nhờ vả lịch sự (Could / Would you mind / Have to)",
-    "summary": "Khi đi làm, hạn chế nói 'Help me' hay 'Give me' trống không. Hãy dùng 'Could you...', 'Would you mind + V-ing...', hoặc 'Would you like...' để câu nói lịch sự, chuyên nghiệp ngay lập tức.",
+    "summary": "Khi đi làm, hạn chế nói 'Help me' hay 'Give me' trống không. Hãy dùng 'Could you...' / 'Would you mind + V-ing...' để nhờ vả và 'Could I / May I...' để xin phép — câu nói lịch sự, chuyên nghiệp ngay lập tức.",
     "tenses": [
       {
         "name": "3 Mẫu câu nhờ vả & xin phép chuẩn công sở",
@@ -196,13 +211,20 @@
       {
         "name": "Have to vs Must (Phải làm gì)",
         "formulas": {
-          "obligation": "S + have/has to + V-nguyên  (Bắt buộc do quy định / khách quan)"
+          "haveTo": "S + have/has to + V-nguyên  (Phải làm do công việc, lịch, hoàn cảnh — dùng nhiều nhất khi nói)",
+          "must": "S + must + V-nguyên  (Bắt buộc mạnh: nội quy, quy định an toàn, bảo mật)",
+          "negative": "don't/doesn't have to = KHÔNG CẦN làm   ≠   must not (mustn't) = CẤM làm"
         },
         "whenToUse": [
           {
-            "situation": "Giải thích lý do bận / phải làm theo quy định công ty",
+            "situation": "Giải thích lý do bận / việc phải làm cho kịp hạn",
             "en": "Sorry, I have to submit this report before 4 PM.",
             "vi": "Xin lỗi, tôi phải nộp báo cáo này trước 4 giờ chiều."
+          },
+          {
+            "situation": "Phân biệt 'không cần' với 'cấm'",
+            "en": "You don't have to join the call. / You must not share your password.",
+            "vi": "Bạn không cần tham gia cuộc gọi đâu. / Bạn không được chia sẻ mật khẩu."
           }
         ]
       }
@@ -275,6 +297,36 @@
         "sentenceCompleted": "Could I work from home tomorrow?",
         "sentenceVi": "Ngày mai em làm việc tại nhà được không ạ?",
         "explanationVi": "Câu hỏi xin phép lịch sự: Could + S (I) + V-nguyên (work from home) + Thời gian (tomorrow)?"
+      },
+      {
+        "id": "wg6-05",
+        "type": "multiple_choice",
+        "question": "A: 'Would you mind covering for me this afternoon?' — B: '______. I am free after 2 PM.'",
+        "options": ["Yes, I would", "Not at all", "No, I can't", "Yes, I mind"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Would you mind covering for me this afternoon? — Not at all. I am free after 2 PM.",
+        "sentenceVi": "Chiều nay phiền bạn trực thay mình được không? — Không phiền gì đâu. Sau 2 giờ mình rảnh.",
+        "explanationVi": "'Would you mind...?' nghĩa đen là 'Bạn có phiền không?' -> đồng ý giúp thì trả lời 'Not at all / No problem' (không phiền).",
+        "whyWrong": {
+          "0": "'Yes, I would' = 'Có, tôi thấy phiền' -> thành ra từ chối, mâu thuẫn với 'I am free'.",
+          "2": "'No, I can't' là lời từ chối, mâu thuẫn với 'I am free after 2 PM'.",
+          "3": "'Yes, I mind' = 'Tôi thấy phiền', vừa thô vừa trái nghĩa."
+        }
+      },
+      {
+        "id": "wg6-06",
+        "type": "multiple_choice",
+        "question": "You ______ come to the office on Friday. You can work from home if you want.",
+        "options": ["don't have to", "must not", "have to", "must"],
+        "answerIndex": 0,
+        "sentenceCompleted": "You don't have to come to the office on Friday. You can work from home if you want.",
+        "sentenceVi": "Thứ Sáu bạn không cần lên văn phòng. Bạn có thể làm ở nhà nếu muốn.",
+        "explanationVi": "Câu sau cho quyền lựa chọn ('if you want') -> không bắt buộc -> 'don't have to' (không cần).",
+        "whyWrong": {
+          "1": "'must not' = CẤM lên văn phòng, quá mạnh và trái với ý 'nếu muốn'.",
+          "2": "'have to' = bắt buộc phải đến, mâu thuẫn với câu sau.",
+          "3": "'must' = bắt buộc phải đến, mâu thuẫn với câu sau."
+        }
       }
     ]
   },
@@ -283,12 +335,12 @@
     "dialogues": [
       {
         "id": "spk6-01",
-        "title": "Hội thoại: Xin nghỉ phép & Bàn giao việc cho đồng nghiệp",
+        "title": "Hội thoại 1: Xin nghỉ phép & Bàn giao việc cho đồng nghiệp",
         "context": "Bạn xin sếp nghỉ phép 1 ngày và báo đã nhờ đồng nghiệp trực thay.",
         "turns": [
           {
             "speaker": "You",
-            "en": "Hi anh Nam, could I take a day off this Friday?",
+            "en": "Hi Nam, could I take a day off this Friday?",
             "vi": "Chào anh Nam, thứ Sáu này em xin nghỉ phép một ngày được không ạ?",
             "pronunciationTip": "Ngắt nhẹ sau tên người; nhấn vào 'DAY off' và 'FRI-day'."
           },
@@ -306,8 +358,49 @@
           }
         ],
         "roleplayChallenge": {
-          "promptVi": "Tự nói 1 câu nhờ đồng nghiệp bằng 'Would you mind...' (ví dụ: phiền kiểm tra giúp file báo cáo).",
-          "suggestedPattern": "Would you mind checking [something] for me?"
+          "promptVi": "Tự nói 2 câu: xin sếp cho làm việc tại nhà sáng mai và nêu lý do bằng 'have to'.",
+          "suggestedPattern": "Could I work from home tomorrow morning? I have to [V]..."
+        }
+      },
+      {
+        "id": "spk6-02",
+        "title": "Hội thoại 2: Nhờ đồng nghiệp kiểm tra giúp file",
+        "context": "Bạn cần đồng nghiệp xem lại báo cáo gấp trước khi gửi cho sếp.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "Hi Linh, sorry to bother you. Could you do me a favor?",
+            "vi": "Chào Linh, xin lỗi làm phiền bạn. Bạn giúp mình một việc được không?",
+            "pronunciationTip": "Nối 'Could you' thành /kʊdʒuː/; nhấn 'FA-vor'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "Sure. What do you need?",
+            "vi": "Được chứ. Bạn cần gì?",
+            "pronunciationTip": "Xuống giọng ở cuối câu hỏi Wh-: 'What do you NEED?'."
+          },
+          {
+            "speaker": "You",
+            "en": "Would you mind checking this report for me? It is quite urgent.",
+            "vi": "Phiền bạn kiểm tra giúp mình báo cáo này được không? Việc này khá gấp.",
+            "pronunciationTip": "Nối 'Would you' thành /wʊdʒuː/; nhấn 'CHECK-ing' và 'UR-gent'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "Not at all. I will send you my comments in 20 minutes.",
+            "vi": "Không phiền gì đâu. 20 phút nữa mình gửi nhận xét cho bạn nhé.",
+            "pronunciationTip": "Nối liền 'Not at all' thành /ˌnɑː.t̬ə.ˈt̬ɑːl/."
+          },
+          {
+            "speaker": "You",
+            "en": "Thank you so much. I really appreciate it.",
+            "vi": "Cảm ơn bạn nhiều. Mình rất biết ơn.",
+            "pronunciationTip": "Nhấn 'ap-PRE-ci-ate' và nối 'appreciate it'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự nói 1 câu nhờ đồng nghiệp bằng 'Would you mind...' (ví dụ: phiền gửi giúp mình đường link, phiền trực thay mình chiều nay).",
+          "suggestedPattern": "Sorry to bother you. Would you mind [V-ing] ... for me?"
         }
       }
     ]

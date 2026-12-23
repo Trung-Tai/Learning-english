@@ -5,6 +5,7 @@
   "targetScore": "8.5 - 9.5+",
   "cefr": "B2",
   "title": "Luyện Đề Phân Loại 9+ (Đọc điền khuyết & Bài đọc dài GDPT 2018)",
+  "learningGoal": "Luyện 2 dạng phân loại khó nhất của đề 2025+: Đọc điền cụm từ / câu vào đoạn văn (câu 18-22) và Bài đọc dài có chèn câu & suy luận (câu 31-40).",
   "examPractice": {
     "clozeText": {
       "title": "Dạng 4: Đọc điền khuyết đoạn văn dài (5 câu - Chủ đề Nghề nghiệp & Học tập suốt đời)",
@@ -117,7 +118,7 @@
           "question": "Where in the passage does the following sentence best fit?\n\"As urban heatwaves intensify, however, planners are realizing that concrete waterways actually trap heat rather than cool surrounding neighborhoods.\"",
           "options": ["[I]", "[II]", "[III]", "[IV]"],
           "answerIndex": 0,
-          "evidenceQuote": "While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces. [I] In response, a growing number of cities are now embracing 'daylighting'...",
+          "evidenceQuote": "While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces. [I] In response, a growing number of cities are now embracing 'daylighting'",
           "explanationVi": "Câu cần chèn bổ sung thêm một nhược điểm của kênh bê tông ('concrete waterways actually trap heat') nối tiếp ngay sau các nhược điểm ở câu trước ('wiped out riverside ecosystems...'), và ngay trước cụm 'In response' (Để đáp lại thực trạng đó, các thành phố bắt đầu áp dụng daylighting) -> Vị trí [I] khớp mạch logic nhất.",
           "whyWrong": {
             "1": "Vị trí [II] nằm sau khi đã giới thiệu giải pháp 'daylighting', đặt câu chê kênh bê tông ở đây bị ngược mạch.",
@@ -146,7 +147,7 @@
         },
         {
           "number": 3,
-          "skill": "Detail / Negation (Thông tin chi tiết)",
+          "skill": "Detail (Thông tin chi tiết)",
           "question": "According to paragraph 2, what happened after Seoul removed the elevated highway?",
           "options": [
             "Nearby businesses suffered a permanent economic collapse.",

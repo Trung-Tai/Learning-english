@@ -5,7 +5,7 @@
   "level": "A2",
   "title": "Báo cáo việc đã làm hôm qua (Quá khứ đơn)",
   "estimatedMinutes": 20,
-  "learningGoal": "Nắm 12 động từ & từ vựng hay dùng khi báo cáo việc đã xử lý, chia đúng Quá khứ đơn (V2/ed) và tránh bẫy 'didn't + V2'.",
+  "learningGoal": "Nắm 10 động từ & từ vựng hay dùng khi báo cáo việc đã xử lý, chia đúng Quá khứ đơn (V2/ed, was/were), tránh bẫy 'didn't + V2' và kể lại được việc đã làm hôm qua.",
   "vocabulary": [
     {
       "id": "w3-finish",
@@ -49,7 +49,7 @@
     {
       "id": "w3-solve",
       "word": "solve",
-      "ipa": "/sɒlv/",
+      "ipa": "/sɑːlv/",
       "pos": "verb",
       "level": "A2",
       "pastForm": "solved",
@@ -114,7 +114,7 @@
     {
       "id": "w3-prepare",
       "word": "prepare",
-      "ipa": "/prɪˈpeər/",
+      "ipa": "/prɪˈper/",
       "pos": "verb",
       "level": "A2",
       "pastForm": "prepared",
@@ -179,6 +179,32 @@
         "1": "'missed' (bỏ lỡ) không hợp nghĩa.",
         "3": "'failed' (thất bại) trái nghĩa với 'Good news'."
       }
+    },
+    {
+      "id": "wv3-04",
+      "type": "context_fill",
+      "question": "Sorry for the ______. Your order will arrive tomorrow morning.",
+      "options": ["delay", "feedback", "approve", "solve"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Sorry for the delay. Your order will arrive tomorrow morning.",
+      "sentenceVi": "Xin lỗi vì sự chậm trễ. Đơn hàng của bạn sẽ đến vào sáng mai.",
+      "explanationVi": "Cụm xin lỗi cố định 'Sorry for the delay' = xin lỗi vì sự chậm trễ. Ở đây 'delay' là danh từ.",
+      "whyWrong": {
+        "1": "'feedback' = góp ý, phản hồi; không hợp nghĩa xin lỗi vì hàng đến muộn.",
+        "2": "'approve' là động từ, không đứng sau mạo từ 'the'.",
+        "3": "'solve' là động từ, không đứng sau mạo từ 'the'."
+      }
+    },
+    {
+      "id": "wv3-05",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'phê duyệt, thông qua (đề xuất, yêu cầu)'",
+      "hintFirstLetter": "a______",
+      "answer": "approve",
+      "acceptVariants": ["approve"],
+      "sentenceCompleted": "The director approved our proposal this morning.",
+      "sentenceVi": "Giám đốc đã phê duyệt đề xuất của chúng ta sáng nay.",
+      "explanationVi": "approve (/əˈpruːv/) = phê duyệt; quá khứ: approved. Hay gặp dạng 'get approved' = được duyệt."
     }
   ],
   "grammar": {
@@ -218,8 +244,14 @@
       {
         "rule": "KHÔNG viết 'discuss about' hay 'reply email' thiếu 'to'",
         "explanation": "'discuss' đi thẳng với tân ngữ (không có 'about'); 'reply' cần 'to' trước người/email được trả lời.",
-        "wrong": "We discussed about the plan.",
-        "right": "We discussed the plan."
+        "wrong": "We discussed about the plan. / I replied the email.",
+        "right": "We discussed the plan. / I replied to the email."
+      },
+      {
+        "rule": "KHÔNG dùng 'did / didn't' với 'was / were'",
+        "explanation": "Động từ 'to be' ở quá khứ tự tạo câu phủ định và câu hỏi: wasn't / weren't, Was / Were + S ...? (I/He/She/It + was; You/We/They + were).",
+        "wrong": "I didn't was in the office. / Did you were busy?",
+        "right": "I wasn't in the office. / Were you busy?"
       }
     ],
     "exercises": [
@@ -277,6 +309,41 @@
         "sentenceCompleted": "I sent the contract yesterday.",
         "sentenceVi": "Tôi đã gửi hợp đồng vào ngày hôm qua.",
         "explanationVi": "Cấu trúc Quá khứ đơn: Chủ ngữ (I) + V2 (sent) + Tân ngữ (the contract) + Thời gian (yesterday)."
+      },
+      {
+        "id": "wg3-05",
+        "type": "multiple_choice",
+        "question": "The client ______ very happy with our demo last Friday.",
+        "options": ["is", "was", "were", "did"],
+        "answerIndex": 1,
+        "sentenceCompleted": "The client was very happy with our demo last Friday.",
+        "sentenceVi": "Thứ Sáu tuần trước khách hàng đã rất hài lòng với buổi demo của chúng ta.",
+        "explanationVi": "Có mốc quá khứ 'last Friday' và sau chỗ trống là tính từ 'happy' -> dùng 'to be' quá khứ; 'The client' số ít -> 'was'.",
+        "whyWrong": {
+          "0": "'is' là Hiện tại đơn, sai mốc 'last Friday'.",
+          "2": "'were' dùng cho You/We/They, còn 'The client' là số ít.",
+          "3": "'did' là trợ động từ của động từ thường, không đứng trước tính từ 'happy'."
+        }
+      },
+      {
+        "id": "wg3-06",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp để báo cáo cuộc họp hôm qua:",
+        "options": [
+          "We discussed about the budget yesterday.",
+          "We discussed the budget yesterday.",
+          "We discuss the budget yesterday.",
+          "We did discussed the budget yesterday."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "We discussed the budget yesterday.",
+        "sentenceVi": "Hôm qua chúng tôi đã thảo luận về ngân sách.",
+        "explanationVi": "Quá khứ đơn của 'discuss' là 'discussed', và 'discuss' đi thẳng với tân ngữ, không có 'about'.",
+        "whyWrong": {
+          "0": "Thừa 'about': 'discuss' đi thẳng với tân ngữ.",
+          "2": "'discuss' là Hiện tại đơn, sai mốc 'yesterday'.",
+          "3": "Câu khẳng định không dùng 'did' kèm V-ed ('did discussed')."
+        }
       }
     ]
   },
@@ -285,7 +352,7 @@
     "dialogues": [
       {
         "id": "spk3-01",
-        "title": "Hội thoại: Báo cáo nhanh đầu ngày (Stand-up Report)",
+        "title": "Hội thoại 1: Báo cáo nhanh đầu ngày (Stand-up Report)",
         "context": "Bạn báo cáo với quản lý những việc đã làm hôm qua.",
         "turns": [
           {
@@ -316,6 +383,41 @@
         "roleplayChallenge": {
           "promptVi": "Tự báo cáo 2 việc bạn đã làm xong hôm qua (ví dụ: đã kiểm tra email và đã giải quyết sự cố).",
           "suggestedPattern": "Yesterday, I checked... and solved..."
+        }
+      },
+      {
+        "id": "spk3-02",
+        "title": "Hội thoại 2: Kể lại một sự cố đã xử lý",
+        "context": "Đồng nghiệp hỏi bạn về đơn hàng bị giao trễ hôm qua.",
+        "turns": [
+          {
+            "speaker": "Colleague",
+            "en": "What happened with the delivery yesterday?",
+            "vi": "Hôm qua vụ giao hàng bị sao thế?",
+            "pronunciationTip": "Đuôi '-ed' của 'happened' chỉ là âm /d/ nhẹ: /ˈhæp.ənd/, không đọc thành 'hap-pen-ed'."
+          },
+          {
+            "speaker": "You",
+            "en": "Heavy rain delayed the truck, so the order arrived two hours late.",
+            "vi": "Mưa lớn làm xe tải bị chậm, nên đơn hàng đến trễ hai tiếng.",
+            "pronunciationTip": "'delayed' và 'arrived' đều kết thúc bằng âm /d/; nhấn 'TWO HOURS late'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "Did you call the customer?",
+            "vi": "Bạn có gọi cho khách không?",
+            "pronunciationTip": "Nối 'Did you' thành /dɪdʒuː/; sau 'Did' động từ giữ nguyên mẫu 'call'."
+          },
+          {
+            "speaker": "You",
+            "en": "Yes, I called them right away and solved the problem. They were happy with our support.",
+            "vi": "Có, mình gọi cho họ ngay và giải quyết xong vấn đề. Họ hài lòng với sự hỗ trợ của bên mình.",
+            "pronunciationTip": "'called' /kɑːld/ và 'solved' /sɑːlvd/: bật nhẹ âm /d/ cuối, không thêm âm tiết."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Kể lại 1 sự cố nhỏ trong công việc bằng 2 câu: chuyện gì đã xảy ra và bạn đã xử lý thế nào.",
+          "suggestedPattern": "Yesterday, ... was delayed / I missed..., so I called... and solved..."
         }
       }
     ]

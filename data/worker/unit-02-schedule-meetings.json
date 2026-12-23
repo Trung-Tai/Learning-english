@@ -82,7 +82,7 @@
     {
       "id": "w-on-time",
       "word": "on time",
-      "ipa": "/ɒn taɪm/",
+      "ipa": "/ɑːn taɪm/",
       "pos": "phrase",
       "level": "A2",
       "meaningVi": "đúng giờ",
@@ -94,7 +94,7 @@
     {
       "id": "w-postpone",
       "word": "postpone",
-      "ipa": "/pəʊstˈpəʊn/",
+      "ipa": "/poʊstˈpoʊn/",
       "pos": "verb",
       "level": "B1",
       "meaningVi": "hoãn lại",
@@ -205,6 +205,32 @@
       "sentenceCompleted": "The client had to cancel today's meeting.",
       "sentenceVi": "Khách hàng phải hủy cuộc họp hôm nay.",
       "explanationVi": "cancel (/ˈkæn.səl/) = hủy bỏ."
+    },
+    {
+      "id": "wv2-05",
+      "type": "context_fill",
+      "question": "Sorry, I am ______ late because of the traffic. I will be there in 10 minutes.",
+      "options": ["running", "reminding", "inviting", "canceling"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Sorry, I am running late because of the traffic. I will be there in 10 minutes.",
+      "sentenceVi": "Xin lỗi, mình đang bị trễ vì kẹt xe. 10 phút nữa mình sẽ tới.",
+      "explanationVi": "Cụm cố định 'be running late' = đang bị trễ giờ (dùng để báo trước khi đến muộn).",
+      "whyWrong": {
+        "1": "'remind' = nhắc nhở, cần có tân ngữ (remind someone), không ghép với 'late'.",
+        "2": "'invite' = mời, không hợp nghĩa báo trễ.",
+        "3": "'cancel' = hủy, cần có tân ngữ (cancel a meeting), không ghép với 'late'."
+      }
+    },
+    {
+      "id": "wv2-06",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'rảnh, có thể tham gia (vào giờ đó)'",
+      "hintFirstLetter": "a________",
+      "answer": "available",
+      "acceptVariants": ["available"],
+      "sentenceCompleted": "Are you available tomorrow morning?",
+      "sentenceVi": "Sáng mai bạn có rảnh không?",
+      "explanationVi": "available (/əˈveɪ.lə.bəl/) = rảnh, sẵn sàng. Nghe chuyên nghiệp hơn 'free' khi hẹn lịch công việc."
     }
   ],
   "grammar": {
@@ -295,7 +321,7 @@
         "id": "wg2-03",
         "type": "multiple_choice",
         "question": "Let's meet ______ Wednesday morning to check the budget.",
-        "options": ["in", "at", "on", "no preposition"],
+        "options": ["in", "at", "on", "to"],
         "answerIndex": 2,
         "sentenceCompleted": "Let's meet on Wednesday morning to check the budget.",
         "sentenceVi": "Hãy gặp nhau vào sáng thứ Tư để kiểm tra ngân sách nhé.",
@@ -303,7 +329,7 @@
         "whyWrong": {
           "0": "'in' chỉ dùng khi nói chung chung 'in the morning', có thêm thứ 'Wednesday' phải đổi sang 'on'.",
           "1": "'at' chỉ dùng cho giờ cụ thể.",
-          "3": "Thiếu giới từ 'on' trước ngày cụ thể (chỉ bỏ giới từ với today/tomorrow/next...)."
+          "3": "'to' chỉ điểm đến hoặc mốc dời lịch (move the call to Friday), không dùng để nói thời điểm gặp nhau."
         }
       },
       {
@@ -335,6 +361,56 @@
         "sentenceCompleted": "What time does the meeting start?",
         "sentenceVi": "Mấy giờ cuộc họp bắt đầu?",
         "explanationVi": "Cấu trúc câu hỏi Wh-: Wh- (What time) + trợ động từ (does) + Chủ ngữ (the meeting) + động từ nguyên mẫu (start)?"
+      },
+      {
+        "id": "wg2-06",
+        "type": "multiple_choice",
+        "question": "______ is the client meeting? — It is in Room B on the third floor.",
+        "options": ["When", "Where", "What time", "Who"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Where is the client meeting? — It is in Room B on the third floor.",
+        "sentenceVi": "Cuộc họp với khách hàng ở đâu? — Ở phòng B trên tầng ba.",
+        "explanationVi": "Câu trả lời nêu ĐỊA ĐIỂM ('in Room B') -> câu hỏi phải dùng 'Where'.",
+        "whyWrong": {
+          "0": "'When' hỏi thời gian, nhưng câu trả lời lại nói về phòng họp.",
+          "2": "'What time' hỏi giờ cụ thể, không khớp với câu trả lời về địa điểm.",
+          "3": "'Who' hỏi về người, không khớp với câu trả lời."
+        }
+      },
+      {
+        "id": "wg2-07",
+        "type": "multiple_choice",
+        "question": "I am in a call now. I will send you the invite ______ 10 minutes.",
+        "options": ["in", "on", "at", "since"],
+        "answerIndex": 0,
+        "sentenceCompleted": "I am in a call now. I will send you the invite in 10 minutes.",
+        "sentenceVi": "Mình đang trong cuộc gọi. 10 phút nữa mình sẽ gửi lời mời cho bạn.",
+        "explanationVi": "'in + khoảng thời gian' = sau bao lâu nữa (in 10 minutes = 10 phút nữa).",
+        "whyWrong": {
+          "1": "'on' dùng cho thứ/ngày (on Monday), không đi với khoảng thời gian.",
+          "2": "'at' dùng cho giờ cụ thể (at 10 AM), không đi với '10 minutes'.",
+          "3": "'since' = kể từ một mốc trong quá khứ, không dùng cho việc sắp làm."
+        }
+      },
+      {
+        "id": "wg2-08",
+        "type": "error_spot",
+        "question": "Chọn câu hỏi ĐÚNG ngữ pháp để hỏi địa điểm buổi đào tạo:",
+        "options": [
+          "Where the training takes place?",
+          "Where does the training take place?",
+          "Where does the training takes place?",
+          "Where is the training take place?"
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "Where does the training take place?",
+        "sentenceVi": "Buổi đào tạo diễn ra ở đâu?",
+        "explanationVi": "Câu hỏi Wh- với động từ thường: Wh- + do/does + S + V-nguyên? Đã có 'does' thì động từ chính 'take' không thêm 's'.",
+        "whyWrong": {
+          "0": "Thiếu trợ động từ 'does' (đây là trật tự của câu kể, không phải câu hỏi).",
+          "2": "Đã có 'does' thì không chia 'takes' nữa.",
+          "3": "Không ghép 'is' với động từ nguyên mẫu 'take'."
+        }
       }
     ]
   },
@@ -373,24 +449,30 @@
       {
         "id": "spk2-02",
         "title": "Hội thoại 2: Xin dời lịch họp",
-        "context": "Bạn bị kẹt lịch đột xuất và cần dời cuộc họp sang giờ khác.",
+        "context": "Bạn có việc gấp phát sinh và cần dời cuộc họp sang giờ khác.",
         "turns": [
           {
             "speaker": "You",
-            "en": "Sorry, I am running 15 minutes late. Can we reschedule to 3 PM?",
-            "vi": "Xin lỗi, mình bị trễ 15 phút. Chúng ta dời sang 3 giờ chiều được không?",
-            "pronunciationTip": "Nhấn '15 MIN-utes LATE' và 'RE-sched-ule'."
+            "en": "Sorry, something urgent came up. Can we reschedule our meeting to 3 PM?",
+            "vi": "Xin lỗi, mình có việc gấp phát sinh. Chúng ta dời cuộc họp sang 3 giờ chiều được không?",
+            "pronunciationTip": "Nhấn 'UR-gent' và 're-SCHED-ule' (trọng âm rơi vào 'SCHED', không phải 'RE')."
           },
           {
             "speaker": "Colleague",
             "en": "No problem. Let's meet at 3 PM in Room B.",
             "vi": "Không sao đâu. Gặp nhau lúc 3 giờ chiều ở phòng B nhé.",
             "pronunciationTip": "Rõ giới từ 'AT 3 PM' và 'IN Room B'."
+          },
+          {
+            "speaker": "You",
+            "en": "Thank you. I will update the calendar invite right now.",
+            "vi": "Cảm ơn bạn. Mình sẽ cập nhật lời mời trên lịch ngay bây giờ.",
+            "pronunciationTip": "Nhấn 'up-DATE' và 'CAL-en-dar IN-vite' (danh từ 'invite' nhấn âm đầu)."
           }
         ],
         "roleplayChallenge": {
-          "promptVi": "Tự nói câu xin lỗi vì đến trễ 10 phút và đề xuất dời cuộc gọi sang ngày mai.",
-          "suggestedPattern": "Sorry, I am running 10 minutes late. Can we reschedule the call to tomorrow?"
+          "promptVi": "Tự nói câu xin lỗi vì có việc gấp và đề xuất dời cuộc gọi sang sáng mai.",
+          "suggestedPattern": "Sorry, something urgent came up. Can we reschedule the call to tomorrow morning?"
         }
       }
     ]

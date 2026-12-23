@@ -62,7 +62,7 @@
     {
       "id": "w5-upload",
       "word": "upload",
-      "ipa": "/ʌpˈləʊd/",
+      "ipa": "/ʌpˈloʊd/",
       "pos": "verb",
       "level": "A2",
       "pastParticiple": "uploaded",
@@ -173,6 +173,21 @@
       "sentenceCompleted": "Have you submitted your timesheet yet?",
       "sentenceVi": "Bạn đã nộp bảng chấm công chưa?",
       "explanationVi": "submit (/səbˈmɪt/) = nộp. Lưu ý quá khứ/V3 gấp đôi chữ 't': submitted."
+    },
+    {
+      "id": "wv5-04",
+      "type": "context_fill",
+      "question": "Please find the invoice ______ to this email.",
+      "options": ["attached", "submitted", "signed", "uploaded"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Please find the invoice attached to this email.",
+      "sentenceVi": "Vui lòng xem hóa đơn được đính kèm trong email này.",
+      "explanationVi": "Cụm email cố định 'Please find ... attached' = vui lòng xem file đính kèm; 'attach something to an email'.",
+      "whyWrong": {
+        "1": "'submitted' = đã nộp (báo cáo, đơn từ), không đi với 'to this email'.",
+        "2": "'signed' = đã ký, không hợp nghĩa gửi kèm file.",
+        "3": "'uploaded' dùng khi tải lên hệ thống/Drive (upload to Drive), không dùng cho file gửi kèm email."
+      }
     }
   ],
   "grammar": {
@@ -244,7 +259,7 @@
         "whyWrong": {
           "1": "Thiếu 'has' và chưa chia 'uploaded'.",
           "2": "'have' dùng cho I/you/we/they, còn 'Tuan' số ít phải dùng 'has'.",
-          "3": "Ý câu muốn báo việc VỪA mới xong ('just'), dùng 'uploaded yesterday' không hợp ngữ cảnh trấn an tức thì."
+          "3": "Sai trật tự từ: trạng từ thời gian 'yesterday' không chen giữa động từ và tân ngữ ('uploaded yesterday the slides')."
         }
       },
       {
@@ -276,6 +291,36 @@
         "sentenceCompleted": "I have already attached the invoice.",
         "sentenceVi": "Tôi đã đính kèm hóa đơn rồi.",
         "explanationVi": "Vị trí chuẩn của 'already': S (I) + have + already + V3/ed (attached) + Tân ngữ (the invoice)."
+      },
+      {
+        "id": "wg5-05",
+        "type": "multiple_choice",
+        "question": "A: 'Did the client get the invoice?' — B: 'Not yet. I ______ it yet.'",
+        "options": ["haven't sent", "didn't sent", "haven't send", "don't sent"],
+        "answerIndex": 0,
+        "sentenceCompleted": "Not yet. I haven't sent it yet.",
+        "sentenceVi": "Chưa. Tôi vẫn chưa gửi nó.",
+        "explanationVi": "Việc CHƯA làm tính đến hiện tại + 'yet' -> phủ định Hiện tại hoàn thành: haven't + V3 (sent).",
+        "whyWrong": {
+          "1": "Sau 'didn't' phải là V-nguyên ('send'), không dùng 'sent'.",
+          "2": "Sau 'haven't' phải là V3 'sent', không dùng nguyên mẫu 'send'.",
+          "3": "'don't' là Hiện tại đơn và không đi với V3 'sent'."
+        }
+      },
+      {
+        "id": "wg5-06",
+        "type": "multiple_choice",
+        "question": "We ______ the contract last Monday, and the client has already paid the deposit.",
+        "options": ["signed", "have signed", "has signed", "sign"],
+        "answerIndex": 0,
+        "sentenceCompleted": "We signed the contract last Monday, and the client has already paid the deposit.",
+        "sentenceVi": "Chúng tôi đã ký hợp đồng thứ Hai tuần trước, và khách hàng đã thanh toán tiền đặt cọc rồi.",
+        "explanationVi": "Vế đầu có mốc quá khứ rõ ràng 'last Monday' -> Quá khứ đơn 'signed'. Vế sau không có mốc thời gian, nhấn kết quả -> 'has already paid'.",
+        "whyWrong": {
+          "1": "Không dùng Hiện tại hoàn thành với mốc quá khứ đã kết thúc 'last Monday'.",
+          "2": "Sai cả thì (có 'last Monday') lẫn ngôi ('We' không đi với 'has').",
+          "3": "'sign' là Hiện tại đơn, sai mốc 'last Monday'."
+        }
       }
     ]
   },
