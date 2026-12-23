@@ -1,0 +1,322 @@
+{
+  "unitId": "worker-u05",
+  "track": "worker_fast_track",
+  "stage": 2,
+  "level": "A2",
+  "title": "Việc đã xong chưa? (Hiện tại hoàn thành)",
+  "estimatedMinutes": 20,
+  "learningGoal": "Nắm 10 từ vựng báo cáo kết quả công việc, dùng đúng Hiện tại hoàn thành với 'already / yet / just' để xác nhận đã làm xong hay chưa, phân biệt với Quá khứ đơn.",
+  "vocabulary": [
+    {
+      "id": "w5-complete",
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "verb / adjective",
+      "level": "A2",
+      "pastParticiple": "completed",
+      "meaningVi": "hoàn thành; hoàn chỉnh",
+      "collocations": ["complete a form", "task completed"],
+      "exampleEn": "We have completed 80% of the project.",
+      "exampleVi": "Chúng tôi đã hoàn thành 80% dự án rồi.",
+      "audioFile": "audio/worker/u05/complete.mp3"
+    },
+    {
+      "id": "w5-attach",
+      "word": "attach",
+      "ipa": "/əˈtætʃ/",
+      "pos": "verb",
+      "level": "B1",
+      "pastParticiple": "attached",
+      "meaningVi": "đính kèm (file trong email)",
+      "collocations": ["attach a file", "please find attached"],
+      "exampleEn": "I have attached the PDF invoice to this email.",
+      "exampleVi": "Tôi đã đính kèm hóa đơn PDF vào email này.",
+      "audioFile": "audio/worker/u05/attach.mp3"
+    },
+    {
+      "id": "w5-submit",
+      "word": "submit",
+      "ipa": "/səbˈmɪt/",
+      "pos": "verb",
+      "level": "B1",
+      "pastParticiple": "submitted",
+      "meaningVi": "nộp (báo cáo, đơn từ, bài làm)",
+      "collocations": ["submit a report", "submit on time"],
+      "exampleEn": "Have you submitted your timesheet yet?",
+      "exampleVi": "Bạn đã nộp bảng chấm công chưa?",
+      "audioFile": "audio/worker/u05/submit.mp3"
+    },
+    {
+      "id": "w5-sign",
+      "word": "sign",
+      "ipa": "/saɪn/",
+      "pos": "verb / noun",
+      "level": "A2",
+      "pastParticiple": "signed",
+      "meaningVi": "ký tên; chữ ký / biển báo",
+      "collocations": ["sign a contract", "get it signed"],
+      "exampleEn": "The director has already signed the contract.",
+      "exampleVi": "Giám đốc đã ký hợp đồng rồi.",
+      "audioFile": "audio/worker/u05/sign.mp3"
+    },
+    {
+      "id": "w5-upload",
+      "word": "upload",
+      "ipa": "/ʌpˈləʊd/",
+      "pos": "verb",
+      "level": "A2",
+      "pastParticiple": "uploaded",
+      "meaningVi": "tải lên (Google Drive, hệ thống)",
+      "collocations": ["upload to Drive", "upload documents"],
+      "exampleEn": "I have just uploaded the photos to the shared folder.",
+      "exampleVi": "Tôi vừa mới tải ảnh lên thư mục chung xong.",
+      "audioFile": "audio/worker/u05/upload.mp3"
+    },
+    {
+      "id": "w5-already",
+      "word": "already",
+      "ipa": "/ɔːlˈred.i/",
+      "pos": "adverb",
+      "level": "A2",
+      "meaningVi": "đã ... rồi (dùng trong câu khẳng định)",
+      "collocations": ["have already done"],
+      "exampleEn": "She has already sent the meeting notes.",
+      "exampleVi": "Cô ấy đã gửi ghi chú cuộc họp rồi.",
+      "audioFile": "audio/worker/u05/already.mp3"
+    },
+    {
+      "id": "w5-yet",
+      "word": "yet",
+      "ipa": "/jet/",
+      "pos": "adverb",
+      "level": "A2",
+      "meaningVi": "chưa (cuối câu phủ định) / chưa? (cuối câu hỏi)",
+      "collocations": ["not yet", "have you done it yet?"],
+      "exampleEn": "I haven't checked the final figures yet.",
+      "exampleVi": "Tôi vẫn chưa kiểm tra số liệu cuối cùng.",
+      "audioFile": "audio/worker/u05/yet.mp3"
+    },
+    {
+      "id": "w5-just",
+      "word": "just",
+      "ipa": "/dʒʌst/",
+      "pos": "adverb",
+      "level": "A2",
+      "meaningVi": "vừa mới (xong tức thì)",
+      "collocations": ["have just finished"],
+      "exampleEn": "We have just received confirmation from the bank.",
+      "exampleVi": "Chúng tôi vừa mới nhận được xác nhận từ ngân hàng.",
+      "audioFile": "audio/worker/u05/just.mp3"
+    },
+    {
+      "id": "w5-forward",
+      "word": "forward",
+      "ipa": "/ˈfɔːr.wərd/",
+      "pos": "verb",
+      "level": "B1",
+      "pastParticiple": "forwarded",
+      "meaningVi": "chuyển tiếp (email, tin nhắn)",
+      "collocations": ["forward an email to someone"],
+      "exampleEn": "I've forwarded the client's request to the tech team.",
+      "exampleVi": "Tôi đã chuyển tiếp yêu cầu của khách sang đội kỹ thuật rồi.",
+      "audioFile": "audio/worker/u05/forward.mp3"
+    },
+    {
+      "id": "w5-double-check",
+      "word": "double-check",
+      "ipa": "/ˌdʌb.əlˈtʃek/",
+      "pos": "verb",
+      "level": "B1",
+      "pastParticiple": "double-checked",
+      "meaningVi": "kiểm tra lại lần nữa cho chắc",
+      "collocations": ["double-check the numbers"],
+      "exampleEn": "Have you double-checked the delivery address?",
+      "exampleVi": "Bạn đã kiểm tra kỹ lại địa chỉ giao hàng chưa?",
+      "audioFile": "audio/worker/u05/double-check.mp3"
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv5-01",
+      "type": "matching",
+      "instruction": "Ghép hành động văn phòng với nghĩa tiếng Việt:",
+      "pairs": [
+        { "left": "attach a file", "right": "đính kèm tệp", "meaningVi": "gắn file vào email", "exampleEn": "I have attached the file." },
+        { "left": "submit a report", "right": "nộp báo cáo", "meaningVi": "gửi báo cáo hoàn chỉnh", "exampleEn": "She submitted the report early." },
+        { "left": "sign a contract", "right": "ký hợp đồng", "meaningVi": "ký xác nhận hợp đồng", "exampleEn": "Both sides signed the contract." },
+        { "left": "forward an email", "right": "chuyển tiếp email", "meaningVi": "gửi tiếp thư nhận được cho người khác", "exampleEn": "Please forward the email to me." },
+        { "left": "double-check", "right": "kiểm tra lại cho chắc", "meaningVi": "rà lại lần hai để tránh sai sót", "exampleEn": "Always double-check your figures." }
+      ]
+    },
+    {
+      "id": "wv5-02",
+      "type": "context_fill",
+      "question": "I have ______ the updated file to Google Drive; you can download it now.",
+      "options": ["uploaded", "missed", "delayed", "signed"],
+      "answerIndex": 0,
+      "sentenceCompleted": "I have uploaded the updated file to Google Drive; you can download it now.",
+      "sentenceVi": "Tôi đã tải file cập nhật lên Google Drive rồi; bạn có thể tải về ngay bây giờ.",
+      "explanationVi": "Tải file lên hệ thống/Google Drive dùng động từ 'upload' -> V3 là 'uploaded'.",
+      "whyWrong": {
+        "1": "'missed' = bỏ lỡ, không đi với tải lên Google Drive.",
+        "2": "'delayed' = trì hoãn, trái nghĩa với 'you can download it now'.",
+        "3": "'signed' = ký tên, không dùng cho hành động đưa file lên Drive."
+      }
+    },
+    {
+      "id": "wv5-03",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'nộp (báo cáo, hồ sơ)'",
+      "hintFirstLetter": "s_____",
+      "answer": "submit",
+      "acceptVariants": ["submit"],
+      "sentenceCompleted": "Have you submitted your timesheet yet?",
+      "sentenceVi": "Bạn đã nộp bảng chấm công chưa?",
+      "explanationVi": "submit (/səbˈmɪt/) = nộp. Lưu ý quá khứ/V3 gấp đôi chữ 't': submitted."
+    }
+  ],
+  "grammar": {
+    "id": "g-present-perfect-work",
+    "title": "Hiện tại hoàn thành (Present Perfect) vs Quá khứ đơn khi báo cáo kết quả",
+    "summary": "Khi muốn nhấn mạnh KẾT QUẢ hiện tại ('Làm xong chưa? — Xong rồi / Chưa xong') mà KHÔNG nói mốc thời gian cụ thể -> dùng Hiện tại hoàn thành (have/has + V3/ed). Khi nói RÕ MỐC QUÁ KHỨ ('hôm qua, lúc 2 giờ') -> dùng Quá khứ đơn.",
+    "tenses": [
+      {
+        "name": "Hiện tại hoàn thành (Present Perfect)",
+        "formulas": {
+          "positive": "S + have/has + (already/just) + V3/V-ed",
+          "negative": "S + have/has + not (haven't/hasn't) + V3/V-ed + ... + yet",
+          "question": "Have/Has + S + V3/V-ed + ... + yet?"
+        },
+        "signals": ["already (rồi)", "just (vừa mới)", "yet (chưa - cuối câu hỏi/phủ định)", "so far (tính đến giờ)"],
+        "whenToUse": [
+          {
+            "situation": "Hỏi xem đồng nghiệp đã xong việc chưa",
+            "en": "Have you sent the invoice yet?",
+            "vi": "Bạn đã gửi hóa đơn chưa?"
+          },
+          {
+            "situation": "Báo đã làm xong rồi (kết quả ngay hiện tại)",
+            "en": "Yes, I've already sent it. / I've just attached the file.",
+            "vi": "Rồi, tôi đã gửi rồi. / Tôi vừa mới đính kèm file xong."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng Hiện tại hoàn thành khi trong câu có mốc thời gian quá khứ đã kết thúc (yesterday, last week, at 9 AM, 2 hours ago)",
+        "explanation": "Thấy 'yesterday' hoặc '...ago' là PHẢI chuyển về Quá khứ đơn (V2/ed), bỏ 'have/has'.",
+        "wrong": "I have sent the report yesterday.",
+        "right": "I sent the report yesterday."
+      },
+      {
+        "rule": "KHÔNG đặt 'yet' trong câu khẳng định",
+        "explanation": "Câu khẳng định dùng 'already' (đã rồi); câu phủ định và câu hỏi mới dùng 'yet' ở cuối câu.",
+        "wrong": "I have finished it yet.",
+        "right": "I have already finished it."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg5-01",
+        "type": "multiple_choice",
+        "question": "Have you submitted the weekly sales report ______?",
+        "options": ["already", "just", "yet", "yesterday"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Have you submitted the weekly sales report yet?",
+        "sentenceVi": "Bạn đã nộp báo cáo doanh số tuần chưa?",
+        "explanationVi": "Câu hỏi bắt đầu bằng 'Have you + V3...' hỏi xem làm xong chưa -> cuối câu dùng 'yet'.",
+        "whyWrong": {
+          "0": "'already' thường đứng giữa 'have' và 'V3' trong câu khẳng định (hoặc câu hỏi ngạc nhiên), không đứng cuối câu hỏi thường.",
+          "1": "'just' đứng giữa 'have' và 'V3' ('have just submitted'), không đứng cuối câu.",
+          "3": "'yesterday' là mốc quá khứ cụ thể, không đi với thì Hiện tại hoàn thành 'Have you submitted'."
+        }
+      },
+      {
+        "id": "wg5-02",
+        "type": "multiple_choice",
+        "question": "Don't worry, Tuan ______ the updated slides to the folder.",
+        "options": ["has just uploaded", "just upload", "have just uploaded", "uploaded yesterday"],
+        "answerIndex": 0,
+        "sentenceCompleted": "Don't worry, Tuan has just uploaded the updated slides to the folder.",
+        "sentenceVi": "Đừng lo, Tuấn vừa mới tải các slide cập nhật lên thư mục rồi.",
+        "explanationVi": "Chủ ngữ 'Tuan' là ngôi thứ 3 số ít -> dùng 'has' + 'just' + V3 ('uploaded').",
+        "whyWrong": {
+          "1": "Thiếu 'has' và chưa chia 'uploaded'.",
+          "2": "'have' dùng cho I/you/we/they, còn 'Tuan' số ít phải dùng 'has'.",
+          "3": "Ý câu muốn báo việc VỪA mới xong ('just'), dùng 'uploaded yesterday' không hợp ngữ cảnh trấn an tức thì."
+        }
+      },
+      {
+        "id": "wg5-03",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp khi báo cáo cho sếp:",
+        "options": [
+          "I have signed the contract yesterday afternoon.",
+          "I signed the contract yesterday afternoon.",
+          "I didn't signed the contract yet.",
+          "I haven't sign the contract yet."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "I signed the contract yesterday afternoon.",
+        "sentenceVi": "Tôi đã ký hợp đồng vào chiều hôm qua.",
+        "explanationVi": "Có mốc thời gian rõ ràng trong quá khứ 'yesterday afternoon' -> bắt buộc dùng Quá khứ đơn 'signed'.",
+        "whyWrong": {
+          "0": "Sai vì dùng Hiện tại hoàn thành ('have signed') chung với mốc quá khứ 'yesterday afternoon'.",
+          "2": "Sai kép: 'didn't' đi với V-nguyên, và có 'yet' nên dùng 'haven't signed'.",
+          "3": "Sai vì sau 'haven't' phải là V3/ed ('signed'), không dùng nguyên mẫu 'sign'."
+        }
+      },
+      {
+        "id": "wg5-04",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu xác nhận đã đính kèm file:",
+        "scrambledWords": ["attached", "I", "already", "have", "the invoice."],
+        "answerSentence": "I have already attached the invoice.",
+        "sentenceCompleted": "I have already attached the invoice.",
+        "sentenceVi": "Tôi đã đính kèm hóa đơn rồi.",
+        "explanationVi": "Vị trí chuẩn của 'already': S (I) + have + already + V3/ed (attached) + Tân ngữ (the invoice)."
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk5-01",
+        "title": "Hội thoại: Kiểm tra xem task đã xong chưa",
+        "context": "Đồng nghiệp hỏi bạn đã gửi hợp đồng và cập nhật file chưa.",
+        "turns": [
+          {
+            "speaker": "Colleague",
+            "en": "Hey, have you sent the contract to the client yet?",
+            "vi": "Này, bạn đã gửi hợp đồng cho khách hàng chưa?",
+            "pronunciationTip": "Lên giọng nhẹ ở chữ 'YET' cuối câu hỏi."
+          },
+          {
+            "speaker": "You",
+            "en": "Yes, I've already sent it and attached the invoice too.",
+            "vi": "Rồi, mình gửi rồi và đính kèm luôn hóa đơn rồi.",
+            "pronunciationTip": "Đọc gọn 'I've' (/aɪv/), nhấn vào 'al-READ-y SENT'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "Nice! What about the monthly summary? Have you finished it?",
+            "vi": "Tuyệt! Thế còn bản tóm tắt tháng? Bạn làm xong chưa?",
+            "pronunciationTip": "Nhấn 'SUM-ma-ry' và 'FIN-ished it'."
+          },
+          {
+            "speaker": "You",
+            "en": "Not yet. I haven't double-checked the numbers yet. I'll submit it in an hour.",
+            "vi": "Chưa đâu. Mình vẫn chưa kiểm tra kỹ lại số liệu. Một tiếng nữa mình sẽ nộp.",
+            "pronunciationTip": "Nhấn rõ 'NOT yet' và 'HAV-en't'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự trả lời 2 tình huống: 1 việc bạn đã làm xong rồi (already) và 1 việc bạn chưa làm xong (not... yet).",
+          "suggestedPattern": "I have already... / I haven't... yet."
+        }
+      }
+    ]
+  }
+}

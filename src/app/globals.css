@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --brand-blue: #4682b4;
+  --brand-blue-dark: #336691;
+  --brand-blue-soft: #eaf2f8;
+  --brand-sun: #fff1a6;
+  --brand-sun-dark: #f2dc6b;
+  --bg-canvas: #f7fafd;
+  --surface-card: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #526478;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-main);
+  font-family: var(--font-be-vietnam), system-ui, -apple-system, sans-serif;
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #4682b4 0%, #336691 100%);
+}
+
+.sun-highlight {
+  background-color: #fff1a6;
+  color: #1e293b;
+}

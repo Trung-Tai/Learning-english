@@ -1,0 +1,322 @@
+{
+  "unitId": "worker-u04",
+  "track": "worker_fast_track",
+  "stage": 2,
+  "level": "A2",
+  "title": "Kế hoạch tuần tới & Đề xuất nhanh (Will vs Be going to)",
+  "estimatedMinutes": 20,
+  "learningGoal": "Nắm 10 từ vựng lập kế hoạch công việc, phân biệt khi nào dùng 'will' (quyết định tức thì/lời hứa) vs 'be going to' (kế hoạch đã định sẵn), thực hành 2 hội thoại nhận việc & lên kế hoạch.",
+  "vocabulary": [
+    {
+      "id": "w4-plan",
+      "word": "plan",
+      "ipa": "/plæn/",
+      "pos": "noun / verb",
+      "level": "A1",
+      "meaningVi": "kế hoạch; lên kế hoạch",
+      "collocations": ["action plan", "plan to do something", "according to plan"],
+      "exampleEn": "We are going to launch the new plan next Monday.",
+      "exampleVi": "Chúng tôi dự định triển khai kế hoạch mới vào thứ Hai tới.",
+      "audioFile": "audio/worker/u04/plan.mp3"
+    },
+    {
+      "id": "w4-launch",
+      "word": "launch",
+      "ipa": "/lɔːntʃ/",
+      "pos": "verb / noun",
+      "level": "B1",
+      "meaningVi": "ra mắt, khởi chạy (sản phẩm, chiến dịch)",
+      "collocations": ["launch a product", "launch a campaign"],
+      "exampleEn": "The marketing team is going to launch the campaign next week.",
+      "exampleVi": "Đội marketing dự định khởi chạy chiến dịch vào tuần tới.",
+      "audioFile": "audio/worker/u04/launch.mp3"
+    },
+    {
+      "id": "w4-assign",
+      "word": "assign",
+      "ipa": "/əˈsaɪn/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "giao việc, phân công",
+      "collocations": ["assign a task to someone"],
+      "exampleEn": "Our leader will assign the new tasks tomorrow morning.",
+      "exampleVi": "Trưởng nhóm sẽ phân công các đầu việc mới vào sáng mai.",
+      "audioFile": "audio/worker/u04/assign.mp3"
+    },
+    {
+      "id": "w4-follow-up",
+      "word": "follow up",
+      "ipa": "/ˈfɒl.əʊ ʌp/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "theo dõi tiếp, hỏi thăm lại tiến độ",
+      "collocations": ["follow up with the client", "follow-up email"],
+      "exampleEn": "I will follow up with the supplier this afternoon.",
+      "exampleVi": "Chiều nay tôi sẽ liên hệ lại với nhà cung cấp để hỏi tiến độ.",
+      "audioFile": "audio/worker/u04/follow-up.mp3"
+    },
+    {
+      "id": "w4-handle",
+      "word": "handle",
+      "ipa": "/ˈhæn.dəl/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "xử lý, phụ trách giải quyết",
+      "collocations": ["handle a request", "handle an issue"],
+      "exampleEn": "Don't worry, I will handle this customer complaint.",
+      "exampleVi": "Đừng lo, tôi sẽ xử lý phản ánh của khách hàng này.",
+      "audioFile": "audio/worker/u04/handle.mp3"
+    },
+    {
+      "id": "w4-target",
+      "word": "target",
+      "ipa": "/ˈtɑːr.ɡɪt/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "mục tiêu, chỉ tiêu (KPI)",
+      "collocations": ["hit a target", "monthly target", "set a target"],
+      "exampleEn": "We are going to hit our sales target this month.",
+      "exampleVi": "Tháng này chúng ta sẽ đạt chỉ tiêu doanh số.",
+      "audioFile": "audio/worker/u04/target.mp3"
+    },
+    {
+      "id": "w4-focus-on",
+      "word": "focus on",
+      "ipa": "/ˈfəʊ.kəs ɒn/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "tập trung vào",
+      "collocations": ["focus on priority tasks"],
+      "exampleEn": "Next week, we are going to focus on mobile speed.",
+      "exampleVi": "Tuần tới chúng tôi dự định tập trung vào tốc độ trên di động.",
+      "audioFile": "audio/worker/u04/focus-on.mp3"
+    },
+    {
+      "id": "w4-priority",
+      "word": "priority",
+      "ipa": "/praɪˈɒr.ə.ti/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "sự ưu tiên, việc ưu tiên hàng đầu",
+      "collocations": ["top priority", "set priorities"],
+      "exampleEn": "Fixing the payment bug is our top priority today.",
+      "exampleVi": "Sửa lỗi thanh toán là ưu tiên hàng đầu của chúng tôi hôm nay.",
+      "audioFile": "audio/worker/u04/priority.mp3"
+    },
+    {
+      "id": "w4-review",
+      "word": "review",
+      "ipa": "/rɪˈvjuː/",
+      "pos": "verb / noun",
+      "level": "A2",
+      "meaningVi": "xem xét lại, rà soát",
+      "collocations": ["review the draft", "weekly review"],
+      "exampleEn": "I will review your draft and send comments tonight.",
+      "exampleVi": "Tôi sẽ xem lại bản nháp của bạn và gửi nhận xét tối nay.",
+      "audioFile": "audio/worker/u04/review.mp3"
+    },
+    {
+      "id": "w4-arrange",
+      "word": "arrange",
+      "ipa": "/əˈreɪndʒ/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "sắp xếp (lịch, phòng họp, tài liệu)",
+      "collocations": ["arrange a meeting", "make arrangements"],
+      "exampleEn": "Let me arrange a quick demo for the client.",
+      "exampleVi": "Để tôi sắp xếp một buổi demo nhanh cho khách hàng.",
+      "audioFile": "audio/worker/u04/arrange.mp3"
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv4-01",
+      "type": "matching",
+      "instruction": "Ghép cụm từ lập kế hoạch công việc với nghĩa tiếng Việt:",
+      "pairs": [
+        { "left": "follow up with", "right": "hỏi thăm lại / theo sát", "meaningVi": "nhắn lại để cập nhật tiến độ", "exampleEn": "I will follow up with the client tomorrow." },
+        { "left": "top priority", "right": "ưu tiên hàng đầu", "meaningVi": "việc quan trọng nhất phải làm trước", "exampleEn": "Security is our top priority." },
+        { "left": "hit a target", "right": "đạt chỉ tiêu (KPI)", "meaningVi": "hoàn thành mục tiêu đề ra", "exampleEn": "The sales team hit the target." },
+        { "left": "handle an issue", "right": "xử lý sự cố", "meaningVi": "đứng ra giải quyết vấn đề", "exampleEn": "I will handle this issue." },
+        { "left": "review the draft", "right": "rà soát bản nháp", "meaningVi": "đọc kiểm tra lại bản thảo", "exampleEn": "Please review the draft before sending." }
+      ]
+    },
+    {
+      "id": "wv4-02",
+      "type": "context_fill",
+      "question": "Don't worry about that angry customer—I will ______ it right now.",
+      "options": ["launch", "handle", "target", "focus"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Don't worry about that angry customer—I will handle it right now.",
+      "sentenceVi": "Đừng lo về vị khách hàng đang bực tức đó—tôi sẽ xử lý việc này ngay.",
+      "explanationVi": "Động từ 'handle' = đứng ra xử lý/giải quyết tình huống, rất tự nhiên khi nhận việc giúp đồng nghiệp.",
+      "whyWrong": {
+        "0": "'launch' = ra mắt sản phẩm/chiến dịch, không hợp với xử lý khách hàng phàn nàn.",
+        "2": "'target' = mục tiêu, thường là danh từ hoặc nhắm tới đối tượng.",
+        "3": "'focus' phải đi với giới từ 'on' (focus on)."
+      }
+    },
+    {
+      "id": "wv4-03",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'sự ưu tiên (việc cần làm trước)'",
+      "hintFirstLetter": "p_______",
+      "answer": "priority",
+      "acceptVariants": ["priority"],
+      "sentenceCompleted": "Fixing the payment bug is our top priority today.",
+      "sentenceVi": "Sửa lỗi thanh toán là ưu tiên hàng đầu của chúng tôi hôm nay.",
+      "explanationVi": "priority (/praɪˈɒr.ə.ti/) = sự ưu tiên; 'top priority' = ưu tiên hàng đầu."
+    }
+  ],
+  "grammar": {
+    "id": "g-will-vs-be-going-to",
+    "title": "Tương lai: Will vs Be going to (Trong giao tiếp công sở)",
+    "summary": "'Will' dùng khi mới nảy ra quyết định ngay lúc nói hoặc hứa làm giúp ai; 'Be going to' dùng khi đã có kế hoạch từ trước hoặc có dấu hiệu rõ ràng.",
+    "tenses": [
+      {
+        "name": "Will + V-nguyên",
+        "formulas": {
+          "positive": "S + will ('ll) + V-nguyên",
+          "negative": "S + will not (won't) + V-nguyên",
+          "question": "Will + S + V-nguyên?"
+        },
+        "whenToUse": [
+          {
+            "situation": "Quyết định ngay tại thời điểm nói (vừa nghe xong là nhận việc liền)",
+            "en": "Oh, the link is broken? I'll fix it right away.",
+            "vi": "Ồ, link bị lỗi hả? Để em sửa ngay lập tức."
+          },
+          {
+            "situation": "Lời hứa / cam kết gửi bài hoặc gọi lại",
+            "en": "I promise I will send the quote before 5 PM.",
+            "vi": "Tôi hứa sẽ gửi báo giá trước 5 giờ chiều."
+          }
+        ]
+      },
+      {
+        "name": "Be going to + V-nguyên",
+        "formulas": {
+          "positive": "S + am/is/are + going to + V-nguyên",
+          "negative": "S + am/is/are + not + going to + V-nguyên",
+          "question": "Am/Is/Are + S + going to + V-nguyên?"
+        },
+        "whenToUse": [
+          {
+            "situation": "Kế hoạch đã bàn bạc / lên lịch sẵn cho tuần tới, tháng tới",
+            "en": "Next week, we are going to test the new app with 50 users.",
+            "vi": "Tuần tới chúng tôi dự định thử nghiệm app mới với 50 người dùng."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG thêm 'to' sau 'will' và KHÔNG quên 'am/is/are' trước 'going to'",
+        "wrong": "I will to send it. / We going to meet tomorrow.",
+        "right": "I will send it. / We are going to meet tomorrow."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg4-01",
+        "type": "multiple_choice",
+        "question": "A: 'We don't have enough copies for the meeting!' — B: 'No problem, I ______ print 10 more right now.'",
+        "options": ["am going to", "will", "going to", "printed"],
+        "answerIndex": 1,
+        "sentenceCompleted": "No problem, I will print 10 more right now.",
+        "sentenceVi": "Không sao, tôi sẽ in thêm 10 bản ngay bây giờ.",
+        "explanationVi": "Người B vừa nghe thấy thiếu tài liệu mới quyết định đứng ra in ngay tại chỗ -> dùng 'will'.",
+        "whyWrong": {
+          "0": "'am going to' dùng cho kế hoạch đã chuẩn bị sẵn từ trước, không phải phản ứng tức thì.",
+          "2": "Thiếu động từ to be 'am' và không hợp ngữ cảnh tức thì.",
+          "3": "'printed' là Quá khứ đơn, trái với 'right now' sắp làm."
+        }
+      },
+      {
+        "id": "wg4-02",
+        "type": "multiple_choice",
+        "question": "According to our roadmap, the team ______ the new feature next month.",
+        "options": ["is going to launch", "will to launch", "launches", "launching"],
+        "answerIndex": 0,
+        "sentenceCompleted": "According to our roadmap, the team is going to launch the new feature next month.",
+        "sentenceVi": "Theo lộ trình của chúng ta, nhóm sẽ ra mắt tính năng mới vào tháng tới.",
+        "explanationVi": "Có cụm 'According to our roadmap' (đã có kế hoạch/lộ trình từ trước) -> dùng 'is going to launch'.",
+        "whyWrong": {
+          "1": "Sai cấu trúc: sau 'will' dùng V-nguyên, không có 'to'.",
+          "2": "'launches' dùng cho lịch trình cứng kiểu tàu xe, ở đây câu nhấn mạnh kế hoạch dự án theo roadmap.",
+          "3": "Thiếu trợ động từ 'is'."
+        }
+      },
+      {
+        "id": "wg4-03",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp khi nhắn tin nhận việc:",
+        "options": [
+          "I will to follow up with the client tomorrow.",
+          "I will follow up with the client tomorrow.",
+          "I going to follow up with the client tomorrow.",
+          "I will following up with the client tomorrow."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "I will follow up with the client tomorrow.",
+        "sentenceVi": "Ngày mai tôi sẽ liên hệ lại với khách hàng.",
+        "explanationVi": "Sau 'will' luôn là động từ nguyên mẫu không 'to' -> 'will follow up'.",
+        "whyWrong": {
+          "0": "Thừa 'to' sau 'will'.",
+          "2": "Thiếu 'am' trước 'going to'.",
+          "3": "Không dùng V-ing trực tiếp sau 'will'."
+        }
+      },
+      {
+        "id": "wg4-04",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu hứa với sếp:",
+        "scrambledWords": ["before 5 PM.", "will", "review", "I", "the draft"],
+        "answerSentence": "I will review the draft before 5 PM.",
+        "sentenceCompleted": "I will review the draft before 5 PM.",
+        "sentenceVi": "Tôi sẽ rà soát bản nháp trước 5 giờ chiều.",
+        "explanationVi": "Cấu trúc: S (I) + will + V-nguyên (review) + Tân ngữ (the draft) + Thời gian (before 5 PM)."
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk4-01",
+        "title": "Hội thoại: Phân công & Chốt kế hoạch tuần tới",
+        "context": "Trưởng nhóm trao đổi với bạn về kế hoạch tuần tới và xử lý việc phát sinh.",
+        "turns": [
+          {
+            "speaker": "Manager",
+            "en": "Next week, we are going to focus on the new website launch.",
+            "vi": "Tuần tới chúng ta sẽ tập trung vào việc ra mắt website mới.",
+            "pronunciationTip": "Đọc nối nhẹ 'going to' (hoặc 'gonna' khi nói thân mật) và nhấn 'FO-cus on'."
+          },
+          {
+            "speaker": "You",
+            "en": "Got it. What is my top priority for Monday?",
+            "vi": "Em rõ rồi ạ. Ưu tiên hàng đầu của em cho thứ Hai là gì ạ?",
+            "pronunciationTip": "Nhấn rõ 'TOP pri-OR-i-ty'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "Please test the checkout page. Also, a client just asked for a price update.",
+            "vi": "Em kiểm tra trang thanh toán nhé. Ngoài ra, một khách hàng vừa hỏi cập nhật bảng giá.",
+            "pronunciationTip": "Ngắt nhẹ sau 'checkout page'."
+          },
+          {
+            "speaker": "You",
+            "en": "No problem, I'll handle that client and follow up with them today.",
+            "vi": "Dạ không vấn đề, để em xử lý khách đó và nhắn lại cho họ trong hôm nay luôn.",
+            "pronunciationTip": "Nói tự nhiên cụm 'I'll HAN-dle' và 'FOL-low up'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự nói 2 câu: 1 câu kế hoạch tuần tới của bạn (be going to) và 1 câu hứa sẽ gửi file chiều nay (will).",
+          "suggestedPattern": "Next week, I am going to... Today, I will send..."
+        }
+      }
+    ]
+  }
+}

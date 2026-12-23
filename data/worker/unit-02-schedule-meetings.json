@@ -1,0 +1,398 @@
+{
+  "unitId": "worker-u02",
+  "track": "worker_fast_track",
+  "stage": 1,
+  "level": "A1",
+  "title": "Giờ giấc, Lịch họp & Đặt hẹn",
+  "estimatedMinutes": 20,
+  "learningGoal": "Nắm 12 từ vựng về thời gian và lịch họp, dùng đúng giới từ at/on/in và câu hỏi Wh-, thực hành 2 hội thoại đặt lịch & dời hẹn.",
+  "vocabulary": [
+    {
+      "id": "w-appointment",
+      "word": "appointment",
+      "ipa": "/əˈpɔɪnt.mənt/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "cuộc hẹn (có lịch trước)",
+      "collocations": ["make an appointment", "cancel an appointment"],
+      "exampleEn": "I have an appointment with a client at 10 AM.",
+      "exampleVi": "Tôi có một cuộc hẹn với khách hàng lúc 10 giờ sáng.",
+      "audioFile": "audio/worker/u02/appointment.mp3"
+    },
+    {
+      "id": "w-reschedule",
+      "word": "reschedule",
+      "ipa": "/ˌriːˈskedʒ.uːl/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "dời lịch, xếp lại lịch",
+      "collocations": ["reschedule a meeting", "reschedule to Friday"],
+      "exampleEn": "Can we reschedule the meeting to 3 PM?",
+      "exampleVi": "Chúng ta có thể dời cuộc họp sang 3 giờ chiều được không?",
+      "audioFile": "audio/worker/u02/reschedule.mp3"
+    },
+    {
+      "id": "w-available",
+      "word": "available",
+      "ipa": "/əˈveɪ.lə.bəl/",
+      "pos": "adjective",
+      "level": "A2",
+      "meaningVi": "rảnh, có mặt, sẵn sàng",
+      "collocations": ["be available at...", "available time"],
+      "exampleEn": "Are you available tomorrow morning?",
+      "exampleVi": "Sáng mai bạn có rảnh không?",
+      "audioFile": "audio/worker/u02/available.mp3"
+    },
+    {
+      "id": "w-busy",
+      "word": "busy",
+      "ipa": "/ˈbɪz.i/",
+      "pos": "adjective",
+      "level": "A1",
+      "meaningVi": "bận rộn",
+      "collocations": ["be busy with", "busy schedule"],
+      "exampleEn": "I am busy at 2 PM, how about 4 PM?",
+      "exampleVi": "Lúc 2 giờ chiều tôi bận rồi, 4 giờ chiều thì sao?",
+      "audioFile": "audio/worker/u02/busy.mp3"
+    },
+    {
+      "id": "w-calendar",
+      "word": "calendar",
+      "ipa": "/ˈkæl.ən.dər/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "lịch (Google Calendar, lịch làm việc)",
+      "collocations": ["check my calendar", "calendar invite"],
+      "exampleEn": "Let me check my calendar first.",
+      "exampleVi": "Để tôi kiểm tra lịch của mình trước đã.",
+      "audioFile": "audio/worker/u02/calendar.mp3"
+    },
+    {
+      "id": "w-invite",
+      "word": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pos": "verb / noun",
+      "level": "A2",
+      "meaningVi": "mời; thư mời họp",
+      "collocations": ["send a meeting invite", "invite someone to"],
+      "exampleEn": "I will send you a calendar invite soon.",
+      "exampleVi": "Tôi sẽ gửi cho bạn thư mời họp trên lịch sớm nhé.",
+      "audioFile": "audio/worker/u02/invite.mp3"
+    },
+    {
+      "id": "w-on-time",
+      "word": "on time",
+      "ipa": "/ɒn taɪm/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "đúng giờ",
+      "collocations": ["arrive on time", "start on time"],
+      "exampleEn": "Please join the online call on time.",
+      "exampleVi": "Vui lòng tham gia cuộc gọi trực tuyến đúng giờ.",
+      "audioFile": "audio/worker/u02/on-time.mp3"
+    },
+    {
+      "id": "w-postpone",
+      "word": "postpone",
+      "ipa": "/pəʊstˈpəʊn/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "hoãn lại",
+      "collocations": ["postpone until next week"],
+      "exampleEn": "We have to postpone the training until Monday.",
+      "exampleVi": "Chúng tôi phải hoãn buổi đào tạo sang thứ Hai.",
+      "audioFile": "audio/worker/u02/postpone.mp3"
+    },
+    {
+      "id": "w-cancel",
+      "word": "cancel",
+      "ipa": "/ˈkæn.səl/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "hủy bỏ",
+      "collocations": ["cancel a call", "cancel the booking"],
+      "exampleEn": "The client had to cancel today's meeting.",
+      "exampleVi": "Khách hàng phải hủy cuộc họp hôm nay.",
+      "audioFile": "audio/worker/u02/cancel.mp3"
+    },
+    {
+      "id": "w-remind",
+      "word": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "nhắc nhở",
+      "collocations": ["remind someone about", "send a reminder"],
+      "exampleEn": "Please remind me 15 minutes before the call.",
+      "exampleVi": "Làm ơn nhắc tôi 15 phút trước cuộc gọi nhé.",
+      "audioFile": "audio/worker/u02/remind.mp3"
+    },
+    {
+      "id": "w-early",
+      "word": "early",
+      "ipa": "/ˈɜːr.li/",
+      "pos": "adjective / adverb",
+      "level": "A1",
+      "meaningVi": "sớm",
+      "collocations": ["early morning", "10 minutes early"],
+      "exampleEn": "Let's start the meeting 10 minutes early.",
+      "exampleVi": "Hãy bắt đầu cuộc họp sớm hơn 10 phút nhé.",
+      "audioFile": "audio/worker/u02/early.mp3"
+    },
+    {
+      "id": "w-late",
+      "word": "late",
+      "ipa": "/leɪt/",
+      "pos": "adjective / adverb",
+      "level": "A1",
+      "meaningVi": "muộn, trễ",
+      "collocations": ["be late for", "running late"],
+      "exampleEn": "Sorry, I am running 5 minutes late.",
+      "exampleVi": "Xin lỗi, tôi đang bị trễ mất 5 phút.",
+      "audioFile": "audio/worker/u02/late.mp3"
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv2-01",
+      "type": "matching",
+      "instruction": "Ghép cụm từ đặt lịch thông dụng với nghĩa tiếng Việt:",
+      "pairs": [
+        { "left": "reschedule a meeting", "right": "dời lịch họp", "meaningVi": "đổi sang giờ/ngày khác", "exampleEn": "Can we reschedule the meeting to Thursday?" },
+        { "left": "check my calendar", "right": "kiểm tra lịch của tôi", "meaningVi": "xem giờ trống trên lịch", "exampleEn": "Let me check my calendar." },
+        { "left": "running late", "right": "đang bị trễ giờ", "meaningVi": "báo khẩn khi sắp đến muộn", "exampleEn": "Sorry, I am running 10 minutes late." },
+        { "left": "join on time", "right": "tham gia đúng giờ", "meaningVi": "vào họp không bị trễ", "exampleEn": "Everyone joined the call on time." },
+        { "left": "cancel a call", "right": "hủy cuộc gọi", "meaningVi": "hủy lịch gọi đã hẹn", "exampleEn": "We need to cancel the 4 PM call." }
+      ]
+    },
+    {
+      "id": "wv2-02",
+      "type": "context_fill",
+      "question": "Are you ______ at 10 AM tomorrow for a quick call?",
+      "options": ["available", "cancel", "calendar", "postpone"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Are you available at 10 AM tomorrow for a quick call?",
+      "sentenceVi": "10 giờ sáng mai bạn có rảnh để gọi nhanh một cuộc không?",
+      "explanationVi": "Sau 'Are you' cần một tính từ hỏi xem đối phương có rảnh không -> 'available'.",
+      "whyWrong": {
+        "1": "'cancel' là động từ (hủy), không đứng sau 'Are you' theo nghĩa này.",
+        "2": "'calendar' là danh từ (quyển lịch), sai nghĩa.",
+        "3": "'postpone' là động từ (hoãn), không hợp cấu trúc."
+      }
+    },
+    {
+      "id": "wv2-03",
+      "type": "context_fill",
+      "question": "Something urgent came up, so I need to ______ our meeting to Friday.",
+      "options": ["remind", "reschedule", "busy", "early"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Something urgent came up, so I need to reschedule our meeting to Friday.",
+      "sentenceVi": "Có việc gấp phát sinh, nên tôi cần dời cuộc họp của chúng ta sang thứ Sáu.",
+      "explanationVi": "Động từ 'reschedule ... to [ngày/giờ]' = dời lịch sang ngày/giờ khác.",
+      "whyWrong": {
+        "0": "'remind' là nhắc nhở, không đi với cấu trúc 'cuộc họp sang thứ Sáu'.",
+        "2": "'busy' là tính từ, không đứng sau 'need to'.",
+        "3": "'early' là tính/trạng từ, không phải động từ."
+      }
+    },
+    {
+      "id": "wv2-04",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'hủy bỏ (cuộc họp / đơn hàng)'",
+      "hintFirstLetter": "c_____",
+      "answer": "cancel",
+      "acceptVariants": ["cancel"],
+      "sentenceCompleted": "The client had to cancel today's meeting.",
+      "sentenceVi": "Khách hàng phải hủy cuộc họp hôm nay.",
+      "explanationVi": "cancel (/ˈkæn.səl/) = hủy bỏ."
+    }
+  ],
+  "grammar": {
+    "id": "g-prepositions-time-and-wh",
+    "title": "Giới từ thời gian (at / on / in) & Câu hỏi Wh- khi đặt lịch",
+    "summary": "Nhớ quy tắc tam giác ngược: AT (giờ cụ thể) -> ON (ngày/thứ) -> IN (buổi/tháng/năm/khoảng thời gian sắp tới).",
+    "tenses": [
+      {
+        "name": "Giới từ thời gian: AT - ON - IN",
+        "formulas": {
+          "at": "AT + giờ cụ thể (at 9 AM, at 2:30 PM, at noon, at lunchtime)",
+          "on": "ON + thứ / ngày cụ thể (on Monday, on May 15th, on Friday morning)",
+          "in": "IN + buổi trong ngày / tháng / năm / khoảng chờ (in the morning, in June, in 10 minutes)"
+        },
+        "whenToUse": [
+          {
+            "situation": "Hẹn giờ họp cụ thể",
+            "en": "The meeting starts at 9:30 AM on Tuesday.",
+            "vi": "Cuộc họp bắt đầu lúc 9 giờ 30 sáng thứ Ba."
+          },
+          {
+            "situation": "Hẹn trong bao lâu nữa sẽ gọi lại",
+            "en": "I will call you back in 15 minutes.",
+            "vi": "Tôi sẽ gọi lại cho bạn trong 15 phút nữa."
+          }
+        ]
+      },
+      {
+        "name": "Câu hỏi Wh- để hỏi lịch & địa điểm",
+        "formulas": {
+          "pattern": "Wh-word + do/does/can/is/are + S + ...?"
+        },
+        "whenToUse": [
+          {
+            "situation": "Hỏi khi nào / mấy giờ / phòng nào",
+            "en": "What time does the meeting start? / Where is the meeting room?",
+            "vi": "Mấy giờ cuộc họp bắt đầu? / Phòng họp ở đâu?"
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng at/on/in trước các từ: today, tomorrow, yesterday, this/next/last + tuần/tháng",
+        "explanation": "Đây là lỗi rất hay gặp khi dịch từng chữ từ tiếng Việt ('vào ngày mai' -> nói nhầm thành 'on tomorrow').",
+        "wrong": "Let's meet on tomorrow / in next Monday.",
+        "right": "Let's meet tomorrow / next Monday."
+      },
+      {
+        "rule": "KHÔNG nhầm 'in the morning' với 'on Monday morning'",
+        "explanation": "Chỉ có buổi -> dùng 'in' (in the morning). Nhưng khi ghép thêm Thứ -> ưu tiên Thứ dùng 'on' (on Monday morning).",
+        "wrong": "See you in Friday afternoon.",
+        "right": "See you on Friday afternoon."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg2-01",
+        "type": "multiple_choice",
+        "question": "Our weekly review starts ______ 9:00 AM sharp.",
+        "options": ["in", "on", "at", "to"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Our weekly review starts at 9:00 AM sharp.",
+        "sentenceVi": "Buổi tổng kết hàng tuần của chúng ta bắt đầu lúc 9 giờ sáng đúng.",
+        "explanationVi": "Trước giờ cụ thể (9:00 AM) luôn dùng giới từ 'at'.",
+        "whyWrong": {
+          "0": "'in' dùng cho buổi (in the morning) hoặc tháng/năm, không dùng cho giờ cụ thể.",
+          "1": "'on' dùng cho ngày/thứ (on Monday), không dùng cho giờ.",
+          "3": "'to' chỉ hướng hoặc tới mấy giờ kém, không dùng cho lúc 9:00 AM."
+        }
+      },
+      {
+        "id": "wg2-02",
+        "type": "multiple_choice",
+        "question": "Can we move the client call to ______?",
+        "options": ["on Thursday", "Thursday", "in Thursday", "at Thursday"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Can we move the client call to Thursday?",
+        "sentenceVi": "Chúng ta có thể dời cuộc gọi khách hàng sang thứ Năm được không?",
+        "explanationVi": "Phía trước đã có giới từ 'to' ('move ... to') nên phía sau dùng thẳng danh từ 'Thursday', không thêm 'on' nữa.",
+        "whyWrong": {
+          "0": "Thừa giới từ 'on' vì phía trước đã có 'to' ('to on Thursday' là sai).",
+          "2": "Không dùng 'in' cho thứ trong tuần.",
+          "3": "Không dùng 'at' cho thứ trong tuần."
+        }
+      },
+      {
+        "id": "wg2-03",
+        "type": "multiple_choice",
+        "question": "Let's meet ______ Wednesday morning to check the budget.",
+        "options": ["in", "at", "on", "no preposition"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Let's meet on Wednesday morning to check the budget.",
+        "sentenceVi": "Hãy gặp nhau vào sáng thứ Tư để kiểm tra ngân sách nhé.",
+        "explanationVi": "Khi có Thứ + Buổi ('Wednesday morning'), quy tắc ưu tiên theo Thứ -> dùng 'on'.",
+        "whyWrong": {
+          "0": "'in' chỉ dùng khi nói chung chung 'in the morning', có thêm thứ 'Wednesday' phải đổi sang 'on'.",
+          "1": "'at' chỉ dùng cho giờ cụ thể.",
+          "3": "Thiếu giới từ 'on' trước ngày cụ thể (chỉ bỏ giới từ với today/tomorrow/next...)."
+        }
+      },
+      {
+        "id": "wg2-04",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG để hẹn lịch với đồng nghiệp:",
+        "options": [
+          "Are you free on tomorrow afternoon?",
+          "Are you free tomorrow afternoon?",
+          "Are you free at tomorrow afternoon?",
+          "Are you free in tomorrow afternoon?"
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "Are you free tomorrow afternoon?",
+        "sentenceVi": "Chiều mai bạn có rảnh không?",
+        "explanationVi": "Trước 'tomorrow', 'today', 'yesterday' KHÔNG dùng giới từ at/on/in.",
+        "whyWrong": {
+          "0": "Thừa giới từ 'on' trước 'tomorrow'.",
+          "2": "Thừa giới từ 'at' trước 'tomorrow'.",
+          "3": "Thừa giới từ 'in' trước 'tomorrow'."
+        }
+      },
+      {
+        "id": "wg2-05",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu hỏi giờ họp hoàn chỉnh:",
+        "scrambledWords": ["start?", "does", "What time", "the meeting"],
+        "answerSentence": "What time does the meeting start?",
+        "sentenceCompleted": "What time does the meeting start?",
+        "sentenceVi": "Mấy giờ cuộc họp bắt đầu?",
+        "explanationVi": "Cấu trúc câu hỏi Wh-: Wh- (What time) + trợ động từ (does) + Chủ ngữ (the meeting) + động từ nguyên mẫu (start)?"
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk2-01",
+        "title": "Hội thoại 1: Đặt lịch họp nhanh",
+        "context": "Bạn cần hẹn trưởng nhóm 15 phút để duyệt kế hoạch.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "Hi Minh, are you available tomorrow morning?",
+            "vi": "Chào Minh, sáng mai anh có rảnh không ạ?",
+            "pronunciationTip": "Nhấn vào 'a-VAIL-able' và 'to-MOR-row'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "Let me check my calendar. I am free at 10 AM.",
+            "vi": "Để anh xem lịch đã. Anh rảnh lúc 10 giờ sáng.",
+            "pronunciationTip": "Đọc liền 'at TEN A-M'."
+          },
+          {
+            "speaker": "You",
+            "en": "10 AM works for me. I will send you a calendar invite.",
+            "vi": "10 giờ sáng hợp với em ạ. Em sẽ gửi anh lời mời trên lịch nhé.",
+            "pronunciationTip": "Cụm hay dùng: '10 AM works for me' = 10 giờ ổn với em."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự nói 1 câu hỏi đồng nghiệp xem chiều thứ Năm họ có rảnh lúc 2 giờ không.",
+          "suggestedPattern": "Are you available at 2 PM on Thursday?"
+        }
+      },
+      {
+        "id": "spk2-02",
+        "title": "Hội thoại 2: Xin dời lịch họp",
+        "context": "Bạn bị kẹt lịch đột xuất và cần dời cuộc họp sang giờ khác.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "Sorry, I am running 15 minutes late. Can we reschedule to 3 PM?",
+            "vi": "Xin lỗi, mình bị trễ 15 phút. Chúng ta dời sang 3 giờ chiều được không?",
+            "pronunciationTip": "Nhấn '15 MIN-utes LATE' và 'RE-sched-ule'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "No problem. Let's meet at 3 PM in Room B.",
+            "vi": "Không sao đâu. Gặp nhau lúc 3 giờ chiều ở phòng B nhé.",
+            "pronunciationTip": "Rõ giới từ 'AT 3 PM' và 'IN Room B'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự nói câu xin lỗi vì đến trễ 10 phút và đề xuất dời cuộc gọi sang ngày mai.",
+          "suggestedPattern": "Sorry, I am running 10 minutes late. Can we reschedule the call to tomorrow?"
+        }
+      }
+    ]
+  }
+}

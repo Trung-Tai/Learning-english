@@ -1,0 +1,240 @@
+{
+  "unitId": "thpt-lv1-u01",
+  "track": "thpt_8plus",
+  "level": 1,
+  "targetScore": "5.0 - 6.0",
+  "cefr": "A2",
+  "title": "Gia Đình & Bảo Vệ Môi Trường (Nền tảng Lớp 10)",
+  "vocabulary": [
+    {
+      "id": "thpt1-responsibility",
+      "word": "responsibility",
+      "ipa": "/rɪˌspɒn.səˈbɪl.ə.ti/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "trách nhiệm",
+      "wordFamily": ["responsible (adj)", "responsibly (adv)"],
+      "collocations": ["take responsibility for", "share household responsibilities"],
+      "exampleEn": "Every family member should share household responsibilities.",
+      "exampleVi": "Mỗi thành viên trong gia đình nên chia sẻ trách nhiệm việc nhà."
+    },
+    {
+      "id": "thpt1-strengthen",
+      "word": "strengthen",
+      "ipa": "/ˈstreŋ.θən/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "củng cố, làm bền chặt",
+      "wordFamily": ["strength (n)", "strong (adj)", "strongly (adv)"],
+      "collocations": ["strengthen family bonds"],
+      "exampleEn": "Eating dinner together helps strengthen family bonds.",
+      "exampleVi": "Ăn tối cùng nhau giúp gắn kết tình cảm gia đình."
+    },
+    {
+      "id": "thpt1-eco-friendly",
+      "word": "eco-friendly",
+      "ipa": "/ˌiː.kəʊˈfrend.li/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "thân thiện với môi trường",
+      "collocations": ["eco-friendly products", "eco-friendly habits"],
+      "exampleEn": "We should buy eco-friendly products to protect nature.",
+      "exampleVi": "Chúng ta nên mua các sản phẩm thân thiện với môi trường để bảo vệ thiên nhiên."
+    },
+    {
+      "id": "thpt1-recycle",
+      "word": "recycle",
+      "ipa": "/ˌriːˈsaɪ.kəl/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "tái chế",
+      "wordFamily": ["recycling (n)", "recyclable (adj)"],
+      "collocations": ["recycle plastic bottles"],
+      "exampleEn": "Students can recycle old newspapers instead of throwing them away.",
+      "exampleVi": "Học sinh có thể tái chế báo cũ thay vì vứt đi."
+    },
+    {
+      "id": "thpt1-turn-off",
+      "word": "turn off",
+      "ipa": "/tɜːrn ɒf/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "tắt (đèn, thiết bị điện)",
+      "collocations": ["turn off electrical appliances"],
+      "exampleEn": "Always turn off the lights before leaving the classroom.",
+      "exampleVi": "Luôn tắt đèn trước khi rời khỏi lớp học."
+    },
+    {
+      "id": "thpt1-protect",
+      "word": "protect",
+      "ipa": "/prəˈtekt/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "bảo vệ",
+      "wordFamily": ["protection (n)", "protective (adj)"],
+      "collocations": ["protect the environment", "protect A from B"],
+      "exampleEn": "Planting trees is a simple way to protect our environment.",
+      "exampleVi": "Trồng cây là một cách đơn giản để bảo vệ môi trường của chúng ta."
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "tv1-01",
+      "type": "word_family",
+      "question": "Parents teach children to be ______ for their own daily chores.",
+      "options": ["responsibility", "responsible", "responsibly", "respond"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Parents teach children to be responsible for their own daily chores.",
+      "sentenceVi": "Cha mẹ dạy con cái phải có trách nhiệm với việc nhà hàng ngày của mình.",
+      "explanationVi": "Sau 'to be' cần tính từ -> cụm cố định 'be responsible for' (chịu trách nhiệm về...).",
+      "whyWrong": {
+        "0": "'responsibility' là danh từ, sau 'to be' ở đây cần tính từ đi với 'for'.",
+        "2": "'responsibly' là trạng từ, không dùng sau 'to be' ở cấu trúc này.",
+        "3": "'respond' là động từ (phản hồi), sai cả từ loại lẫn nghĩa."
+      }
+    },
+    {
+      "id": "tv1-02",
+      "type": "collocation_phrasal",
+      "question": "Please ______ all electrical appliances when they are not in use.",
+      "options": ["turn off", "turn on", "look after", "give up"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Please turn off all electrical appliances when they are not in use.",
+      "sentenceVi": "Vui lòng tắt tất cả các thiết bị điện khi chúng không được sử dụng.",
+      "explanationVi": "Khi thiết bị 'not in use' (không sử dụng) thì phải 'turn off' (tắt đi).",
+      "whyWrong": {
+        "1": "'turn on' (bật lên) trái nghĩa hoàn toàn với ngữ cảnh tiết kiệm điện.",
+        "2": "'look after' = chăm sóc (thường dùng cho người/vật nuôi).",
+        "3": "'give up' = từ bỏ (thói quen), không dùng cho tắt thiết bị điện."
+      }
+    }
+  ],
+  "grammar": {
+    "id": "thpt-g-word-forms-and-prepositions",
+    "title": "Từ loại (N / V / Adj / Adv) & Giới từ cơ bản (Nền tảng 5-6đ)",
+    "summary": "Nhận diện vị trí từ loại trong câu và các giới từ đi kèm quen thuộc để ăn trọn điểm phần Đọc điền Thông báo.",
+    "whenToUse": [
+      {
+        "type": "Vị trí Danh từ (Noun)",
+        "rule": "Sau mạo từ (a/an/the), tính từ sở hữu (my/our/their), hoặc sau tính từ.",
+        "exampleEn": "Environmental protection is everyone's duty.",
+        "exampleVi": "Bảo vệ môi trường là nghĩa vụ của mọi người."
+      },
+      {
+        "type": "Vị trí Tính từ (Adj) & Trạng từ (Adv)",
+        "rule": "Adj đứng trước Danh từ hoặc sau 'to be/become/feel'. Adv đứng bổ nghĩa cho Động từ thường hoặc đứng trước Adj.",
+        "exampleEn": "They actively join eco-friendly campaigns.",
+        "exampleVi": "Họ tích cực tham gia các chiến dịch thân thiện môi trường."
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng Tính từ bổ nghĩa cho Động từ thường",
+        "wrong": "Children should talk polite to their parents.",
+        "right": "Children should talk politely to their parents."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "tg1-01",
+        "type": "word_form_mcq",
+        "question": "Doing housework together helps ______ family relationships.",
+        "options": ["strong", "strength", "strengthen", "strongly"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Doing housework together helps strengthen family relationships.",
+        "sentenceVi": "Cùng làm việc nhà giúp củng cố các mối quan hệ gia đình.",
+        "explanationVi": "Cấu trúc 'help + V-nguyên' -> cần một động từ là 'strengthen' (củng cố, làm mạnh lên).",
+        "whyWrong": {
+          "0": "'strong' là tính từ, không đứng sau 'helps' để tạo động từ hành động.",
+          "1": "'strength' là danh từ (sức mạnh), không hợp cấu trúc.",
+          "3": "'strongly' là trạng từ."
+        }
+      },
+      {
+        "id": "tg1-02",
+        "type": "preposition_mcq",
+        "question": "Our youth club is looking ______ volunteers for Sunday's clean-up.",
+        "options": ["for", "at", "after", "up"],
+        "answerIndex": 0,
+        "sentenceCompleted": "Our youth club is looking for volunteers for Sunday's clean-up.",
+        "sentenceVi": "Câu lạc bộ thanh niên của chúng tôi đang tìm kiếm tình nguyện viên cho buổi dọn dẹp Chủ nhật.",
+        "explanationVi": "'look for' = tìm kiếm.",
+        "whyWrong": {
+          "1": "'look at' = nhìn vào.",
+          "2": "'look after' = chăm sóc.",
+          "3": "'look up' = tra cứu (từ điển)."
+        }
+      }
+    ]
+  },
+  "examPractice": {
+    "noticeCloze": {
+      "title": "Dạng 1: Đọc điền Thông báo (Mức độ Nền tảng)",
+      "passage": "SCHOOL CLEAN-UP DAY\nOur school is organizing a Clean-Up Day (1) ______ Saturday morning! We are looking for active students to help clean the schoolyard and plant flowers. All participants will receive (2) ______ free reusable bottle. Don't forget to (3) ______ your friends along!",
+      "questions": [
+        {
+          "number": 1,
+          "options": ["in", "at", "on", "for"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Our school is organizing a Clean-Up Day on Saturday morning!",
+          "sentenceVi": "Trường chúng ta đang tổ chức Ngày Dọn Dẹp vào sáng thứ Bảy!",
+          "explanationVi": "Khi có Thứ + Buổi ('Saturday morning'), ưu tiên theo Thứ -> dùng 'on'.",
+          "whyWrong": {
+            "0": "'in' chỉ dùng cho 'in the morning', có thêm thứ 'Saturday' phải đổi thành 'on'.",
+            "1": "'at' dùng cho giờ cụ thể.",
+            "3": "'for' dùng cho khoảng thời gian (for two hours)."
+          }
+        },
+        {
+          "number": 2,
+          "options": ["a", "an", "the", "no article"],
+          "answerIndex": 0,
+          "sentenceCompleted": "All participants will receive a free reusable bottle.",
+          "sentenceVi": "Tất cả người tham gia sẽ nhận được một bình nước tái sử dụng miễn phí.",
+          "explanationVi": "'free reusable bottle' là danh từ đếm được số ít nhắc lần đầu, bắt đầu bằng phụ âm /f/ -> dùng 'a'.",
+          "whyWrong": {
+            "1": "'an' chỉ đứng trước âm nguyên âm (a, e, i, o, u).",
+            "2": "'the' dùng khi vật đã được xác định cụ thể từ trước.",
+            "3": "Danh từ đếm được số ít 'bottle' không thể đứng một mình thiếu mạo từ."
+          }
+        },
+        {
+          "number": 3,
+          "options": ["bring", "bringing", "brought", "brings"],
+          "answerIndex": 0,
+          "sentenceCompleted": "Don't forget to bring your friends along!",
+          "sentenceVi": "Đừng quên rủ bạn bè đi cùng nhé!",
+          "explanationVi": "Cấu trúc 'forget to + V-nguyên' = quên phải làm việc gì -> chọn 'bring'.",
+          "whyWrong": {
+            "1": "'forget + V-ing' nghĩa là quên việc ĐÃ xảy ra trong quá khứ, không dùng cho lời nhắc nhở sắp tới.",
+            "2": "Không dùng V2/ed sau 'to'.",
+            "3": "Không chia 's' sau 'to'."
+          }
+        }
+      ]
+    },
+    "arrangement": {
+      "title": "Dạng 3: Sắp xếp hội thoại ngắn (Mức 5.5 - 6.0đ)",
+      "items": [
+        {
+          "id": "arr1-01",
+          "instruction": "Sắp xếp đoạn hội thoại ngắn giữa Lan và Nam:",
+          "sentences": {
+            "a": "Nam: I usually wash the dishes and water the plants.",
+            "b": "Lan: Hi Nam! Do you help your parents with housework?",
+            "c": "Lan: That's great! What chores do you often do?",
+            "d": "Nam: Yes, of course. Everyone in my family shares the chores."
+          },
+          "options": [
+            "b - d - c - a",
+            "b - a - c - d",
+            "c - a - b - d",
+            "b - d - a - c"
+          ],
+          "answerIndex": 0,
+          "explanationVi": "Lan mở đầu hỏi Nam có làm việc nhà không (b) -> Nam trả lời 'Yes, of course...' (d) -> Lan khen và hỏi tiếp làm việc gì (c) -> Nam kể các việc cụ thể (a)."
+        }
+      ]
+    }
+  }
+}

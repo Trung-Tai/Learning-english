@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+*.pptx
+*.docx
+__pycache__
+.env
+public/audio

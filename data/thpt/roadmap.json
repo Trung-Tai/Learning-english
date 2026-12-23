@@ -20,7 +20,8 @@
       "cefr": "A2",
       "gradeAlignment": "Global Success Lớp 10 (Chủ đề gia đình, âm nhạc, cộng đồng, môi trường)",
       "focusGrammar": ["Các thì cơ bản", "Từ loại (N/V/Adj/Adv)", "Giới từ & Mạo từ", "Liên từ cơ bản"],
-      "focusExamTypes": ["notice_cloze", "arrangement (hội thoại ngắn)"]
+      "focusExamTypes": ["notice_cloze", "arrangement (hội thoại ngắn)"],
+      "dataFile": "data/thpt/sample-level-1-foundation.json"
     },
     {
       "level": 2,
@@ -28,7 +29,8 @@
       "cefr": "B1",
       "gradeAlignment": "Global Success Lớp 11 (Sức khỏe, Thế hệ, Đô thị tương lai, Di sản, ASEAN)",
       "focusGrammar": ["Mệnh đề quan hệ", "Rút gọn mệnh đề V-ing / V-ed", "Thể bị động", "Gerund vs To-V", "Phrasal Verbs thông dụng"],
-      "focusExamTypes": ["leaflet_cloze", "arrangement (lá thư/đoạn văn)", "reading_short"]
+      "focusExamTypes": ["leaflet_cloze", "arrangement (lá thư/đoạn văn)", "reading_short"],
+      "dataFile": "data/thpt/sample-level-2-intermediate.json"
     },
     {
       "level": 3,
@@ -45,7 +47,8 @@
       "cefr": "B2",
       "gradeAlignment": "Đề tổng hợp chuẩn Bộ GD&ĐT 2025+",
       "focusGrammar": ["Bẫy từ vựng cùng trường nghĩa", "Sentence insertion (chèn câu vào đoạn)", "Inference (suy luận)"],
-      "focusExamTypes": ["full_mock_exam_40q"]
+      "focusExamTypes": ["full_mock_exam_40q"],
+      "dataFile": "data/thpt/sample-level-4-mock-9plus.json"
     }
   ]
 }

@@ -1,0 +1,188 @@
+{
+  "unitId": "thpt-lv4-u01",
+  "track": "thpt_8plus",
+  "level": 4,
+  "targetScore": "8.5 - 9.5+",
+  "cefr": "B2",
+  "title": "Luyện Đề Phân Loại 9+ (Đọc điền khuyết & Bài đọc dài GDPT 2018)",
+  "examPractice": {
+    "clozeText": {
+      "title": "Dạng 4: Đọc điền khuyết đoạn văn dài (5 câu - Chủ đề Nghề nghiệp & Học tập suốt đời)",
+      "passage": "In today's rapidly changing job market, earning a university degree is no longer the end of education. Automation and digital tools are reshaping almost every industry, (1) ______. Workers who refuse to update their skills risk falling behind.\n\nLifelong learning, therefore, has become a vital habit rather than an optional hobby. (2) ______, employees can attend short online workshops or earn micro-credentials after work. Moreover, many forward-thinking companies now reimburse tuition fees for staff members (3) ______. This investment benefits both sides: employees feel more confident in their roles, and businesses gain a more adaptable workforce. (4) ______, cultivating curiosity and resilience remains the strongest guarantee of long-term career success, (5) ______.",
+      "questions": [
+        {
+          "number": 1,
+          "skill": "Mệnh đề quan hệ nối tiếp (Which + V)",
+          "options": [
+            "which forces professionals to adapt continuously",
+            "that forcing professionals to adapt continuously",
+            "forcing professionals adapt continuously",
+            "whom forces professionals to adapt continuously"
+          ],
+          "answerIndex": 0,
+          "sentenceCompleted": "Automation and digital tools are reshaping almost every industry, which forces professionals to adapt continuously.",
+          "sentenceVi": "Tự động hóa và công cụ số đang định hình lại hầu hết mọi ngành nghề, điều này buộc những người đi làm phải thích nghi liên tục.",
+          "explanationVi": "Sau dấu phẩy thay thế cho cả mệnh đề phía trước -> bắt buộc dùng 'which' + động từ chia số ít ('forces').",
+          "whyWrong": {
+            "1": "Không dùng 'that' sau dấu phẩy và thiếu động từ chia thì.",
+            "2": "'force someone TO do something' -> thiếu 'to' trước 'adapt'.",
+            "3": "'whom' chỉ thay cho tân ngữ chỉ người."
+          }
+        },
+        {
+          "number": 2,
+          "skill": "Cụm từ nối / Trạng ngữ chỉ cách thức",
+          "options": [
+            "Instead of quitting their jobs to return to school",
+            "In spite of their busy schedules to quitting jobs",
+            "Because of they quit their jobs to study",
+            "Despite they have full-time jobs"
+          ],
+          "answerIndex": 0,
+          "sentenceCompleted": "Instead of quitting their jobs to return to school, employees can attend short online workshops or earn micro-credentials after work.",
+          "sentenceVi": "Thay vì nghỉ việc để quay lại trường học, nhân viên có thể tham gia các buổi hội thảo trực tuyến ngắn hoặc lấy chứng chỉ vi mô sau giờ làm.",
+          "explanationVi": "Cấu trúc 'Instead of + V-ing' (Thay vì làm gì) khớp cả ngữ pháp lẫn logic đối chiếu hai vế.",
+          "whyWrong": {
+            "1": "Sau 'to' không dùng 'quitting'.",
+            "2": "Sau 'Because of' là cụm danh từ/V-ing, không phải mệnh đề 'they quit'.",
+            "3": "Sau 'Despite' là cụm danh từ/V-ing, không dùng mệnh đề."
+          }
+        },
+        {
+          "number": 3,
+          "skill": "Rút gọn mệnh đề quan hệ / Mệnh đề quan hệ",
+          "options": [
+            "who actively seek to upgrade their expertise",
+            "which actively seeks to upgrade their expertise",
+            "actively sought to upgrade their expertise",
+            "whose actively seek to upgrade their expertise"
+          ],
+          "answerIndex": 0,
+          "sentenceCompleted": "Moreover, many forward-thinking companies now reimburse tuition fees for staff members who actively seek to upgrade their expertise.",
+          "sentenceVi": "Hơn nữa, nhiều công ty có tầm nhìn xa hiện nay hoàn trả học phí cho những nhân viên chủ động tìm cách nâng cao chuyên môn.",
+          "explanationVi": "'staff members' là người số nhiều -> dùng 'who' + động từ số nhiều 'seek'.",
+          "whyWrong": {
+            "1": "'which' không dùng thay cho người ('staff members').",
+            "2": "'sought' mang nghĩa bị động (trong khi nhân viên tự chủ động tìm kiếm).",
+            "3": "Sau 'whose' phải là một danh từ, không đứng trực tiếp trước trạng từ + động từ."
+          }
+        },
+        {
+          "number": 4,
+          "skill": "Từ nối đoạn / Chuyển ý",
+          "options": [
+            "Ultimately",
+            "Nevertheless",
+            "For instance",
+            "Otherwise"
+          ],
+          "answerIndex": 0,
+          "sentenceCompleted": "Ultimately, cultivating curiosity and resilience remains the strongest guarantee of long-term career success...",
+          "sentenceVi": "Sau cùng, việc nuôi dưỡng sự tò mò và khả năng thích ứng vẫn là sự bảo đảm vững chắc nhất cho thành công nghề nghiệp lâu dài...",
+          "explanationVi": "Câu cuối đoạn tổng kết lại thông điệp cốt lõi -> dùng 'Ultimately' (Cuối cùng thì / Sau cùng).",
+          "whyWrong": {
+            "1": "'Nevertheless' (Tuy nhiên) dùng để nêu ý trái ngược, không hợp câu kết luận đồng thuận.",
+            "2": "'For instance' (Ví dụ như) dùng để đưa ví dụ minh họa.",
+            "3": "'Otherwise' (Nếu không thì) dùng cho hệ quả trái ngược."
+          }
+        },
+        {
+          "number": 5,
+          "skill": "Mệnh đề phân từ / Cấu trúc câu nâng cao",
+          "options": [
+            "helping individuals thrive regardless of technological disruption",
+            "helped individuals to thriving regardless of technological disruption",
+            "that help individuals thriving despite of technological disruption",
+            "and helped individuals thrive because technological disruption"
+          ],
+          "answerIndex": 0,
+          "sentenceCompleted": "...cultivating curiosity and resilience remains the strongest guarantee of long-term career success, helping individuals thrive regardless of technological disruption.",
+          "sentenceVi": "...vẫn là sự bảo đảm vững chắc nhất cho thành công nghề nghiệp lâu dài, giúp mỗi cá nhân phát triển mạnh mẽ bất chấp sự gián đoạn công nghệ.",
+          "explanationVi": "Mệnh đề kết quả sau dấu phẩy ở dạng chủ động -> dùng V-ing 'helping', kết hợp cấu trúc 'help someone + V-nguyên (thrive)' và 'regardless of' (bất chấp).",
+          "whyWrong": {
+            "1": "'to thriving' sai cấu trúc ('help + O + (to) V-nguyên').",
+            "2": "Không dùng 'despite of' (chỉ có 'despite' hoặc 'in spite of'), và không dùng 'that' sau dấu phẩy.",
+            "3": "'because' phải đi với mệnh đề (hoặc dùng 'because of' + danh từ), ngoài ra sai nghĩa."
+          }
+        }
+      ]
+    },
+    "readingLong": {
+      "title": "Dạng 6: Bài đọc hiểu dài phân loại 9+ (Có Sentence Insertion & Inference)",
+      "passage": "For decades, urban rivers were treated mainly as drainage channels or industrial corridors, sealed beneath concrete walls to prevent seasonal flooding. While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces. [I] In response, a growing number of cities are now embracing 'daylighting'—the practice of uncovering buried streams and restoring concrete riverbanks into living parks. [II]\n\nSeoul's Cheonggyecheon stream offers one of the most cited examples of this shift. Decades ago, the waterway was paved over to build a busy elevated highway carrying over 160,000 vehicles daily. [III] When the city decided to tear down the aging highway in 2003, critics predicted gridlock and economic decline for nearby shops. Contrary to those fears, upgraded public transit absorbed most of the displaced traffic, and the restored stream lowered local summer temperatures by more than three degrees Celsius while attracting millions of visitors.\n\n[IV] Nonetheless, urban river restoration is far from a painless miracle. Critics point out that revitalized waterfront districts often trigger 'eco-gentrification': property values and commercial rents surge, gradually pricing out long-time low-income residents and small family workshops. Consequently, urban planners increasingly argue that ecological design must be paired with affordable housing policies so that greener cities do not become exclusive playgrounds for the wealthy.",
+      "questions": [
+        {
+          "number": 1,
+          "skill": "Sentence Insertion (Chèn câu vào đoạn văn - Dạng phân loại 9+)",
+          "question": "Where in the passage does the following sentence best fit?\n\"As urban heatwaves intensify, however, planners are realizing that concrete waterways actually trap heat rather than cool surrounding neighborhoods.\"",
+          "options": ["[I]", "[II]", "[III]", "[IV]"],
+          "answerIndex": 0,
+          "evidenceQuote": "While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces. [I] In response, a growing number of cities are now embracing 'daylighting'...",
+          "explanationVi": "Câu cần chèn bổ sung thêm một nhược điểm của kênh bê tông ('concrete waterways actually trap heat') nối tiếp ngay sau các nhược điểm ở câu trước ('wiped out riverside ecosystems...'), và ngay trước cụm 'In response' (Để đáp lại thực trạng đó, các thành phố bắt đầu áp dụng daylighting) -> Vị trí [I] khớp mạch logic nhất.",
+          "whyWrong": {
+            "1": "Vị trí [II] nằm sau khi đã giới thiệu giải pháp 'daylighting', đặt câu chê kênh bê tông ở đây bị ngược mạch.",
+            "2": "Vị trí [III] đang kể về lịch sử đường cao tốc ở Seoul.",
+            "3": "Vị trí [IV] mở sang đoạn 3 bàn về mặt trái kinh tế ('eco-gentrification')."
+          }
+        },
+        {
+          "number": 2,
+          "skill": "Vocabulary in Context (Từ vựng mức B2-C1)",
+          "question": "The phrase 'pricing out' in paragraph 3 mostly means ______.",
+          "options": [
+            "offering special discounts to local workshops",
+            "making an area too expensive for existing residents to afford",
+            "calculating the exact cost of restoring an urban river",
+            "building luxury shops along a public highway"
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "property values and commercial rents surge, gradually pricing out long-time low-income residents and small family workshops.",
+          "explanationVi": "Giá nhà và tiền thuê tăng vọt ('surge') khiến người dân thu nhập thấp lâu năm không đủ tiền ở lại -> 'price out' = đẩy ai ra khỏi khu vực vì giá quá đắt.",
+          "whyWrong": {
+            "0": "Trái nghĩa với việc giá thuê tăng vọt.",
+            "2": "Dịch máy móc chữ 'price' thành tính giá.",
+            "3": "Không phải nghĩa của cụm động từ 'price out'."
+          }
+        },
+        {
+          "number": 3,
+          "skill": "Detail / Negation (Thông tin chi tiết)",
+          "question": "According to paragraph 2, what happened after Seoul removed the elevated highway?",
+          "options": [
+            "Nearby businesses suffered a permanent economic collapse.",
+            "Traffic became completely paralyzed across the whole city.",
+            "Public transport handled most of the traffic and summer heat dropped.",
+            "Over 160,000 vehicles continued driving inside the restored stream."
+          ],
+          "answerIndex": 2,
+          "evidenceQuote": "Contrary to those fears, upgraded public transit absorbed most of the displaced traffic, and the restored stream lowered local summer temperatures by more than three degrees Celsius while attracting millions of visitors.",
+          "explanationVi": "Trái với lo ngại ban đầu, giao thông công cộng nâng cấp đã gánh phần lớn lượng xe và dòng suối giúp hạ nhiệt độ mùa hè hơn 3 độ C.",
+          "whyWrong": {
+            "0": "Bài đọc nói 'Contrary to those fears' (Trái với nỗi lo suy giảm kinh tế), thực tế thu hút hàng triệu khách.",
+            "1": "Đó chỉ là dự đoán của người chỉ trích trước khi làm, không phải kết quả thực tế.",
+            "3": "160,000 xe là con số trên đường cao tốc TRƯỚC KHI phá bỏ."
+          }
+        },
+        {
+          "number": 4,
+          "skill": "Inference (Suy luận sâu - Mức 9+)",
+          "question": "What can be inferred about the author's view on urban river restoration?",
+          "options": [
+            "It should be avoided because it always harms low-income families.",
+            "Ecological restoration alone is insufficient without social equity measures.",
+            "Concrete drainage channels are more effective at cooling cities than parks.",
+            "Seoul's Cheonggyecheon project failed to attract enough public support."
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "Consequently, urban planners increasingly argue that ecological design must be paired with affordable housing policies so that greener cities do not become exclusive playgrounds for the wealthy.",
+          "explanationVi": "Đoạn cuối nhấn mạnh thiết kế sinh thái PHẢI đi kèm chính sách nhà ở giá phải chăng để người thu nhập thấp không bị đẩy đi -> suy ra phục hồi sinh thái đơn thuần là chưa đủ nếu thiếu chính sách công bằng xã hội.",
+          "whyWrong": {
+            "0": "Tác giả không khuyên tránh làm, mà khuyên kết hợp thêm chính sách nhà ở.",
+            "2": "Trái ngược hoàn toàn với nội dung bài đọc.",
+            "3": "Dự án ở Seoul rất thành công và thu hút hàng triệu du khách."
+          }
+        }
+      ]
+    }
+  }
+}

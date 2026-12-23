@@ -1,0 +1,241 @@
+{
+  "unitId": "thpt-lv2-u01",
+  "track": "thpt_8plus",
+  "level": 2,
+  "targetScore": "6.5 - 7.5",
+  "cefr": "B1",
+  "title": "Đô Thị Tương Lai & Bảo Tồn Di Sản (Lớp 11)",
+  "vocabulary": [
+    {
+      "id": "thpt2-preserve",
+      "word": "preserve",
+      "ipa": "/prɪˈzɜːrv/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "bảo tồn, giữ gìn (di sản, văn hóa)",
+      "wordFamily": ["preservation (n)", "preservative (n)"],
+      "collocations": ["preserve cultural heritage"],
+      "exampleEn": "Young people can use social media to help preserve local heritage.",
+      "exampleVi": "Người trẻ có thể dùng mạng xã hội để góp phần bảo tồn di sản địa phương."
+    },
+    {
+      "id": "thpt2-infrastructure",
+      "word": "infrastructure",
+      "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "cơ sở hạ tầng (đường sá, điện, mạng)",
+      "collocations": ["modern infrastructure", "improve infrastructure"],
+      "exampleEn": "Smart cities invest heavily in green transport infrastructure.",
+      "exampleVi": "Các thành phố thông minh đầu tư mạnh vào hạ tầng giao thông xanh."
+    },
+    {
+      "id": "thpt2-liveable",
+      "word": "liveable",
+      "ipa": "/ˈlɪv.ə.bəl/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "đáng sống",
+      "collocations": ["a liveable city"],
+      "exampleEn": "More parks make the city cleaner and more liveable.",
+      "exampleVi": "Nhiều công viên hơn giúp thành phố sạch và đáng sống hơn."
+    },
+    {
+      "id": "thpt2-promote",
+      "word": "promote",
+      "ipa": "/prəˈməʊt/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "quảng bá, thúc đẩy",
+      "wordFamily": ["promotion (n)", "promoter (n)"],
+      "collocations": ["promote tourism", "promote awareness"],
+      "exampleEn": "Short videos are an effective way to promote traditional music.",
+      "exampleVi": "Video ngắn là một cách hiệu quả để quảng bá âm nhạc truyền thống."
+    },
+    {
+      "id": "thpt2-cope-with",
+      "word": "cope with",
+      "ipa": "/kəʊp wɪð/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "đối phó, xử lý (vấn đề khó khăn)",
+      "collocations": ["cope with traffic jams"],
+      "exampleEn": "Big cities are trying to cope with air pollution.",
+      "exampleVi": "Các thành phố lớn đang cố gắng đối phó với ô nhiễm không khí."
+    },
+    {
+      "id": "thpt2-restore",
+      "word": "restore",
+      "ipa": "/rɪˈstɔːr/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "khôi phục, trùng tu (di tích)",
+      "wordFamily": ["restoration (n)"],
+      "collocations": ["restore an ancient temple"],
+      "exampleEn": "Experts worked hard to restore the old citadel.",
+      "exampleVi": "Các chuyên gia đã làm việc vất vả để trùng tu khu thành cổ."
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "tv2-01",
+      "type": "word_family",
+      "question": "The ______ of ancient monuments requires support from the whole community.",
+      "options": ["preserve", "preservation", "preserved", "preservative"],
+      "answerIndex": 1,
+      "sentenceCompleted": "The preservation of ancient monuments requires support from the whole community.",
+      "sentenceVi": "Việc bảo tồn các di tích cổ đòi hỏi sự ủng hộ của cả cộng đồng.",
+      "explanationVi": "Đứng giữa 'The' và 'of' cần một danh từ chỉ hành động/sự việc -> 'preservation' (sự bảo tồn).",
+      "whyWrong": {
+        "0": "'preserve' là động từ, không làm danh từ sau 'The'.",
+        "2": "'preserved' là tính từ/phân từ.",
+        "3": "'preservative' là danh từ nhưng nghĩa là 'chất bảo quản (thực phẩm)', sai nghĩa!"
+      }
+    },
+    {
+      "id": "tv2-02",
+      "type": "collocation_phrasal",
+      "question": "City planners are finding new ways to ______ heavy traffic during rush hours.",
+      "options": ["cope with", "give off", "take over", "look up"],
+      "answerIndex": 0,
+      "sentenceCompleted": "City planners are finding new ways to cope with heavy traffic during rush hours.",
+      "sentenceVi": "Các nhà quy hoạch đô thị đang tìm cách mới để đối phó với giao thông đông đúc vào giờ cao điểm.",
+      "explanationVi": "'cope with' = đối phó, giải quyết vấn đề khó khăn.",
+      "whyWrong": {
+        "1": "'give off' = tỏa ra (mùi, khí thải).",
+        "2": "'take over' = tiếp quản, nắm quyền kiểm soát.",
+        "3": "'look up' = tra cứu."
+      }
+    }
+  ],
+  "grammar": {
+    "id": "thpt-g-gerund-and-passive",
+    "title": "Gerund (V-ing) vs To-V & Câu bị động (Mục tiêu 6.5 - 7.5đ)",
+    "summary": "Nhận diện động từ đi với V-ing hay To-V và chia đúng cấu trúc bị động (be + V3/ed) trong tờ rơi sự kiện.",
+    "whenToUse": [
+      {
+        "type": "V-ing (Danh động từ)",
+        "rule": "Đứng sau giới từ (in, on, of, for, by, without...) hoặc sau các động từ: enjoy, avoid, suggest, mind, consider, look forward to.",
+        "exampleEn": "We look forward to welcoming you to our heritage tour.",
+        "exampleVi": "Chúng tôi mong được chào đón bạn đến với tour tham quan di sản."
+      },
+      {
+        "type": "Thể bị động (Passive Voice)",
+        "rule": "Khi chủ ngữ là vật/sự việc không tự thực hiện hành động: S + be (chia thì) + V3/ed (+ by ...).",
+        "exampleEn": "The old bridge will be restored next year.",
+        "exampleVi": "Cây cầu cũ sẽ được trùng tu vào năm tới."
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "Bẫy 'look forward to + V-ing' (KHÔNG phải To-V nguyên mẫu)",
+        "explanation": "Trong 'look forward to', 'used to (be used to)', 'be committed to', chữ 'to' là GIỚI TỪ nên theo sau phải là V-ing.",
+        "wrong": "I look forward to see the exhibition.",
+        "right": "I look forward to seeing the exhibition."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "tg2-01",
+        "type": "gerund_mcq",
+        "question": "We are looking forward to ______ more young visitors at the museum.",
+        "options": ["welcome", "welcoming", "welcomed", "be welcomed"],
+        "answerIndex": 1,
+        "sentenceCompleted": "We are looking forward to welcoming more young visitors at the museum.",
+        "sentenceVi": "Chúng tôi rất mong được chào đón thêm nhiều khách tham quan trẻ tuổi tại bảo tàng.",
+        "explanationVi": "Cụm cố định cực hay ra thi: 'look forward to + V-ing' (mong đợi điều gì).",
+        "whyWrong": {
+          "0": "Bẫy kinh điển: 'to' ở đây là giới từ chứ không phải 'to-V', nên không dùng nguyên mẫu 'welcome'.",
+          "2": "Không dùng V2/ed sau giới từ 'to'.",
+          "3": "Sai dạng động từ và sai nghĩa bị động."
+        }
+      },
+      {
+        "id": "tg2-02",
+        "type": "passive_mcq",
+        "question": "Several ancient houses in Hoi An ______ carefully last year.",
+        "options": ["restored", "were restored", "have restored", "restoring"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Several ancient houses in Hoi An were restored carefully last year.",
+        "sentenceVi": "Một số ngôi nhà cổ ở Hội An đã được trùng tu cẩn thận vào năm ngoái.",
+        "explanationVi": "Chủ ngữ 'ancient houses' (nhà cổ) phải 'được trùng tu' (bị động) + mốc 'last year' -> Quá khứ đơn bị động: 'were restored'.",
+        "whyWrong": {
+          "0": "'restored' là câu chủ động (nhà cổ không thể tự trùng tu chính nó).",
+          "2": "'have restored' vừa sai thì (có 'last year') vừa sai thể chủ động.",
+          "3": "'restoring' thiếu động từ to be và sai nghĩa bị động."
+        }
+      }
+    ]
+  },
+  "examPractice": {
+    "leafletCloze": {
+      "title": "Dạng 2: Đọc điền Tờ rơi (Leaflet - Chuẩn đề GDPT 2018)",
+      "passage": "EXPLORE HERITAGE & FUTURE CITIES!\nCome and discover how history meets modern technology at the City Culture Fair!\n- Enjoy (1) ______ traditional music and virtual reality (VR) tours of ancient temples.\n- Learn how smart infrastructure helps cities cope (2) ______ climate change.\n- Entrance is free, and snacks will (3) ______ to all registered guests!",
+      "questions": [
+        {
+          "number": 1,
+          "options": ["both", "either", "neither", "not only"],
+          "answerIndex": 0,
+          "sentenceCompleted": "Enjoy both traditional music and virtual reality (VR) tours of ancient temples.",
+          "sentenceVi": "Thưởng thức cả âm nhạc truyền thống lẫn các tour thực tế ảo tham quan đền cổ.",
+          "explanationVi": "Cặp liên từ song song: 'both A and B' (cả A lẫn B).",
+          "whyWrong": {
+            "1": "'either' đi với 'or' (either A or B), không đi với 'and'.",
+            "2": "'neither' đi với 'nor' và mang nghĩa phủ định.",
+            "3": "'not only' phải đi với 'but also', không đi một mình với 'and'."
+          }
+        },
+        {
+          "number": 2,
+          "options": ["on", "for", "with", "about"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Learn how smart infrastructure helps cities cope with climate change.",
+          "sentenceVi": "Tìm hiểu cách hạ tầng thông minh giúp các thành phố đối phó với biến đổi khí hậu.",
+          "explanationVi": "Cụm động từ cố định: 'cope with' = đối phó với.",
+          "whyWrong": {
+            "0": "'cope' không đi với 'on'.",
+            "1": "'cope' không đi với 'for'.",
+            "3": "'cope' không đi với 'about' (hay nhầm với 'talk/worry about')."
+          }
+        },
+        {
+          "number": 3,
+          "options": ["provide", "be provided", "providing", "provided"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Entrance is free, and snacks will be provided to all registered guests!",
+          "sentenceVi": "Vé vào cửa miễn phí, và đồ ăn nhẹ sẽ được phục vụ cho tất cả khách đã đăng ký!",
+          "explanationVi": "'snacks' (đồ ăn nhẹ) được cung cấp -> bị động tương lai đơn: 'will + be + V3/ed' -> 'be provided'.",
+          "whyWrong": {
+            "0": "'will provide' là chủ động (đồ ăn không tự đi phát được).",
+            "2": "Sau 'will' không dùng V-ing đứng một mình.",
+            "3": "Sau 'will' thiếu trợ động từ 'be' trước V3/ed."
+          }
+        }
+      ]
+    },
+    "arrangement": {
+      "title": "Dạng 3: Sắp xếp lá thư (Letter Arrangement - Mức 7.0đ)",
+      "items": [
+        {
+          "id": "arr2-01",
+          "instruction": "Sắp xếp các câu sau thành một bức thư hoàn chỉnh:",
+          "sentences": {
+            "a": "First, we can set up a booth displaying traditional crafts made by local students.",
+            "b": "Dear Principal, I am writing to propose some ideas for our upcoming Heritage Day.",
+            "c": "I hope you will consider these suggestions. Best regards, Minh.",
+            "d": "In addition, inviting a local artisan to give a short talk would inspire everyone.",
+            "e": "These activities will help students appreciate our cultural roots more deeply."
+          },
+          "options": [
+            "b - a - d - e - c",
+            "b - d - a - c - e",
+            "a - d - b - e - c",
+            "b - e - a - d - c"
+          ],
+          "answerIndex": 0,
+          "explanationVi": "Mở thư luôn là 'Dear Principal, I am writing to...' (b) -> Ý tưởng 1 'First' (a) -> Ý tưởng 2 'In addition' (d) -> Tác dụng của các hoạt động 'These activities' (e) -> Kết thư 'Best regards' (c)."
+        }
+      ]
+    }
+  }
+}

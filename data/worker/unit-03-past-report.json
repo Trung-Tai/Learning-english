@@ -1,0 +1,323 @@
+{
+  "unitId": "worker-u03",
+  "track": "worker_fast_track",
+  "stage": 2,
+  "level": "A2",
+  "title": "Báo cáo việc đã làm hôm qua (Quá khứ đơn)",
+  "estimatedMinutes": 20,
+  "learningGoal": "Nắm 12 động từ & từ vựng hay dùng khi báo cáo việc đã xử lý, chia đúng Quá khứ đơn (V2/ed) và tránh bẫy 'didn't + V2'.",
+  "vocabulary": [
+    {
+      "id": "w3-finish",
+      "word": "finish",
+      "ipa": "/ˈfɪn.ɪʃ/",
+      "pos": "verb",
+      "level": "A1",
+      "pastForm": "finished",
+      "meaningVi": "hoàn thành, làm xong",
+      "collocations": ["finish the report", "finish on time"],
+      "exampleEn": "I finished the monthly report yesterday evening.",
+      "exampleVi": "Tôi đã hoàn thành báo cáo tháng vào tối hôm qua.",
+      "audioFile": "audio/worker/u03/finish.mp3"
+    },
+    {
+      "id": "w3-send",
+      "word": "send",
+      "ipa": "/send/",
+      "pos": "verb",
+      "level": "A1",
+      "pastForm": "sent",
+      "meaningVi": "gửi đi",
+      "collocations": ["send an email", "send the invoice"],
+      "exampleEn": "I sent the updated contract two hours ago.",
+      "exampleVi": "Tôi đã gửi hợp đồng cập nhật hai tiếng trước rồi.",
+      "audioFile": "audio/worker/u03/send.mp3"
+    },
+    {
+      "id": "w3-receive",
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "verb",
+      "level": "A2",
+      "pastForm": "received",
+      "meaningVi": "nhận được",
+      "collocations": ["receive feedback", "receive payment"],
+      "exampleEn": "Did you receive my email yesterday?",
+      "exampleVi": "Hôm qua bạn có nhận được email của tôi không?",
+      "audioFile": "audio/worker/u03/receive.mp3"
+    },
+    {
+      "id": "w3-solve",
+      "word": "solve",
+      "ipa": "/sɒlv/",
+      "pos": "verb",
+      "level": "A2",
+      "pastForm": "solved",
+      "meaningVi": "giải quyết (vấn đề)",
+      "collocations": ["solve a problem", "solve the bug"],
+      "exampleEn": "Our IT team solved the server issue last night.",
+      "exampleVi": "Đội IT của chúng tôi đã giải quyết sự cố máy chủ tối qua.",
+      "audioFile": "audio/worker/u03/solve.mp3"
+    },
+    {
+      "id": "w3-discuss",
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "verb",
+      "level": "A2",
+      "pastForm": "discussed",
+      "meaningVi": "thảo luận, bàn bạc",
+      "collocations": ["discuss the plan", "discuss with the client"],
+      "exampleEn": "We discussed the new budget in yesterday's meeting.",
+      "exampleVi": "Chúng tôi đã thảo luận về ngân sách mới trong cuộc họp hôm qua.",
+      "audioFile": "audio/worker/u03/discuss.mp3"
+    },
+    {
+      "id": "w3-approve",
+      "word": "approve",
+      "ipa": "/əˈpruːv/",
+      "pos": "verb",
+      "level": "B1",
+      "pastForm": "approved",
+      "meaningVi": "phê duyệt, đồng ý thông qua",
+      "collocations": ["approve the request", "get approved"],
+      "exampleEn": "The director approved our proposal this morning.",
+      "exampleVi": "Giám đốc đã phê duyệt đề xuất của chúng ta sáng nay.",
+      "audioFile": "audio/worker/u03/approve.mp3"
+    },
+    {
+      "id": "w3-delay",
+      "word": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "verb / noun",
+      "level": "A2",
+      "pastForm": "delayed",
+      "meaningVi": "trì hoãn, làm chậm trễ",
+      "collocations": ["be delayed", "sorry for the delay"],
+      "exampleEn": "Heavy rain delayed the delivery yesterday.",
+      "exampleVi": "Mưa lớn đã làm chậm việc giao hàng hôm qua.",
+      "audioFile": "audio/worker/u03/delay.mp3"
+    },
+    {
+      "id": "w3-miss",
+      "word": "miss",
+      "ipa": "/mɪs/",
+      "pos": "verb",
+      "level": "A2",
+      "pastForm": "missed",
+      "meaningVi": "bỏ lỡ (cuộc gọi, hạn chót)",
+      "collocations": ["miss a call", "miss a deadline"],
+      "exampleEn": "Sorry, I missed your call because I was in a meeting.",
+      "exampleVi": "Xin lỗi, tôi bị lỡ cuộc gọi của bạn vì lúc đó đang họp.",
+      "audioFile": "audio/worker/u03/miss.mp3"
+    },
+    {
+      "id": "w3-prepare",
+      "word": "prepare",
+      "ipa": "/prɪˈpeər/",
+      "pos": "verb",
+      "level": "A2",
+      "pastForm": "prepared",
+      "meaningVi": "chuẩn bị",
+      "collocations": ["prepare slides", "prepare for the meeting"],
+      "exampleEn": "She prepared all the slides last Friday.",
+      "exampleVi": "Cô ấy đã chuẩn bị toàn bộ slide vào thứ Sáu tuần trước.",
+      "audioFile": "audio/worker/u03/prepare.mp3"
+    },
+    {
+      "id": "w3-feedback",
+      "word": "feedback",
+      "ipa": "/ˈfiːd.bæk/",
+      "pos": "noun (uncountable)",
+      "level": "A2",
+      "meaningVi": "phản hồi, góp ý",
+      "collocations": ["give feedback", "positive feedback"],
+      "exampleEn": "The client gave us very positive feedback.",
+      "exampleVi": "Khách hàng đã cho chúng ta phản hồi rất tích cực.",
+      "audioFile": "audio/worker/u03/feedback.mp3"
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv3-01",
+      "type": "matching",
+      "instruction": "Nối động từ nguyên mẫu với dạng Quá khứ (V2/ed) tương ứng:",
+      "pairs": [
+        { "left": "send", "right": "sent", "meaningVi": "đã gửi", "exampleEn": "I sent the file yesterday." },
+        { "left": "give", "right": "gave", "meaningVi": "đã đưa / góp ý", "exampleEn": "He gave great feedback." },
+        { "left": "approve", "right": "approved", "meaningVi": "đã phê duyệt", "exampleEn": "The boss approved my leave." },
+        { "left": "solve", "right": "solved", "meaningVi": "đã giải quyết", "exampleEn": "We solved the bug." },
+        { "left": "miss", "right": "missed", "meaningVi": "đã lỡ", "exampleEn": "Sorry I missed your call." }
+      ]
+    },
+    {
+      "id": "wv3-02",
+      "type": "context_fill",
+      "question": "Sorry I ______ your call earlier; my phone was on silent.",
+      "options": ["approved", "missed", "solved", "discussed"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Sorry I missed your call earlier; my phone was on silent.",
+      "sentenceVi": "Xin lỗi lúc nãy tôi bị lỡ cuộc gọi của bạn; điện thoại tôi đang để im lặng.",
+      "explanationVi": "Cụm 'miss a call' = bị lỡ cuộc gọi -> quá khứ là 'missed'.",
+      "whyWrong": {
+        "0": "'approved' = phê duyệt, không đi với cuộc gọi.",
+        "2": "'solved' = giải quyết (vấn đề), không hợp nghĩa.",
+        "3": "'discussed' = thảo luận, không hợp với vế điện thoại để im lặng."
+      }
+    },
+    {
+      "id": "wv3-03",
+      "type": "context_fill",
+      "question": "Good news! The manager ______ our budget request this morning.",
+      "options": ["delayed", "missed", "approved", "failed"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Good news! The manager approved our budget request this morning.",
+      "sentenceVi": "Tin vui đây! Quản lý đã phê duyệt yêu cầu ngân sách của chúng ta sáng nay.",
+      "explanationVi": "Mở đầu là 'Good news!' (Tin vui) -> chọn nghĩa tích cực là 'approved' (phê duyệt).",
+      "whyWrong": {
+        "0": "'delayed' (trì hoãn) là tin không vui.",
+        "1": "'missed' (bỏ lỡ) không hợp nghĩa.",
+        "3": "'failed' (thất bại) trái nghĩa với 'Good news'."
+      }
+    }
+  ],
+  "grammar": {
+    "id": "g-past-simple-report",
+    "title": "Thì Quá khứ đơn (Past Simple) khi báo cáo công việc",
+    "summary": "Dùng cho mọi hành động ĐÃ XẢY RA và ĐÃ KẾT THÚC ở một mốc thời gian rõ ràng trong quá khứ (hôm qua, tuần trước, 2 tiếng trước).",
+    "tenses": [
+      {
+        "name": "Quá khứ đơn (Past Simple)",
+        "formulas": {
+          "positive": "S + V2/V-ed  |  S + was/were + ...",
+          "negative": "S + did not (didn't) + V-nguyên  |  S + wasn't/weren't + ...",
+          "question": "Did + S + V-nguyên?  |  Was/Were + S + ...?"
+        },
+        "signals": ["yesterday", "last week / last month", "two hours ago", "this morning (khi đã qua buổi sáng)"],
+        "whenToUse": [
+          {
+            "situation": "Báo cáo việc đã làm xong hôm qua / tuần trước",
+            "en": "Yesterday, I called three suppliers and sent the price list.",
+            "vi": "Hôm qua tôi đã gọi cho ba nhà cung cấp và gửi bảng giá."
+          },
+          {
+            "situation": "Hỏi xem đồng nghiệp đã làm việc gì chưa (ở một mốc cụ thể)",
+            "en": "Did you check the report last night?",
+            "vi": "Tối qua bạn có kiểm tra báo cáo không?"
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG chia V2/ed sau 'didn't' hoặc 'Did + S + ...'",
+        "explanation": "Đã mượn trợ động từ 'did / didn't' thì động từ chính PHẢI trả về nguyên mẫu.",
+        "wrong": "I didn't sent the email. / Did you received it?",
+        "right": "I didn't send the email. / Did you receive it?"
+      },
+      {
+        "rule": "KHÔNG viết 'discuss about' hay 'reply email' thiếu 'to'",
+        "explanation": "'discuss' đi thẳng với tân ngữ (không có 'about'); 'reply' cần 'to' trước người/email được trả lời.",
+        "wrong": "We discussed about the plan.",
+        "right": "We discussed the plan."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg3-01",
+        "type": "multiple_choice",
+        "question": "I ______ the client's email two hours ago.",
+        "options": ["reply to", "replied to", "was reply to", "replied"],
+        "answerIndex": 1,
+        "sentenceCompleted": "I replied to the client's email two hours ago.",
+        "sentenceVi": "Tôi đã trả lời email của khách hàng hai tiếng trước.",
+        "explanationVi": "Có mốc thời gian 'two hours ago' -> chia Quá khứ đơn 'replied', và động từ 'reply' bắt buộc đi kèm giới từ 'to' trước tân ngữ.",
+        "whyWrong": {
+          "0": "'reply to' là thì Hiện tại đơn, sai mốc 'two hours ago'.",
+          "2": "'was reply' sai cấu trúc (không ghép to be với động từ nguyên mẫu).",
+          "3": "'replied' thiếu giới từ 'to' trước 'the client's email'."
+        }
+      },
+      {
+        "id": "wg3-02",
+        "type": "multiple_choice",
+        "question": "Sorry, I didn't ______ your message yesterday.",
+        "options": ["saw", "seen", "see", "seeing"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Sorry, I didn't see your message yesterday.",
+        "sentenceVi": "Xin lỗi, hôm qua tôi không thấy tin nhắn của bạn.",
+        "explanationVi": "Sau 'didn't' động từ luôn trở về dạng nguyên mẫu -> 'see'.",
+        "whyWrong": {
+          "0": "Sai vì đã có 'didn't' mà vẫn chia V2 'saw'.",
+          "1": "'seen' là V3, không đứng trực tiếp sau 'didn't'.",
+          "3": "'seeing' sai dạng động từ sau 'didn't'."
+        }
+      },
+      {
+        "id": "wg3-03",
+        "type": "multiple_choice",
+        "question": "Did the IT team ______ the login issue last night?",
+        "options": ["fixed", "fix", "fixes", "fixing"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Did the IT team fix the login issue last night?",
+        "sentenceVi": "Tối qua đội IT có sửa xong lỗi đăng nhập không?",
+        "explanationVi": "Câu hỏi Quá khứ đơn bắt đầu bằng 'Did + S' -> động từ chính giữ nguyên mẫu 'fix'.",
+        "whyWrong": {
+          "0": "Sai vì đã có 'Did' phía trước rồi thì không thêm '-ed' vào 'fix'.",
+          "2": "'fixes' là Hiện tại đơn.",
+          "3": "'fixing' sai dạng động từ sau 'Did'."
+        }
+      },
+      {
+        "id": "wg3-04",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu báo cáo việc đã làm hôm qua:",
+        "scrambledWords": ["the contract", "yesterday.", "sent", "I"],
+        "answerSentence": "I sent the contract yesterday.",
+        "sentenceCompleted": "I sent the contract yesterday.",
+        "sentenceVi": "Tôi đã gửi hợp đồng vào ngày hôm qua.",
+        "explanationVi": "Cấu trúc Quá khứ đơn: Chủ ngữ (I) + V2 (sent) + Tân ngữ (the contract) + Thời gian (yesterday)."
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk3-01",
+        "title": "Hội thoại: Báo cáo nhanh đầu ngày (Stand-up Report)",
+        "context": "Bạn báo cáo với quản lý những việc đã làm hôm qua.",
+        "turns": [
+          {
+            "speaker": "Manager",
+            "en": "Morning! What did you finish yesterday?",
+            "vi": "Chào buổi sáng! Hôm qua em đã làm xong việc gì rồi?",
+            "pronunciationTip": "Nối nhẹ 'did you' thành /dɪdʒuː/."
+          },
+          {
+            "speaker": "You",
+            "en": "Yesterday, I finished the design slides and sent them to the client.",
+            "vi": "Hôm qua em đã hoàn thành slide thiết kế và gửi cho khách hàng rồi ạ.",
+            "pronunciationTip": "Bật nhẹ âm đuôi /t/ của 'finished' (/ˈfɪn.ɪʃt/) và 'sent'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "Great. Did they give any feedback?",
+            "vi": "Tốt lắm. Họ có góp ý gì chưa?",
+            "pronunciationTip": "Nhấn vào 'FEED-back'."
+          },
+          {
+            "speaker": "You",
+            "en": "Not yet. I didn't receive their reply yesterday, so I will follow up today.",
+            "vi": "Chưa ạ. Hôm qua em chưa nhận được phản hồi của họ, nên hôm nay em sẽ hỏi lại.",
+            "pronunciationTip": "Nhấn rõ 'NOT YET' và 'DID-n't re-CEIVE'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự báo cáo 2 việc bạn đã làm xong hôm qua (ví dụ: đã kiểm tra email và đã giải quyết sự cố).",
+          "suggestedPattern": "Yesterday, I checked... and solved..."
+        }
+      }
+    ]
+  }
+}

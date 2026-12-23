@@ -23,9 +23,10 @@
           "id": "worker-u02",
           "title": "Giờ giấc, Lịch họp & Deadline",
           "level": "A1",
-          "vocabCount": 15,
+          "vocabCount": 12,
           "grammar": "Giới từ thời gian (at/on/in) & Câu hỏi Wh-",
-          "speakingFocus": "Hỏi lịch họp và xác nhận giờ hẹn"
+          "speakingFocus": "Hỏi lịch họp và xác nhận giờ hẹn",
+          "dataFile": "data/worker/unit-02-schedule-meetings.json"
         }
       ]
     },
@@ -38,25 +39,28 @@
           "id": "worker-u03",
           "title": "Báo cáo việc đã làm hôm qua",
           "level": "A2",
-          "vocabCount": 15,
+          "vocabCount": 10,
           "grammar": "Quá khứ đơn (V2/ed) & Bẫy didn't + V-nguyên",
-          "speakingFocus": "Kể lại sự cố hoặc công việc đã xử lý"
+          "speakingFocus": "Kể lại sự cố hoặc công việc đã xử lý",
+          "dataFile": "data/worker/unit-03-past-report.json"
         },
         {
           "id": "worker-u04",
           "title": "Kế hoạch tuần tới & Đề xuất nhanh",
           "level": "A2",
-          "vocabCount": 15,
+          "vocabCount": 10,
           "grammar": "Will vs Be going to (kế hoạch có sẵn vs quyết định ngay)",
-          "speakingFocus": "Hứa xử lý việc và đặt lịch tiếp theo"
+          "speakingFocus": "Hứa xử lý việc và đặt lịch tiếp theo",
+          "dataFile": "data/worker/unit-04-future-plans.json"
         },
         {
           "id": "worker-u05",
           "title": "Việc đã xong chưa? (Báo cáo kết quả)",
           "level": "A2",
-          "vocabCount": 15,
+          "vocabCount": 10,
           "grammar": "Hiện tại hoàn thành (already, yet, just) vs Quá khứ đơn",
-          "speakingFocus": "Xác nhận đã gửi file, hoàn thành task"
+          "speakingFocus": "Xác nhận đã gửi file, hoàn thành task",
+          "dataFile": "data/worker/unit-05-present-perfect.json"
         }
       ]
     },
@@ -69,17 +73,19 @@
           "id": "worker-u06",
           "title": "Nhờ hỗ trợ & Xin phép lịch sự",
           "level": "A2+",
-          "vocabCount": 15,
+          "vocabCount": 10,
           "grammar": "Động từ khuyết thiếu (Can, Could, Would you mind, Have to)",
-          "speakingFocus": "Nhờ đồng nghiệp check file, xin nghỉ phép"
+          "speakingFocus": "Nhờ đồng nghiệp check file, xin nghỉ phép",
+          "dataFile": "data/worker/unit-06-requests-leave.json"
         },
         {
           "id": "worker-u07",
           "title": "Họp nhóm & Xử lý vấn đề (Troubleshooting)",
           "level": "B1",
-          "vocabCount": 15,
+          "vocabCount": 10,
           "grammar": "Câu điều kiện loại 1 & Câu bị động cơ bản trong quy trình",
-          "speakingFocus": "Nêu vấn đề, đề xuất giải pháp ngắn"
+          "speakingFocus": "Nêu vấn đề, đề xuất giải pháp ngắn",
+          "dataFile": "data/worker/unit-07-meetings-troubleshooting.json"
         }
       ]
     },
@@ -92,9 +98,10 @@
           "id": "worker-u08",
           "title": "Trình bày ý kiến & Trả lời phỏng vấn cơ bản",
           "level": "B1",
-          "vocabCount": 15,
+          "vocabCount": 10,
           "grammar": "Liên từ nối ý (because, so, however, although) & Mệnh đề quan hệ",
-          "speakingFocus": "Giới thiệu kinh nghiệm, điểm mạnh và xử lý tình huống"
+          "speakingFocus": "Giới thiệu kinh nghiệm, điểm mạnh và xử lý tình huống",
+          "dataFile": "data/worker/unit-08-opinions-interview.json"
         }
       ]
     }

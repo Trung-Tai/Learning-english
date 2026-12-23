@@ -1,0 +1,315 @@
+{
+  "unitId": "worker-u08",
+  "track": "worker_fast_track",
+  "stage": 4,
+  "level": "B1",
+  "title": "Trình bày ý kiến & Phỏng vấn cơ bản",
+  "estimatedMinutes": 25,
+  "learningGoal": "Nắm 10 từ vựng chủ chốt khi trình bày quan điểm & phỏng vấn, dùng mượt từ nối (because, so, however, although) và mệnh đề quan hệ đơn giản để nói liền mạch 1-2 phút.",
+  "vocabulary": [
+    {
+      "id": "w8-experience",
+      "word": "experience",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "kinh nghiệm (làm việc)",
+      "collocations": ["years of experience", "hands-on experience"],
+      "exampleEn": "I have three years of experience in customer service.",
+      "exampleVi": "Tôi có ba năm kinh nghiệm trong lĩnh vực chăm sóc khách hàng.",
+      "audioFile": "audio/worker/u08/experience.mp3"
+    },
+    {
+      "id": "w8-strength",
+      "word": "strength",
+      "ipa": "/streŋθ/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "điểm mạnh, thế mạnh",
+      "collocations": ["main strength", "strengths and weaknesses"],
+      "exampleEn": "My main strength is communicating clearly with clients.",
+      "exampleVi": "Điểm mạnh chính của tôi là giao tiếp rõ ràng với khách hàng.",
+      "audioFile": "audio/worker/u08/strength.mp3"
+    },
+    {
+      "id": "w8-improve",
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "cải thiện, nâng cao",
+      "collocations": ["improve skills", "room to improve"],
+      "exampleEn": "I am taking an English course to improve my speaking skills.",
+      "exampleVi": "Tôi đang học một khóa tiếng Anh để cải thiện kỹ năng nói.",
+      "audioFile": "audio/worker/u08/improve.mp3"
+    },
+    {
+      "id": "w8-responsible-for",
+      "word": "responsible for",
+      "ipa": "/rɪˈspɒn.sə.bəl fɔːr/",
+      "pos": "adjective phrase",
+      "level": "B1",
+      "meaningVi": "chịu trách nhiệm về (công việc gì)",
+      "collocations": ["be responsible for + V-ing / N"],
+      "exampleEn": "In my last job, I was responsible for managing social media.",
+      "exampleVi": "Ở công việc trước, tôi chịu trách nhiệm quản lý mạng xã hội.",
+      "audioFile": "audio/worker/u08/responsible-for.mp3"
+    },
+    {
+      "id": "w8-achieve",
+      "word": "achieve",
+      "ipa": "/əˈtʃiːv/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "đạt được (thành tích, mục tiêu)",
+      "collocations": ["achieve a goal", "achieve results"],
+      "exampleEn": "Our team achieved 120% of the annual sales goal.",
+      "exampleVi": "Nhóm chúng tôi đã đạt 120% mục tiêu doanh số năm.",
+      "audioFile": "audio/worker/u08/achieve.mp3"
+    },
+    {
+      "id": "w8-challenge",
+      "word": "challenge",
+      "ipa": "/ˈtʃæl.ɪndʒ/",
+      "pos": "noun / verb",
+      "level": "B1",
+      "meaningVi": "thử thách, khó khăn",
+      "collocations": ["face a challenge", "overcome a challenge"],
+      "exampleEn": "Although tight deadlines are a challenge, I stay calm and organized.",
+      "exampleVi": "Mặc dù hạn chót gấp là một thử thách, tôi vẫn giữ bình tĩnh và làm việc có tổ chức.",
+      "audioFile": "audio/worker/u08/challenge.mp3"
+    },
+    {
+      "id": "w8-advantage",
+      "word": "advantage",
+      "ipa": "/ədˈvɑːn.tɪdʒ/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "lợi thế, ưu điểm",
+      "collocations": ["big advantage", "take advantage of"],
+      "exampleEn": "Knowing both design and coding is a big advantage.",
+      "exampleVi": "Biết cả thiết kế lẫn lập trình là một lợi thế lớn.",
+      "audioFile": "audio/worker/u08/advantage.mp3"
+    },
+    {
+      "id": "w8-opportunity",
+      "word": "opportunity",
+      "ipa": "/ˌɒp.əˈtjuː.nə.ti/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "cơ hội",
+      "collocations": ["career opportunity", "opportunity to learn"],
+      "exampleEn": "I see this role as a great opportunity to grow with your company.",
+      "exampleVi": "Tôi xem vị trí này là cơ hội tuyệt vời để phát triển cùng công ty.",
+      "audioFile": "audio/worker/u08/opportunity.mp3"
+    },
+    {
+      "id": "w8-in-my-opinion",
+      "word": "in my opinion",
+      "ipa": "/ɪn maɪ əˈpɪn.jən/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "theo quan điểm của tôi",
+      "collocations": ["from my perspective"],
+      "exampleEn": "In my opinion, Option A saves more time for the team.",
+      "exampleVi": "Theo quan điểm của tôi, Phương án A tiết kiệm thời gian hơn cho nhóm.",
+      "audioFile": "audio/worker/u08/in-my-opinion.mp3"
+    },
+    {
+      "id": "w8-collaborate",
+      "word": "collaborate",
+      "ipa": "/kəˈlæb.ə.reɪt/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "phối hợp, cộng tác",
+      "collocations": ["collaborate with other teams"],
+      "exampleEn": "I enjoy collaborating with colleagues from different departments.",
+      "exampleVi": "Tôi thích phối hợp làm việc cùng đồng nghiệp từ các phòng ban khác nhau.",
+      "audioFile": "audio/worker/u08/collaborate.mp3"
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv8-01",
+      "type": "matching",
+      "instruction": "Ghép cụm từ hay dùng khi phỏng vấn với nghĩa tiếng Việt:",
+      "pairs": [
+        { "left": "responsible for", "right": "chịu trách nhiệm về", "meaningVi": "mô tả đầu việc từng làm", "exampleEn": "I was responsible for daily reports." },
+        { "left": "years of experience", "right": "số năm kinh nghiệm", "meaningVi": "thâm niên làm việc", "exampleEn": "I have 2 years of experience." },
+        { "left": "main strength", "right": "điểm mạnh chính", "meaningVi": "thế mạnh nổi bật của bản thân", "exampleEn": "My main strength is problem-solving." },
+        { "left": "overcome a challenge", "right": "vượt qua thử thách", "meaningVi": "xử lý được khó khăn trong việc", "exampleEn": "We overcame that challenge together." },
+        { "left": "career opportunity", "right": "cơ hội nghề nghiệp", "meaningVi": "cơ hội phát triển công việc", "exampleEn": "This is a great career opportunity." }
+      ]
+    },
+    {
+      "id": "wv8-02",
+      "type": "context_fill",
+      "question": "In my previous job, I was ______ for training new staff members.",
+      "options": ["responsible", "opportunity", "strength", "opinion"],
+      "answerIndex": 0,
+      "sentenceCompleted": "In my previous job, I was responsible for training new staff members.",
+      "sentenceVi": "Ở công việc trước, tôi chịu trách nhiệm đào tạo nhân viên mới.",
+      "explanationVi": "Cụm chuẩn nhất để giới thiệu nhiệm vụ công việc cũ: 'be responsible for + V-ing'.",
+      "whyWrong": {
+        "1": "'opportunity' là danh từ (cơ hội), không đi với 'was ... for training'.",
+        "2": "'strength' là điểm mạnh, không khớp cấu trúc.",
+        "3": "'opinion' là quan điểm, sai nghĩa."
+      }
+    },
+    {
+      "id": "wv8-03",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ tiếng Anh có nghĩa: 'cải thiện, nâng cao (kỹ năng)'",
+      "hintFirstLetter": "i______",
+      "answer": "improve",
+      "acceptVariants": ["improve"],
+      "sentenceCompleted": "I am taking an English course to improve my speaking skills.",
+      "sentenceVi": "Tôi đang học một khóa tiếng Anh để cải thiện kỹ năng nói.",
+      "explanationVi": "improve (/ɪmˈpruːv/) = cải thiện, làm tốt hơn."
+    }
+  ],
+  "grammar": {
+    "id": "g-connectors-and-relative-clauses",
+    "title": "Từ nối ý (Because / So / However / Although) & Mệnh đề quan hệ",
+    "summary": "Muốn nói tiếng Anh nghe mượt như người đi làm (không bị cụt từng câu rời rạc), chỉ cần nối ý bằng cặp Nguyên nhân–Kết quả (because/so), Tương phản (although/however) và Who/Which.",
+    "tenses": [
+      {
+        "name": "Từ nối giúp nói liền mạch",
+        "formulas": {
+          "reason": "S + V + because + S + V  (bởi vì)   |   S + V, so + S + V  (cho nên)",
+          "contrast": "Although + S + V, S + V  (mặc dù...)   |   S + V. However, S + V  (tuy nhiên...)"
+        },
+        "whenToUse": [
+          {
+            "situation": "Trả lời phỏng vấn mạch lạc 2-3 câu",
+            "en": "Although I started in sales, I also learned basic data analysis, so I can read reports quickly.",
+            "vi": "Mặc dù tôi xuất phát từ vị trí bán hàng, tôi cũng đã học phân tích dữ liệu cơ bản, nên tôi đọc báo cáo rất nhanh."
+          }
+        ]
+      },
+      {
+        "name": "Mệnh đề quan hệ đơn giản (Who / Which)",
+        "formulas": {
+          "pattern": "Người + who + V...   |   Vật/Công việc/Công cụ + which + V..."
+        },
+        "whenToUse": [
+          {
+            "situation": "Mô tả dự án hoặc khách hàng trong phỏng vấn",
+            "en": "I built a tracking sheet which helped my team save two hours every week.",
+            "vi": "Tôi đã tạo một bảng theo dõi giúp nhóm tiết kiệm hai giờ mỗi tuần."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng cả 'Although' và 'But' trong cùng 1 câu; KHÔNG dùng cả 'Because' và 'So' trong cùng 1 câu",
+        "explanation": "Tiếng Việt hay nói 'Mặc dù... nhưng...' hay 'Vì... nên...', nhưng tiếng Anh chỉ giữ MỘT từ nối thôi!",
+        "wrong": "Although the project was hard, but we finished it. / Because I was sick, so I stayed home.",
+        "right": "Although the project was hard, we finished it. / Because I was sick, I stayed home."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg8-01",
+        "type": "multiple_choice",
+        "question": "______ the deadline was very tight, our team delivered the project on time.",
+        "options": ["Although", "Because", "However", "So"],
+        "answerIndex": 0,
+        "sentenceCompleted": "Although the deadline was very tight, our team delivered the project on time.",
+        "sentenceVi": "Mặc dù hạn chót rất gấp, nhóm chúng tôi vẫn bàn giao dự án đúng hạn.",
+        "explanationVi": "Hai vế trái ngược nhau (hạn gấp ↔ vẫn kịp tiến độ) và đứng đầu câu nối 2 mệnh đề bằng dấu phẩy -> chọn 'Although'.",
+        "whyWrong": {
+          "1": "'Because' chỉ nguyên nhân, không hợp nghĩa tương phản.",
+          "2": "'However' thường đứng sau dấu chấm hoặc dấu chấm phẩy kèm dấu phẩy ngay sau nó ('However, ...'), không nối kiểu đầu câu 2 vế như 'Although'.",
+          "3": "'So' (cho nên) đứng giữa hai vế, không đứng đầu câu."
+        }
+      },
+      {
+        "id": "wg8-02",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp (tránh lỗi dịch từ tiếng Việt):",
+        "options": [
+          "Because the client changed the plan, so we updated the budget.",
+          "Because the client changed the plan, we updated the budget.",
+          "Although the client changed the plan, but we updated the budget.",
+          "Despite the client changed the plan, we updated the budget."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "Because the client changed the plan, we updated the budget.",
+        "sentenceVi": "Vì khách hàng đã thay đổi kế hoạch, chúng tôi đã cập nhật lại ngân sách.",
+        "explanationVi": "Chỉ dùng MỘT từ nối 'Because' (không ghép thêm 'so' ở vế sau).",
+        "whyWrong": {
+          "0": "Thừa 'so' khi đã có 'Because' ở đầu câu.",
+          "2": "Thừa 'but' khi đã có 'Although' ở đầu câu.",
+          "3": "Sau 'Despite' phải là cụm danh từ/V-ing, không dùng mệnh đề 'the client changed...'."
+        }
+      },
+      {
+        "id": "wg8-03",
+        "type": "multiple_choice",
+        "question": "I worked closely with a senior designer ______ taught me a lot about UI.",
+        "options": ["which", "who", "what", "where"],
+        "answerIndex": 1,
+        "sentenceCompleted": "I worked closely with a senior designer who taught me a lot about UI.",
+        "sentenceVi": "Tôi đã làm việc sát sao với một nhà thiết kế cấp cao, người đã dạy tôi rất nhiều về UI.",
+        "explanationVi": "'a senior designer' là người -> dùng đại từ quan hệ 'who'.",
+        "whyWrong": {
+          "0": "'which' chỉ dùng cho vật/sự việc, không dùng cho người.",
+          "2": "'what' không làm đại từ quan hệ nối sau danh từ.",
+          "3": "'where' chỉ nơi chốn."
+        }
+      },
+      {
+        "id": "wg8-04",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu giới thiệu điểm mạnh khi phỏng vấn:",
+        "scrambledWords": ["is", "My", "with", "clients.", "communicating", "main strength"],
+        "answerSentence": "My main strength is communicating with clients.",
+        "sentenceCompleted": "My main strength is communicating with clients.",
+        "sentenceVi": "Điểm mạnh chính của tôi là giao tiếp với khách hàng.",
+        "explanationVi": "Cấu trúc: My main strength (Chủ ngữ) + is (to be) + communicating with clients (Danh động từ bổ ngữ)."
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk8-01",
+        "title": "Hội thoại: Trả lời phỏng vấn giới thiệu kinh nghiệm & điểm mạnh",
+        "context": "Nhà tuyển dụng hỏi bạn về kinh nghiệm trước đây và điểm mạnh của bạn.",
+        "turns": [
+          {
+            "speaker": "Interviewer",
+            "en": "Could you tell me briefly about your work experience?",
+            "vi": "Bạn có thể chia sẻ ngắn gọn về kinh nghiệm làm việc của mình không?",
+            "pronunciationTip": "Nhấn vào 'BRIEF-ly' và 'ex-PE-ri-ence'."
+          },
+          {
+            "speaker": "You",
+            "en": "Sure. I have two years of experience in operations, where I was responsible for order tracking.",
+            "vi": "Dạ được ạ. Em có hai năm kinh nghiệm trong mảng vận hành, nơi em phụ trách theo dõi đơn hàng.",
+            "pronunciationTip": "Ngắt nhẹ ở dấu phẩy; đọc rõ 're-SPON-si-ble for'."
+          },
+          {
+            "speaker": "Interviewer",
+            "en": "What would you say is your main strength?",
+            "vi": "Bạn thấy đâu là điểm mạnh chính của mình?",
+            "pronunciationTip": "Nhấn 'MAIN strength'."
+          },
+          {
+            "speaker": "You",
+            "en": "In my opinion, my main strength is teamwork. I enjoy collaborating with other teams to achieve our goals.",
+            "vi": "Theo em, điểm mạnh chính của em là làm việc nhóm. Em thích phối hợp với các team khác để đạt mục tiêu chung.",
+            "pronunciationTip": "Nói liền cụm 'In my o-PIN-ion' và nhấn vào 'col-LAB-o-rat-ing'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự nói một đoạn ngắn 3 câu giới thiệu bản thân phỏng vấn: Số năm kinh nghiệm -> Đầu việc từng phụ trách -> Điểm mạnh của bạn.",
+          "suggestedPattern": "I have [X] years of experience in... I was responsible for... My main strength is..."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "unitId": "worker-u07",
+  "track": "worker_fast_track",
+  "stage": 3,
+  "level": "B1",
+  "title": "Họp nhóm & Xử lý vấn đề (Câu điều kiện 1 & Bị động)",
+  "estimatedMinutes": 20,
+  "learningGoal": "Nắm 10 từ vựng họp nhóm & xử lý sự cố, biết dùng Câu điều kiện loại 1 để đề xuất phương án ('Nếu... thì...') và Câu bị động mô tả quy trình làm việc.",
+  "vocabulary": [
+    {
+      "id": "w7-solution",
+      "word": "solution",
+      "ipa": "/səˈluː.ʃən/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "giải pháp",
+      "collocations": ["find a solution", "best solution"],
+      "exampleEn": "Let's work together to find a quick solution.",
+      "exampleVi": "Hãy cùng nhau tìm một giải pháp nhanh chóng nhé.",
+      "audioFile": "audio/worker/u07/solution.mp3"
+    },
+    {
+      "id": "w7-suggest",
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "đề xuất, gợi ý",
+      "collocations": ["suggest doing something", "make a suggestion"],
+      "exampleEn": "I suggest testing the system again before lunch.",
+      "exampleVi": "Tôi đề xuất kiểm tra lại hệ thống trước giờ ăn trưa.",
+      "audioFile": "audio/worker/u07/suggest.mp3"
+    },
+    {
+      "id": "w7-agree",
+      "word": "agree",
+      "ipa": "/əˈɡriː/",
+      "pos": "verb",
+      "level": "A1",
+      "meaningVi": "đồng ý",
+      "collocations": ["agree with someone", "agree on a plan"],
+      "exampleEn": "I completely agree with your point.",
+      "exampleVi": "Tôi hoàn toàn đồng ý với quan điểm của bạn.",
+      "audioFile": "audio/worker/u07/agree.mp3"
+    },
+    {
+      "id": "w7-process",
+      "word": "process",
+      "ipa": "/ˈprəʊ.ses/",
+      "pos": "noun / verb",
+      "level": "B1",
+      "meaningVi": "quy trình; xử lý (đơn hàng, thanh toán)",
+      "collocations": ["step-by-step process", "payment is processed"],
+      "exampleEn": "Every order is processed within 24 hours.",
+      "exampleVi": "Mỗi đơn hàng đều được xử lý trong vòng 24 giờ.",
+      "audioFile": "audio/worker/u07/process.mp3"
+    },
+    {
+      "id": "w7-require",
+      "word": "require",
+      "ipa": "/rɪˈkwaɪər/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "yêu cầu, đòi hỏi",
+      "collocations": ["be required to", "require approval"],
+      "exampleEn": "This change is required by the client.",
+      "exampleVi": "Thay đổi này được yêu cầu bởi phía khách hàng.",
+      "audioFile": "audio/worker/u07/require.mp3"
+    },
+    {
+      "id": "w7-cause",
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "verb / noun",
+      "level": "B1",
+      "meaningVi": "gây ra; nguyên nhân",
+      "collocations": ["root cause", "cause a delay"],
+      "exampleEn": "If we don't fix this bug, it will cause a delay.",
+      "exampleVi": "Nếu không sửa lỗi này, nó sẽ gây ra chậm tiến độ.",
+      "audioFile": "audio/worker/u07/cause.mp3"
+    },
+    {
+      "id": "w7-affect",
+      "word": "affect",
+      "ipa": "/əˈfekt/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "ảnh hưởng đến",
+      "collocations": ["affect the deadline", "affect users"],
+      "exampleEn": "Will this change affect our Friday deadline?",
+      "exampleVi": "Thay đổi này có ảnh hưởng đến hạn chót thứ Sáu không?",
+      "audioFile": "audio/worker/u07/affect.mp3"
+    },
+    {
+      "id": "w7-test",
+      "word": "test",
+      "ipa": "/test/",
+      "pos": "verb / noun",
+      "level": "A2",
+      "meaningVi": "kiểm thử, chạy thử",
+      "collocations": ["run a test", "be tested"],
+      "exampleEn": "The new version is being tested by QA today.",
+      "exampleVi": "Phiên bản mới đang được đội QA kiểm thử hôm nay.",
+      "audioFile": "audio/worker/u07/test.mp3"
+    },
+    {
+      "id": "w7-backup",
+      "word": "backup",
+      "ipa": "/ˈbæk.ʌp/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "phương án dự phòng; bản sao lưu",
+      "collocations": ["backup plan", "data backup"],
+      "exampleEn": "If the Wi-Fi drops, we have a 4G backup plan.",
+      "exampleVi": "Nếu Wi-Fi mất mạng, chúng ta đã có phương án dự phòng 4G.",
+      "audioFile": "audio/worker/u07/backup.mp3"
+    },
+    {
+      "id": "w7-resolve",
+      "word": "resolve",
+      "ipa": "/rɪˈzɒlv/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "giải quyết dứt điểm",
+      "collocations": ["resolve an issue", "be resolved"],
+      "exampleEn": "The network problem was resolved this morning.",
+      "exampleVi": "Sự cố mạng đã được giải quyết dứt điểm sáng nay.",
+      "audioFile": "audio/worker/u07/resolve.mp3"
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv7-01",
+      "type": "matching",
+      "instruction": "Ghép cụm từ họp nhóm & xử lý sự cố với nghĩa tiếng Việt:",
+      "pairs": [
+        { "left": "find a solution", "right": "tìm giải pháp", "meaningVi": "tìm cách giải quyết vấn đề", "exampleEn": "We need to find a solution quickly." },
+        { "left": "root cause", "right": "nguyên nhân gốc rễ", "meaningVi": "lý do sâu xa gây ra lỗi", "exampleEn": "Let's check the root cause." },
+        { "left": "backup plan", "right": "phương án dự phòng", "meaningVi": "kế hoạch B phòng khi gặp trục trặc", "exampleEn": "Always prepare a backup plan." },
+        { "left": "affect the deadline", "right": "ảnh hưởng đến hạn chót", "meaningVi": "làm chậm hoặc đổi deadline", "exampleEn": "This bug won't affect the deadline." },
+        { "left": "be resolved", "right": "đã được xử lý xong", "meaningVi": "vấn đề đã giải quyết ổn thỏa", "exampleEn": "The issue has been resolved." }
+      ]
+    },
+    {
+      "id": "wv7-02",
+      "type": "context_fill",
+      "question": "If we wait too long to order, it may ______ our delivery schedule.",
+      "options": ["affect", "agree", "suggest", "resolve"],
+      "answerIndex": 0,
+      "sentenceCompleted": "If we wait too long to order, it may affect our delivery schedule.",
+      "sentenceVi": "Nếu chúng ta chờ quá lâu mới đặt hàng, điều đó có thể ảnh hưởng đến lịch giao hàng.",
+      "explanationVi": "'affect' = ảnh hưởng đến (tác động lên lịch giao hàng).",
+      "whyWrong": {
+        "1": "'agree' đi với 'with/on', không hợp nghĩa.",
+        "2": "'suggest' = đề xuất, không dùng cho hậu quả chậm trễ.",
+        "3": "'resolve' = giải quyết, trái nghĩa với hậu quả xấu."
+      }
+    }
+  ],
+  "grammar": {
+    "id": "g-first-conditional-and-passive",
+    "title": "Câu điều kiện loại 1 (Đề xuất giải pháp) & Câu bị động (Mô tả quy trình)",
+    "summary": "Điều kiện loại 1 (If + Hiện tại đơn, S + will/can + V) dùng cực nhiều khi bàn phương án trong cuộc họp. Bị động (S + be + V3/ed) dùng khi nói 'cái gì được xử lý như thế nào' mà không cần nêu đích danh người làm.",
+    "tenses": [
+      {
+        "name": "Câu điều kiện loại 1 (First Conditional)",
+        "formulas": {
+          "pattern": "If + S + V(Hiện tại đơn), S + will/can/should + V-nguyên"
+        },
+        "whenToUse": [
+          {
+            "situation": "Nêu phương án / cảnh báo kết quả trong cuộc họp",
+            "en": "If we finish testing today, we will launch tomorrow.",
+            "vi": "Nếu hôm nay mình kiểm thử xong, ngày mai mình sẽ ra mắt được."
+          }
+        ]
+      },
+      {
+        "name": "Câu bị động quy trình (Passive Voice)",
+        "formulas": {
+          "present": "S + am/is/are + V3/ed (quy trình thường xuyên)",
+          "past": "S + was/were + V3/ed (đã được xử lý xong)"
+        },
+        "whenToUse": [
+          {
+            "situation": "Giải thích quy trình hệ thống hoặc báo lỗi đã được xử lý",
+            "en": "All invoices are checked by accounting before payment is processed.",
+            "vi": "Mọi hóa đơn đều được kế toán kiểm tra trước khi thanh toán được xử lý."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng 'will' trong mệnh đề có 'If' ở Câu điều kiện loại 1",
+        "explanation": "Vế 'If' chia Hiện tại đơn; vế kết quả phía sau mới dùng 'will/can'.",
+        "wrong": "If the client will agree, we will start tomorrow.",
+        "right": "If the client agrees, we will start tomorrow."
+      },
+      {
+        "rule": "KHÔNG dùng 'suggest + someone + to do'",
+        "explanation": "Sau 'suggest' dùng 'V-ing' hoặc 'that + S + (should) + V-nguyên', không dùng 'suggest you to...'.",
+        "wrong": "I suggest you to restart the router.",
+        "right": "I suggest restarting the router."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg7-01",
+        "type": "multiple_choice",
+        "question": "If the server ______ down again, we will switch to the backup system.",
+        "options": ["goes", "will go", "went", "going"],
+        "answerIndex": 0,
+        "sentenceCompleted": "If the server goes down again, we will switch to the backup system.",
+        "sentenceVi": "Nếu máy chủ bị sập lần nữa, chúng ta sẽ chuyển sang hệ thống dự phòng.",
+        "explanationVi": "Câu điều kiện loại 1 (vế sau có 'will switch'): vế 'If' chia Hiện tại đơn, chủ ngữ 'the server' số ít -> 'goes'.",
+        "whyWrong": {
+          "1": "Sai vì không đặt 'will' bên trong vế 'If' ở câu điều kiện loại 1.",
+          "2": "'went' là điều kiện loại 2 (giả định không có thật), không đi với 'will switch'.",
+          "3": "'going' thiếu động từ to be."
+        }
+      },
+      {
+        "id": "wg7-02",
+        "type": "multiple_choice",
+        "question": "Every refund request ______ within three working days.",
+        "options": ["processes", "is processed", "are processed", "processing"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Every refund request is processed within three working days.",
+        "sentenceVi": "Mỗi yêu cầu hoàn tiền đều được xử lý trong vòng ba ngày làm việc.",
+        "explanationVi": "'Every refund request' (số ít) chịu tác động 'được xử lý' -> bị động Hiện tại đơn số ít: 'is processed'.",
+        "whyWrong": {
+          "0": "'processes' là chủ động (yêu cầu không tự xử lý được).",
+          "2": "'Every + danh từ số ít' đi với 'is', không dùng 'are'.",
+          "3": "Thiếu động từ to be và sai thể bị động."
+        }
+      },
+      {
+        "id": "wg7-03",
+        "type": "multiple_choice",
+        "question": "I suggest ______ a quick backup plan before the live demo.",
+        "options": ["to prepare", "prepare", "preparing", "prepared"],
+        "answerIndex": 2,
+        "sentenceCompleted": "I suggest preparing a quick backup plan before the live demo.",
+        "sentenceVi": "Tôi đề xuất chuẩn bị một phương án dự phòng nhanh trước buổi demo trực tiếp.",
+        "explanationVi": "Cấu trúc 'suggest + V-ing' = đề xuất làm gì.",
+        "whyWrong": {
+          "0": "'suggest' KHÔNG đi với 'to-V'.",
+          "1": "'suggest' không đi trực tiếp với V-nguyên.",
+          "3": "Không dùng V-ed ngay sau 'suggest'."
+        }
+      },
+      {
+        "id": "wg7-04",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu điều kiện đề xuất phương án:",
+        "scrambledWords": ["we", "will", "this bug,", "If", "fix", "we", "meet the deadline."],
+        "answerSentence": "If we fix this bug, we will meet the deadline.",
+        "sentenceCompleted": "If we fix this bug, we will meet the deadline.",
+        "sentenceVi": "Nếu chúng ta sửa được lỗi này, chúng ta sẽ kịp hạn chót.",
+        "explanationVi": "Lưu ý: trong câu hoàn chỉnh cần chủ ngữ 'we' ở cả 2 vế (nếu thẻ từ dùng lại từ 'we' hoặc tách rõ: If + S + V, S + will + V)."
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk7-01",
+        "title": "Hội thoại: Họp bàn xử lý sự cố trước ngày ra mắt",
+        "context": "Đội kỹ thuật phát hiện lỗi và bàn phương án xử lý trong cuộc họp.",
+        "turns": [
+          {
+            "speaker": "Colleague",
+            "en": "We found a payment bug. If we don't fix it today, it will affect our launch.",
+            "vi": "Chúng ta phát hiện một lỗi thanh toán. Nếu hôm nay không sửa xong, nó sẽ ảnh hưởng đến buổi ra mắt.",
+            "pronunciationTip": "Nhấn mạnh 'af-FECT our LAUNCH'."
+          },
+          {
+            "speaker": "You",
+            "en": "I agree. Do we know the root cause yet?",
+            "vi": "Mình đồng ý. Chúng ta đã biết nguyên nhân gốc rễ chưa?",
+            "pronunciationTip": "Nhấn rõ 'ROOT cause'."
+          },
+          {
+            "speaker": "Colleague",
+            "en": "Yes, the issue is being fixed by Nam right now, and it will be tested at 4 PM.",
+            "vi": "Rồi, lỗi đang được Nam sửa ngay lúc này, và sẽ được kiểm thử lúc 4 giờ chiều.",
+            "pronunciationTip": "Chú ý cụm bị động 'is BE-ing FIXED' và 'will be TES-ted'."
+          },
+          {
+            "speaker": "You",
+            "en": "Great. I suggest preparing a backup plan just in case.",
+            "vi": "Tuyệt. Mình đề xuất chuẩn bị thêm một phương án dự phòng cho chắc chắn.",
+            "pronunciationTip": "Đọc liền 'sug-GEST pre-PAR-ing' và 'JUST in case'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tự nói 1 câu đề xuất trong cuộc họp dùng 'I suggest...' hoặc 'If we..., we will...'",
+          "suggestedPattern": "If we test it early, we will avoid any delay."
+        }
+      }
+    ]
+  }
+}

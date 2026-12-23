@@ -1,20 +1,57 @@
-# Kho Dữ Liệu Học Tiếng Anh Local (2 Lộ Trình)
+# EngPath — Web Học Tiếng Anh Đi Làm Cấp Tốc & Ôn Thi THPT 8+
 
-Thư mục này chứa bộ dữ liệu mẫu đã được lọc và chuẩn hóa theo 2 nhóm người học tách biệt:
+Ứng dụng Full-stack **Next.js (App Router)** + **PostgreSQL** + **Docker**, thiết kế theo nguyên lý **SOLID**, xác thực **JWT + OAuth 2.0**, chuẩn **RESTful API**, theo dõi **lượt truy cập & thời gian học**, và giao diện tối ưu với bảng màu `#4682B4` (Steel Blue) & `#FFF1A6` (Warm Sun).
 
-## 1. Cấu trúc thư mục
+---
 
-- [data/worker/roadmap.json](file:///t:/Learing%20english/data/worker/roadmap.json): Lộ trình cấp tốc 3–5 tháng cho **người đi làm mất gốc** (4 chặng, từ A1 đến B1 thực dụng công sở).
-- [data/worker/unit-01-daily-work.json](file:///t:/Learing%20english/data/worker/unit-01-daily-work.json): Bài mẫu **Unit 1** (12 từ vựng công sở cốt lõi + Hiện tại đơn vs Hiện tại tiếp diễn kèm lỗi hay sai + 2 hội thoại Shadowing/Roleplay + 5 câu thực hành).
-- [data/thpt/roadmap.json](file:///t:/Learing%20english/data/thpt/roadmap.json): Lộ trình 4 Level nâng dần kiến thức cho **học sinh cấp 3** hướng tới **8+ Tốt nghiệp THPT** (bám chuẩn 40 câu / 50 phút của GDPT 2018).
-- [data/thpt/sample-level-3-8plus.json](file:///t:/Learing%20english/data/thpt/sample-level-3-8plus.json): Bài mẫu **Level 3 (8.0–8.5+)** chủ đề *Sống Xanh & AI* (từ vựng/collocations B1–B2 + rút gọn mệnh đề quan hệ + bài tập Đọc điền Thông báo, Sắp xếp đoạn văn, Đọc hiểu có trích dẫn bằng chứng).
-- [scripts/generate_audio.py](file:///t:/Learing%20english/scripts/generate_audio.py): Script tạo file `.mp3` offline bằng `edge-tts` từ chính các file JSON trên.
+## 1. Kiến trúc SOLID (`src/core/`)
 
-## 2. Tạo audio phát âm offline (tùy chọn)
+- **Single Responsibility (`S`):** Tách rõ tầng `repositories/` (PostgreSQL/File I/O), `services/` (nghiệp vụ), `validators/` (Zod), `auth/` (JWT & OAuth 2.0), `http/` (REST response & auth guard).
+- **Open/Closed (`O`):** `OAuthProviderRegistry` + `IOAuthProvider` cho phép mở rộng thêm nhà cung cấp OAuth 2.0 mới (Google, GitHub...) mà không sửa code `AuthService`.
+- **Liskov Substitution (`L`) & Interface Segregation (`I`):** Các interface nhỏ gọn tách biệt trong `src/core/interfaces/` (`IUserRepository`, `IProgressRepository`, `IAnalyticsRepository`, `ILessonRepository`, `ITokenService`, `IPasswordHasher`).
+- **Dependency Inversion (`D`):** Tầng Service chỉ phụ thuộc vào interfaces và được inject qua [src/core/container.ts](file:///t:/Learing%20english/src/core/container.ts).
+
+---
+
+## 2. Chạy bằng Docker (Khuyên dùng)
 
 ```powershell
-pip install edge-tts
-python scripts/generate_audio.py
+docker compose up --build -d
 ```
 
-Audio sẽ được lưu vào `public/audio/worker/u01/` để web local phát offline hoàn toàn.
+- Web Next.js: `http://localhost:3000`
+- PostgreSQL 16: `localhost:5432` (tự chạy `prisma db push` khi container khởi động)
+
+---
+
+## 3. Chạy phát triển local (không dùng Docker cho Web)
+
+1. Tạo file `.env` từ `.env.example` và cấu hình `DATABASE_URL` trỏ tới PostgreSQL.
+2. Cài đặt & khởi tạo schema:
+   ```powershell
+   npm.cmd install
+   npx.cmd prisma generate
+   npx.cmd prisma db push
+   npm.cmd run dev
+   ```
+
+---
+
+## 4. RESTful API (`/api/v1/...`)
+
+- **Auth & OAuth 2.0:**
+  - `POST /api/v1/auth/register` — Đăng ký tài khoản + cấp JWT & Refresh Token
+  - `POST /api/v1/auth/login` — Đăng nhập + cấp JWT & Refresh Token
+  - `POST /api/v1/auth/refresh` — Cấp lại JWT bằng Refresh Token (rotation)
+  - `POST /api/v1/auth/logout` — Thu hồi Refresh Token
+  - `GET /api/v1/auth/me` — Thông tin user & scopes từ JWT
+  - `GET /api/v1/auth/oauth/[provider]` & `/callback` — OAuth 2.0 Authorization Code (`google`, `github`)
+  - `POST /api/v1/oauth/token` — Chuẩn OAuth 2.0 token endpoint (`grant_type=password | refresh_token`)
+- **Bài học & Tiến độ:**
+  - `GET /api/v1/tracks` — Lấy lộ trình Worker & THPT 8+
+  - `GET /api/v1/tracks/[track]/units/[unitId]` — Lấy nội dung chi tiết bài học
+  - `GET /api/v1/progress`, `POST /api/v1/progress`, `PUT /api/v1/progress/[unitId]` — Lưu tiến độ & lịch sử trả lời (yêu cầu JWT)
+- **Thống kê truy cập & Thời gian học:**
+  - `POST /api/v1/analytics/visit` — Ghi nhận lượt truy cập (`VisitLog`)
+  - `POST /api/v1/analytics/session/heartbeat` — Cập nhật thời gian học thực tế (`StudySession`)
+  - `GET /api/v1/analytics/summary?days=7` — Tổng hợp lưu lượng truy cập & thời gian sử dụng
