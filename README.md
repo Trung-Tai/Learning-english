@@ -19,7 +19,7 @@
 docker compose up --build -d
 ```
 
-- Web Next.js: `http://localhost:3000`
+- Web Next.js: `http://localhost:3311`
 - PostgreSQL 16: `localhost:5432` (tự chạy `prisma db push` khi container khởi động)
 
 ---
