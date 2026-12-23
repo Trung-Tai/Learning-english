@@ -4,54 +4,312 @@
   "level": 4,
   "targetScore": "8.5 - 9.5+",
   "cefr": "B2",
-  "title": "Luyện Đề Phân Loại 9+ (Đọc điền khuyết & Bài đọc dài GDPT 2018)",
-  "learningGoal": "Luyện 2 dạng phân loại khó nhất của đề 2025+: Đọc điền cụm từ / câu vào đoạn văn (câu 18-22) và Bài đọc dài có chèn câu & suy luận (câu 31-40).",
+  "title": "Đề Thi Thử Số 1 – Chuẩn cấu trúc 2025+ (40 câu · 50 phút)",
+  "learningGoal": "Làm trọn một đề 40 câu theo đúng cấu trúc đề tốt nghiệp THPT 2025+ trong 50 phút. Gợi ý chia thời gian: câu 1-12 khoảng 10 phút, câu 13-17 khoảng 7 phút, câu 18-22 khoảng 8 phút, câu 23-30 khoảng 10 phút, câu 31-40 khoảng 15 phút.",
   "examPractice": {
-    "clozeText": {
-      "title": "Dạng 4: Đọc điền khuyết đoạn văn dài (5 câu - Chủ đề Nghề nghiệp & Học tập suốt đời)",
-      "passage": "In today's rapidly changing job market, earning a university degree is no longer the end of education. Automation and digital tools are reshaping almost every industry, (1) ______. Workers who refuse to update their skills risk falling behind.\n\nLifelong learning, therefore, has become a vital habit rather than an optional hobby. (2) ______, employees can attend short online workshops or earn micro-credentials after work. Moreover, many forward-thinking companies now reimburse tuition fees for staff members (3) ______. This investment benefits both sides: employees feel more confident in their roles, and businesses gain a more adaptable workforce. (4) ______, cultivating curiosity and resilience remains the strongest guarantee of long-term career success, (5) ______.",
+    "noticeCloze": {
+      "title": "Câu 1 - 6: Đọc điền Quảng cáo (Advertisement)",
+      "passage": "BECOME A WILDLIFE GUARDIAN THIS SUMMER!\nAre you passionate (1) ______ protecting endangered species? Join our two-week conservation camp at Cuc Phuong National Park, (2) ______ you will work side by side with experienced rangers. Participants will take (3) ______ in tree planting, animal tracking and night patrols. No previous experience is required; (4) ______, a strong sense of responsibility is essential. Each volunteer will be given a (5) ______ and a certificate on completion. Places are limited, so apply early to avoid (6) ______ this unique opportunity!",
       "questions": [
         {
           "number": 1,
+          "skill": "Giới từ đi kèm tính từ",
+          "options": ["in", "about", "for", "with"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Are you passionate about protecting endangered species?",
+          "sentenceVi": "Bạn có đam mê bảo vệ các loài có nguy cơ tuyệt chủng không?",
+          "explanationVi": "Cụm cố định 'be passionate about + N/V-ing' = đam mê điều gì.",
+          "whyWrong": {
+            "0": "'in' đi với 'interested in', không đi với 'passionate'.",
+            "2": "'for' đi với danh từ 'a passion for', không đi với tính từ 'passionate'.",
+            "3": "'with' đi với 'pleased / satisfied with', không đi với 'passionate'."
+          }
+        },
+        {
+          "number": 2,
+          "skill": "Mệnh đề quan hệ chỉ nơi chốn",
+          "options": ["where", "which", "that", "when"],
+          "answerIndex": 0,
+          "sentenceCompleted": "Join our two-week conservation camp at Cuc Phuong National Park, where you will work side by side with experienced rangers.",
+          "sentenceVi": "Hãy tham gia trại bảo tồn kéo dài hai tuần tại Vườn quốc gia Cúc Phương, nơi bạn sẽ làm việc sát cánh cùng các kiểm lâm giàu kinh nghiệm.",
+          "explanationVi": "Danh từ đứng trước là nơi chốn và mệnh đề phía sau đã đủ chủ ngữ – động từ ('you will work') -> dùng trạng từ quan hệ 'where' (= in which).",
+          "whyWrong": {
+            "1": "'which' phải làm chủ ngữ hoặc tân ngữ trong mệnh đề sau; ở đây mệnh đề đã đủ thành phần nên phải là 'in which'.",
+            "2": "'that' không dùng sau dấu phẩy (mệnh đề quan hệ không xác định).",
+            "3": "'when' thay cho danh từ chỉ thời gian, không thay cho nơi chốn."
+          }
+        },
+        {
+          "number": 3,
+          "skill": "Collocation với 'take'",
+          "options": ["place", "notice", "part", "effect"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Participants will take part in tree planting, animal tracking and night patrols.",
+          "sentenceVi": "Người tham gia sẽ góp mặt trong các hoạt động trồng cây, theo dấu động vật và tuần tra đêm.",
+          "explanationVi": "'take part in' = tham gia vào (= participate in).",
+          "whyWrong": {
+            "0": "'take place' = diễn ra; chủ ngữ phải là sự kiện, không phải người tham gia.",
+            "1": "'take notice of' = để ý tới; đi với 'of', không đi với 'in'.",
+            "3": "'take effect' = có hiệu lực (luật, thuốc), sai nghĩa."
+          }
+        },
+        {
+          "number": 4,
+          "skill": "Từ nối",
+          "options": ["therefore", "moreover", "otherwise", "however"],
+          "answerIndex": 3,
+          "sentenceCompleted": "No previous experience is required; however, a strong sense of responsibility is essential.",
+          "sentenceVi": "Không yêu cầu kinh nghiệm trước đó; tuy nhiên, tinh thần trách nhiệm cao là điều bắt buộc.",
+          "explanationVi": "Hai vế tương phản (không cần kinh nghiệm ↔ nhưng bắt buộc có trách nhiệm) -> dùng 'however'.",
+          "whyWrong": {
+            "0": "'therefore' (vì vậy) chỉ kết quả, trong khi vế sau không phải hệ quả của vế trước.",
+            "1": "'moreover' (hơn nữa) bổ sung ý cùng chiều, không diễn tả sự tương phản.",
+            "2": "'otherwise' (nếu không thì) nêu hậu quả khi điều kiện không xảy ra, sai nghĩa."
+          }
+        },
+        {
+          "number": 5,
+          "skill": "Trật tự từ trong cụm danh từ",
+          "options": ["camp free uniform", "free camp uniform", "uniform free camp", "free uniform camp"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Each volunteer will be given a free camp uniform and a certificate on completion.",
+          "sentenceVi": "Mỗi tình nguyện viên sẽ được phát một bộ đồng phục trại miễn phí và một giấy chứng nhận khi hoàn thành.",
+          "explanationVi": "Trật tự cụm danh từ: tính từ (free) + danh từ bổ nghĩa (camp) + danh từ chính (uniform) = đồng phục của trại, miễn phí.",
+          "whyWrong": {
+            "0": "Tính từ 'free' không chen vào giữa danh từ bổ nghĩa và danh từ chính.",
+            "2": "Danh từ chính thành 'camp' -> nghĩa thành 'một cái trại', sai ý được phát đồng phục.",
+            "3": "Danh từ chính thành 'camp' (trại đồng phục miễn phí), sai nghĩa."
+          }
+        },
+        {
+          "number": 6,
+          "skill": "Danh động từ sau 'avoid'",
+          "options": ["to miss", "miss", "missing", "missed"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Places are limited, so apply early to avoid missing this unique opportunity!",
+          "sentenceVi": "Số lượng có hạn, hãy đăng ký sớm để tránh bỏ lỡ cơ hội độc đáo này!",
+          "explanationVi": "'avoid + V-ing' = tránh làm gì.",
+          "whyWrong": {
+            "0": "'avoid' không đi với to-V.",
+            "1": "Sau 'avoid' không dùng động từ nguyên mẫu trần.",
+            "3": "'missed' là V2/V3, không đứng sau 'avoid' với nghĩa chủ động."
+          }
+        }
+      ]
+    },
+    "leafletCloze": {
+      "title": "Câu 7 - 12: Đọc điền Tờ rơi (Leaflet)",
+      "passage": "THINK BEFORE YOU SHARE!\nWhy it matters\nFalse stories spread online far faster than the truth. A single careless click can have a serious (7) ______ on people's reputations and even public safety.\nWhat you can do\n- Check the source. (8) ______ websites usually name their authors and cite official data.\n- Read beyond the headline. Many headlines are written to shock readers (9) ______ of informing them.\n- Look for (10) ______ reports. If no trusted news outlet is covering the story, be suspicious.\n- Watch your emotions. Posts (11) ______ to make you angry or frightened are often misleading.\nRemember\nIf you are in (12) ______ about a story, do not pass it on!",
+      "questions": [
+        {
+          "number": 7,
+          "skill": "Từ dễ nhầm (effect / affect)",
+          "options": ["affect", "result", "cause", "effect"],
+          "answerIndex": 3,
+          "sentenceCompleted": "A single careless click can have a serious effect on people's reputations and even public safety.",
+          "sentenceVi": "Chỉ một cú nhấp chuột bất cẩn cũng có thể gây ảnh hưởng nghiêm trọng đến danh dự của người khác, thậm chí cả an toàn cộng đồng.",
+          "explanationVi": "Cấu trúc 'have a/an (adj) effect on' = có ảnh hưởng đến. Sau tính từ 'serious' cần danh từ 'effect'.",
+          "whyWrong": {
+            "0": "'affect' là ĐỘNG TỪ (ảnh hưởng đến), không đứng sau 'a serious'.",
+            "1": "'result' (kết quả) không đi với 'have a ... on'.",
+            "2": "'cause' (nguyên nhân) đi với 'of', không dùng trong cấu trúc 'have a ... on'."
+          }
+        },
+        {
+          "number": 8,
+          "skill": "Từ loại",
+          "options": ["Credible", "Credibly", "Credibility", "Credit"],
+          "answerIndex": 0,
+          "sentenceCompleted": "Credible websites usually name their authors and cite official data.",
+          "sentenceVi": "Các trang web đáng tin cậy thường ghi rõ tên tác giả và trích dẫn số liệu chính thức.",
+          "explanationVi": "Trước danh từ 'websites' cần một tính từ -> 'Credible' (đáng tin cậy).",
+          "whyWrong": {
+            "1": "'Credibly' là trạng từ, không bổ nghĩa cho danh từ.",
+            "2": "'Credibility' là danh từ (độ tin cậy), không đứng trước 'websites' để mô tả tính chất.",
+            "3": "'Credit' là danh từ/động từ (tín dụng; ghi nhận công), sai cả từ loại lẫn nghĩa."
+          }
+        },
+        {
+          "number": 9,
+          "skill": "Cụm giới từ",
+          "options": ["rather", "apart", "instead", "ahead"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Many headlines are written to shock readers instead of informing them.",
+          "sentenceVi": "Nhiều tiêu đề được viết ra để gây sốc cho người đọc thay vì cung cấp thông tin cho họ.",
+          "explanationVi": "'instead of + V-ing' = thay vì làm gì.",
+          "whyWrong": {
+            "0": "'rather' đi với 'than' (rather than), không đi với 'of'.",
+            "1": "'apart' đi với 'from' (apart from = ngoài ra), không đi với 'of'.",
+            "3": "'ahead of' = trước (về thời gian/vị trí), sai nghĩa."
+          }
+        },
+        {
+          "number": 10,
+          "skill": "Từ hạn định (other / another / others)",
+          "options": ["another", "other", "others", "the other"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Look for other reports.",
+          "sentenceVi": "Hãy tìm thêm các bản tin khác.",
+          "explanationVi": "'other + danh từ số nhiều' = những ... khác (chưa xác định).",
+          "whyWrong": {
+            "0": "'another' đi với danh từ đếm được SỐ ÍT (another report).",
+            "2": "'others' là đại từ, đứng một mình, không đứng trước danh từ.",
+            "3": "'the other' chỉ phần còn lại ĐÃ XÁC ĐỊNH, trong khi ở đây chưa nhắc tới nhóm bản tin cụ thể nào."
+          }
+        },
+        {
+          "number": 11,
+          "skill": "Rút gọn mệnh đề quan hệ bị động",
+          "options": ["designing", "design", "to design", "designed"],
+          "answerIndex": 3,
+          "sentenceCompleted": "Posts designed to make you angry or frightened are often misleading.",
+          "sentenceVi": "Những bài đăng được thiết kế để khiến bạn tức giận hoặc sợ hãi thường gây hiểu lầm.",
+          "explanationVi": "'Posts' ĐƯỢC thiết kế (bị động): 'which are designed' -> rút gọn còn V3/ed 'designed'. Động từ chính của câu là 'are'.",
+          "whyWrong": {
+            "0": "'designing' mang nghĩa chủ động (bài đăng không tự thiết kế).",
+            "1": "'design' là động từ chia thì, khiến câu có hai động từ chính ('design' và 'are').",
+            "2": "'to design' chỉ mục đích hoặc đi sau số thứ tự, không hợp ở đây."
+          }
+        },
+        {
+          "number": 12,
+          "skill": "Cụm cố định",
+          "options": ["doubt", "question", "wonder", "suspect"],
+          "answerIndex": 0,
+          "sentenceCompleted": "If you are in doubt about a story, do not pass it on!",
+          "sentenceVi": "Nếu bạn còn nghi ngờ về một câu chuyện, đừng chia sẻ tiếp!",
+          "explanationVi": "'be in doubt about something' = còn nghi ngờ, chưa chắc chắn về điều gì.",
+          "whyWrong": {
+            "1": "'in question' = đang được bàn tới / bị nghi vấn, dùng cho sự việc chứ không dùng cho người với 'about'.",
+            "2": "'in wonder' = trong sự kinh ngạc, sai nghĩa.",
+            "3": "'suspect' là động từ/danh từ chỉ người (nghi phạm), không có cụm 'in suspect'."
+          }
+        }
+      ]
+    },
+    "arrangement": {
+      "title": "Câu 13 - 17: Sắp xếp hội thoại / lá thư / đoạn văn",
+      "items": [
+        {
+          "id": "arr4-13",
+          "number": 13,
+          "instruction": "Sắp xếp các lượt lời sau thành một đoạn hội thoại hoàn chỉnh:",
+          "sentences": {
+            "a": "Mai: That sounds great! I've always wanted to learn how to edit videos.",
+            "b": "Nam: Hi Mai! Our school is opening a media club next month. Would you like to join?",
+            "c": "Nam: Then you should sign up early. They only have twenty places."
+          },
+          "options": ["a - b - c", "b - c - a", "b - a - c", "c - b - a"],
+          "answerIndex": 2,
+          "explanationVi": "Nam chào và mời (b) -> Mai hào hứng nhận lời (a) -> Nam khuyên đăng ký sớm; 'Then' nối tiếp phản ứng của Mai (c)."
+        },
+        {
+          "id": "arr4-14",
+          "number": 14,
+          "instruction": "Sắp xếp các lượt lời sau thành một đoạn hội thoại hoàn chỉnh:",
+          "sentences": {
+            "a": "Linh: Not yet. I'm torn between graphic design and data science.",
+            "b": "Tuan: Why not talk to the career counsellor? She helped me a lot last term.",
+            "c": "Tuan: Have you decided what to study at university, Linh?",
+            "d": "Linh: Good idea. I'll book an appointment with her this week.",
+            "e": "Tuan: Great. Let me know how it goes!"
+          },
+          "options": ["c - b - a - d - e", "c - a - b - d - e", "a - c - b - e - d", "c - a - d - b - e"],
+          "answerIndex": 1,
+          "explanationVi": "Tuấn hỏi (c) -> Linh trả lời 'Not yet' và nêu phân vân (a) -> Tuấn gợi ý gặp cô tư vấn (b) -> Linh đồng ý; 'her' chỉ 'the career counsellor' (d) -> Tuấn kết thúc (e)."
+        },
+        {
+          "id": "arr4-15",
+          "number": 15,
+          "instruction": "Sắp xếp các câu sau thành một lá thư xin việc hoàn chỉnh (thư mở đầu bằng 'Dear Ms Hoa,'):",
+          "sentences": {
+            "a": "I am writing to apply for the part-time library assistant position advertised on the school website.",
+            "b": "I would be grateful for the opportunity to discuss my application with you in person.",
+            "c": "In addition, I am confident using the library's online catalogue, which I helped update during that time.",
+            "d": "Last summer, I volunteered at the district library, where I learned to organise books and assist readers.",
+            "e": "I look forward to hearing from you. Yours sincerely, Tran Minh Anh"
+          },
+          "options": ["a - c - d - b - e", "d - a - c - e - b", "a - b - d - c - e", "a - d - c - b - e"],
+          "answerIndex": 3,
+          "explanationVi": "Mở thư nêu mục đích (a) -> kinh nghiệm mùa hè năm ngoái (d) -> 'In addition' bổ sung kỹ năng; 'during that time' chỉ lại 'Last summer' nên (c) phải đứng sau (d) -> đề nghị được phỏng vấn (b) -> câu kết thư (e)."
+        },
+        {
+          "id": "arr4-16",
+          "number": 16,
+          "instruction": "Sắp xếp các câu sau thành một đoạn văn hoàn chỉnh:",
+          "sentences": {
+            "a": "As a result, many of them struggle to find affordable housing and stable jobs.",
+            "b": "Every year, thousands of young people leave the countryside for big cities in search of better opportunities.",
+            "c": "To ease this pressure, the government is investing in industrial zones and vocational schools in rural provinces.",
+            "d": "However, cities are not always ready to welcome such large numbers of newcomers.",
+            "e": "If these projects succeed, young workers may no longer have to choose between their hometown and a decent career."
+          },
+          "options": ["b - d - a - c - e", "b - a - d - c - e", "d - b - a - e - c", "b - d - c - a - e"],
+          "answerIndex": 0,
+          "explanationVi": "Câu chủ đề (b) -> 'However' nêu vấn đề của thành phố (d) -> 'As a result' nêu hệ quả với người mới đến (a) -> 'To ease this pressure' nêu giải pháp (c) -> 'these projects' chỉ lại giải pháp ở (c) và kết đoạn (e)."
+        },
+        {
+          "id": "arr4-17",
+          "number": 17,
+          "instruction": "Sắp xếp các câu sau thành một đoạn văn hoàn chỉnh:",
+          "sentences": {
+            "a": "These digital portfolios allow employers to see real evidence of what a candidate can actually do.",
+            "b": "In the past, a neatly printed CV was often enough to secure a job interview.",
+            "c": "Consequently, students are advised to start documenting their projects long before graduation.",
+            "d": "Today, however, many recruiters expect applicants to showcase their skills through online portfolios.",
+            "e": "Such evidence often carries more weight than a list of qualifications on paper."
+          },
+          "options": ["b - d - e - a - c", "d - a - b - e - c", "b - d - a - e - c", "b - a - d - e - c"],
+          "answerIndex": 2,
+          "explanationVi": "'In the past' (b) đối lập với 'Today, however' (d) -> 'These digital portfolios' chỉ lại 'online portfolios' ở (d) nên (a) đứng ngay sau -> 'Such evidence' chỉ lại 'real evidence' ở (a) nên (e) theo sau -> 'Consequently' rút ra lời khuyên (c)."
+        }
+      ]
+    },
+    "clozeText": {
+      "title": "Câu 18 - 22: Đọc điền cụm từ / câu vào đoạn văn (Chủ đề Học tập suốt đời)",
+      "passage": "In today's rapidly changing job market, earning a university degree is no longer the end of education. Automation and digital tools are reshaping almost every industry, (18) ______. Workers who refuse to update their skills risk falling behind.\n\nLifelong learning, therefore, has become a vital habit rather than an optional hobby. (19) ______, employees can attend short online workshops or earn micro-credentials after work. Moreover, many forward-thinking companies now reimburse tuition fees for staff members (20) ______. This investment benefits both sides: employees feel more confident in their roles, and businesses gain a more adaptable workforce. (21) ______, cultivating curiosity and resilience remains the strongest guarantee of long-term career success, (22) ______.",
+      "questions": [
+        {
+          "number": 18,
           "skill": "Mệnh đề quan hệ nối tiếp (Which + V)",
           "options": [
-            "which forces professionals to adapt continuously",
             "that forcing professionals to adapt continuously",
+            "which forces professionals to adapt continuously",
             "forcing professionals adapt continuously",
             "whom forces professionals to adapt continuously"
           ],
-          "answerIndex": 0,
+          "answerIndex": 1,
           "sentenceCompleted": "Automation and digital tools are reshaping almost every industry, which forces professionals to adapt continuously.",
           "sentenceVi": "Tự động hóa và công cụ số đang định hình lại hầu hết mọi ngành nghề, điều này buộc những người đi làm phải thích nghi liên tục.",
           "explanationVi": "Sau dấu phẩy thay thế cho cả mệnh đề phía trước -> bắt buộc dùng 'which' + động từ chia số ít ('forces').",
           "whyWrong": {
-            "1": "Không dùng 'that' sau dấu phẩy và thiếu động từ chia thì.",
+            "0": "Không dùng 'that' sau dấu phẩy và thiếu động từ chia thì.",
             "2": "'force someone TO do something' -> thiếu 'to' trước 'adapt'.",
             "3": "'whom' chỉ thay cho tân ngữ chỉ người."
           }
         },
         {
-          "number": 2,
+          "number": 19,
           "skill": "Cụm từ nối / Trạng ngữ chỉ cách thức",
           "options": [
-            "Instead of quitting their jobs to return to school",
             "In spite of their busy schedules to quitting jobs",
             "Because of they quit their jobs to study",
-            "Despite they have full-time jobs"
+            "Despite they have full-time jobs",
+            "Instead of quitting their jobs to return to school"
           ],
-          "answerIndex": 0,
+          "answerIndex": 3,
           "sentenceCompleted": "Instead of quitting their jobs to return to school, employees can attend short online workshops or earn micro-credentials after work.",
           "sentenceVi": "Thay vì nghỉ việc để quay lại trường học, nhân viên có thể tham gia các buổi hội thảo trực tuyến ngắn hoặc lấy chứng chỉ vi mô sau giờ làm.",
           "explanationVi": "Cấu trúc 'Instead of + V-ing' (Thay vì làm gì) khớp cả ngữ pháp lẫn logic đối chiếu hai vế.",
           "whyWrong": {
-            "1": "Sau 'to' không dùng 'quitting'.",
-            "2": "Sau 'Because of' là cụm danh từ/V-ing, không phải mệnh đề 'they quit'.",
-            "3": "Sau 'Despite' là cụm danh từ/V-ing, không dùng mệnh đề."
+            "0": "Sau 'to' không dùng 'quitting'.",
+            "1": "Sau 'Because of' là cụm danh từ/V-ing, không phải mệnh đề 'they quit'.",
+            "2": "Sau 'Despite' là cụm danh từ/V-ing, không dùng mệnh đề."
           }
         },
         {
-          "number": 3,
-          "skill": "Rút gọn mệnh đề quan hệ / Mệnh đề quan hệ",
+          "number": 20,
+          "skill": "Mệnh đề quan hệ",
           "options": [
             "who actively seek to upgrade their expertise",
             "which actively seeks to upgrade their expertise",
@@ -69,57 +327,180 @@
           }
         },
         {
-          "number": 4,
+          "number": 21,
           "skill": "Từ nối đoạn / Chuyển ý",
-          "options": [
-            "Ultimately",
-            "Nevertheless",
-            "For instance",
-            "Otherwise"
-          ],
-          "answerIndex": 0,
+          "options": ["Nevertheless", "For instance", "Ultimately", "Otherwise"],
+          "answerIndex": 2,
           "sentenceCompleted": "Ultimately, cultivating curiosity and resilience remains the strongest guarantee of long-term career success...",
           "sentenceVi": "Sau cùng, việc nuôi dưỡng sự tò mò và khả năng thích ứng vẫn là sự bảo đảm vững chắc nhất cho thành công nghề nghiệp lâu dài...",
           "explanationVi": "Câu cuối đoạn tổng kết lại thông điệp cốt lõi -> dùng 'Ultimately' (Cuối cùng thì / Sau cùng).",
           "whyWrong": {
-            "1": "'Nevertheless' (Tuy nhiên) dùng để nêu ý trái ngược, không hợp câu kết luận đồng thuận.",
-            "2": "'For instance' (Ví dụ như) dùng để đưa ví dụ minh họa.",
+            "0": "'Nevertheless' (Tuy nhiên) dùng để nêu ý trái ngược, không hợp câu kết luận đồng thuận.",
+            "1": "'For instance' (Ví dụ như) dùng để đưa ví dụ minh họa.",
             "3": "'Otherwise' (Nếu không thì) dùng cho hệ quả trái ngược."
           }
         },
         {
-          "number": 5,
+          "number": 22,
           "skill": "Mệnh đề phân từ / Cấu trúc câu nâng cao",
           "options": [
-            "helping individuals thrive regardless of technological disruption",
             "helped individuals to thriving regardless of technological disruption",
+            "helping individuals thrive regardless of technological disruption",
             "that help individuals thriving despite of technological disruption",
             "and helped individuals thrive because technological disruption"
           ],
-          "answerIndex": 0,
+          "answerIndex": 1,
           "sentenceCompleted": "...cultivating curiosity and resilience remains the strongest guarantee of long-term career success, helping individuals thrive regardless of technological disruption.",
           "sentenceVi": "...vẫn là sự bảo đảm vững chắc nhất cho thành công nghề nghiệp lâu dài, giúp mỗi cá nhân phát triển mạnh mẽ bất chấp sự gián đoạn công nghệ.",
           "explanationVi": "Mệnh đề kết quả sau dấu phẩy ở dạng chủ động -> dùng V-ing 'helping', kết hợp cấu trúc 'help someone + V-nguyên (thrive)' và 'regardless of' (bất chấp).",
           "whyWrong": {
-            "1": "'to thriving' sai cấu trúc ('help + O + (to) V-nguyên').",
+            "0": "'to thriving' sai cấu trúc ('help + O + (to) V-nguyên').",
             "2": "Không dùng 'despite of' (chỉ có 'despite' hoặc 'in spite of'), và không dùng 'that' sau dấu phẩy.",
             "3": "'because' phải đi với mệnh đề (hoặc dùng 'because of' + danh từ), ngoài ra sai nghĩa."
           }
         }
       ]
     },
-    "readingLong": {
-      "title": "Dạng 6: Bài đọc hiểu dài phân loại 9+ (Có Sentence Insertion & Inference)",
-      "passage": "For decades, urban rivers were treated mainly as drainage channels or industrial corridors, sealed beneath concrete walls to prevent seasonal flooding. While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces. [I] In response, a growing number of cities are now embracing 'daylighting'—the practice of uncovering buried streams and restoring concrete riverbanks into living parks. [II]\n\nSeoul's Cheonggyecheon stream offers one of the most cited examples of this shift. Decades ago, the waterway was paved over to build a busy elevated highway carrying over 160,000 vehicles daily. [III] When the city decided to tear down the aging highway in 2003, critics predicted gridlock and economic decline for nearby shops. Contrary to those fears, upgraded public transit absorbed most of the displaced traffic, and the restored stream lowered local summer temperatures by more than three degrees Celsius while attracting millions of visitors.\n\n[IV] Nonetheless, urban river restoration is far from a painless miracle. Critics point out that revitalized waterfront districts often trigger 'eco-gentrification': property values and commercial rents surge, gradually pricing out long-time low-income residents and small family workshops. Consequently, urban planners increasingly argue that ecological design must be paired with affordable housing policies so that greener cities do not become exclusive playgrounds for the wealthy.",
+    "readingShort": {
+      "title": "Câu 23 - 30: Bài đọc hiểu 8 câu (Chủ đề Thế giới việc làm)",
+      "passage": "For much of the twentieth century, a 'good job' meant a permanent contract with a single employer, fixed working hours and a pension at the end. Today, a growing share of young workers earn their living in the so-called gig economy, taking on short-term tasks through digital platforms. Delivery riders, freelance designers and online tutors all belong to this fast-expanding workforce.\n\nThe appeal is easy to understand. Gig workers decide when and how much they work, which suits students and parents with young children. They can also try out several fields before committing to one career path. For companies, hiring on demand cuts costs because they pay only for the work that is actually done.\n\nFlexibility, however, comes at a price. Most gig workers receive no paid holidays, sick leave or health insurance, and their income may fluctuate sharply from one month to the next. Because they are classified as independent contractors rather than employees, they are rarely protected by labour laws. A rider who is injured on the road may be left without any earnings at all.\n\nSeveral countries are now rethinking these rules. Some require platforms to contribute to insurance funds, while others have granted gig workers the right to a minimum wage. Experts argue that such measures do not threaten flexibility; instead, they make it sustainable. Without basic security, they warn, the freedom of the gig economy will remain a privilege that only the already comfortable can enjoy.",
       "questions": [
         {
-          "number": 1,
-          "skill": "Sentence Insertion (Chèn câu vào đoạn văn - Dạng phân loại 9+)",
+          "number": 23,
+          "skill": "Detail – NOT mentioned (Thông tin không được nhắc đến)",
+          "question": "Which of the following is NOT mentioned in paragraph 1 as an example of gig workers?",
+          "options": ["Delivery riders", "Freelance designers", "Online tutors", "Factory supervisors"],
+          "answerIndex": 3,
+          "evidenceQuote": "Delivery riders, freelance designers and online tutors all belong to this fast-expanding workforce.",
+          "explanationVi": "Đoạn 1 liệt kê ba nhóm: người giao hàng, nhà thiết kế tự do, gia sư trực tuyến. Không có 'quản đốc nhà máy'.",
+          "whyWrong": {
+            "0": "Có nhắc: 'Delivery riders'.",
+            "1": "Có nhắc: 'freelance designers'.",
+            "2": "Có nhắc: 'online tutors'."
+          }
+        },
+        {
+          "number": 24,
+          "skill": "Vocabulary in Context (Từ đồng nghĩa ngữ cảnh)",
+          "question": "The word 'appeal' in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": ["request", "complaint", "attraction", "challenge"],
+          "answerIndex": 2,
+          "evidenceQuote": "The appeal is easy to understand.",
+          "explanationVi": "Sau câu này là một loạt ưu điểm của việc làm tự do -> 'appeal' ở đây = sức hấp dẫn (attraction).",
+          "whyWrong": {
+            "0": "'request' (lời kêu gọi, yêu cầu) là nghĩa KHÁC của 'appeal', không hợp ngữ cảnh nêu ưu điểm.",
+            "1": "'complaint' (lời phàn nàn) trái với nội dung tích cực của đoạn 2.",
+            "3": "'challenge' (thách thức) trái nghĩa; khó khăn chỉ được nêu ở đoạn 3."
+          }
+        },
+        {
+          "number": 25,
+          "skill": "Reference (Quy chiếu đại từ)",
+          "question": "The word 'they' in the last sentence of paragraph 2 refers to ______.",
+          "options": ["gig workers", "companies", "students", "costs"],
+          "answerIndex": 1,
+          "evidenceQuote": "For companies, hiring on demand cuts costs because they pay only for the work that is actually done.",
+          "explanationVi": "Bên trả tiền cho phần việc được làm là các công ty -> 'they' = 'companies'.",
+          "whyWrong": {
+            "0": "'gig workers' là người NHẬN tiền, không phải bên trả tiền.",
+            "2": "'students' chỉ được nhắc ở câu trước như một nhóm hợp với việc làm tự do.",
+            "3": "'costs' là vật, không thể 'trả tiền'."
+          }
+        },
+        {
+          "number": 26,
+          "skill": "Vocabulary – OPPOSITE (Từ trái nghĩa)",
+          "question": "The word 'fluctuate' in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": ["remain stable", "change suddenly", "rise quickly", "fall behind"],
+          "answerIndex": 0,
+          "evidenceQuote": "their income may fluctuate sharply from one month to the next",
+          "explanationVi": "'fluctuate' = dao động, lên xuống thất thường -> trái nghĩa là 'remain stable' (giữ ổn định).",
+          "whyWrong": {
+            "1": "'change suddenly' gần NGHĨA với 'fluctuate', không phải trái nghĩa.",
+            "2": "'rise quickly' chỉ một chiều tăng, không phải trái nghĩa của dao động.",
+            "3": "'fall behind' = tụt lại phía sau, không liên quan."
+          }
+        },
+        {
+          "number": 27,
+          "skill": "Paraphrasing (Diễn giải câu)",
+          "question": "Which of the following best paraphrases the sentence 'Flexibility, however, comes at a price' in paragraph 3?",
+          "options": [
+            "Gig workers have to pay platforms to enjoy flexible hours.",
+            "The freedom of gig work brings certain disadvantages.",
+            "Flexible jobs are more expensive for companies than permanent ones.",
+            "Workers who want flexibility must charge lower prices for their services."
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "Flexibility, however, comes at a price.",
+          "explanationVi": "'come at a price' là thành ngữ = phải trả giá, đi kèm mặt trái; không nói về tiền theo nghĩa đen.",
+          "whyWrong": {
+            "0": "Hiểu 'price' theo nghĩa đen; bài không nói người lao động phải trả tiền cho nền tảng.",
+            "2": "Ngược với đoạn 2: thuê theo nhu cầu giúp công ty GIẢM chi phí.",
+            "3": "Bài không nhắc đến việc hạ giá dịch vụ."
+          }
+        },
+        {
+          "number": 28,
+          "skill": "True statement (Thông tin đúng)",
+          "question": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Gig workers are usually protected by the same labour laws as regular employees.",
+            "All countries now guarantee a minimum wage for gig workers.",
+            "Students rarely choose gig work because of its fixed schedules.",
+            "Companies save money by paying only for completed work."
+          ],
+          "answerIndex": 3,
+          "evidenceQuote": "For companies, hiring on demand cuts costs because they pay only for the work that is actually done.",
+          "explanationVi": "'cuts costs because they pay only for the work that is actually done' = tiết kiệm nhờ chỉ trả cho phần việc đã làm.",
+          "whyWrong": {
+            "0": "Sai: 'they are rarely protected by labour laws'.",
+            "1": "Sai: chỉ 'Some... while others...' — một số nước, không phải tất cả.",
+            "2": "Sai: việc làm tự do linh hoạt và 'suits students'."
+          }
+        },
+        {
+          "number": 29,
+          "skill": "Locating information (Xác định đoạn chứa thông tin)",
+          "question": "In which paragraph does the writer mention the risk of losing income after an accident?",
+          "options": ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"],
+          "answerIndex": 2,
+          "evidenceQuote": "A rider who is injured on the road may be left without any earnings at all.",
+          "explanationVi": "Câu cuối đoạn 3: người giao hàng bị thương trên đường có thể mất toàn bộ thu nhập.",
+          "whyWrong": {
+            "0": "Đoạn 1 chỉ giới thiệu khái niệm 'gig economy'.",
+            "1": "Đoạn 2 nói về ưu điểm.",
+            "3": "Đoạn 4 nói về việc các nước thay đổi quy định."
+          }
+        },
+        {
+          "number": 30,
+          "skill": "Locating information (Xác định đoạn chứa thông tin)",
+          "question": "In which paragraph does the writer describe how governments are responding to the problem?",
+          "options": ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"],
+          "answerIndex": 3,
+          "evidenceQuote": "Several countries are now rethinking these rules.",
+          "explanationVi": "Đoạn 4 nêu các biện pháp: buộc nền tảng đóng quỹ bảo hiểm, trao quyền hưởng lương tối thiểu.",
+          "whyWrong": {
+            "0": "Đoạn 1 chỉ giới thiệu khái niệm 'gig economy'.",
+            "1": "Đoạn 2 nói về ưu điểm với người lao động và công ty.",
+            "2": "Đoạn 3 nêu vấn đề, chưa nêu cách các nước ứng phó."
+          }
+        }
+      ]
+    },
+    "readingLong": {
+      "title": "Câu 31 - 40: Bài đọc hiểu 10 câu (Có chèn câu & suy luận)",
+      "passage": "For decades, urban rivers were treated mainly as drainage channels or industrial corridors, sealed beneath concrete walls to prevent seasonal flooding. While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces. [I] In response, a growing number of cities are now embracing 'daylighting'—the practice of uncovering buried streams and restoring concrete riverbanks into living parks. [II]\n\nSeoul's Cheonggyecheon stream offers one of the most cited examples of this shift. Decades ago, the waterway was paved over to build a busy elevated highway carrying over 160,000 vehicles daily. [III] When the city decided to tear down the aging highway in 2003, critics predicted gridlock and economic decline for nearby shops. Contrary to those fears, upgraded public transit absorbed most of the displaced traffic, and the restored stream lowered local summer temperatures by more than three degrees Celsius while attracting millions of visitors.\n\n[IV] Nonetheless, urban river restoration is far from a painless miracle. Critics point out that revitalized waterfront districts often trigger 'eco-gentrification': property values and commercial rents surge, gradually pricing out long-time low-income residents and small family workshops. Consequently, urban planners increasingly argue that ecological design must be paired with affordable housing policies so that greener cities do not become exclusive playgrounds for the wealthy.\n\nPlanners therefore recommend introducing safeguards such as rent controls and community-owned housing before restoration begins, rather than after prices have already risen. They also stress that residents should be consulted from the earliest design stage, since projects that ignore local voices risk protests and costly delays. A river brought back to life, they argue, should first serve the people who lived beside it when it was buried.",
+      "questions": [
+        {
+          "number": 31,
+          "skill": "Sentence Insertion (Chèn câu vào đoạn văn)",
           "question": "Where in the passage does the following sentence best fit?\n\"As urban heatwaves intensify, however, planners are realizing that concrete waterways actually trap heat rather than cool surrounding neighborhoods.\"",
           "options": ["[I]", "[II]", "[III]", "[IV]"],
           "answerIndex": 0,
           "evidenceQuote": "While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces. [I] In response, a growing number of cities are now embracing 'daylighting'",
-          "explanationVi": "Câu cần chèn bổ sung thêm một nhược điểm của kênh bê tông ('concrete waterways actually trap heat') nối tiếp ngay sau các nhược điểm ở câu trước ('wiped out riverside ecosystems...'), và ngay trước cụm 'In response' (Để đáp lại thực trạng đó, các thành phố bắt đầu áp dụng daylighting) -> Vị trí [I] khớp mạch logic nhất.",
+          "explanationVi": "Câu cần chèn bổ sung thêm một nhược điểm của kênh bê tông ('concrete waterways actually trap heat') nối tiếp ngay sau các nhược điểm ở câu trước, và đứng ngay trước 'In response' (để đáp lại thực trạng đó, các thành phố áp dụng daylighting) -> vị trí [I] khớp mạch logic nhất.",
           "whyWrong": {
             "1": "Vị trí [II] nằm sau khi đã giới thiệu giải pháp 'daylighting', đặt câu chê kênh bê tông ở đây bị ngược mạch.",
             "2": "Vị trí [III] đang kể về lịch sử đường cao tốc ở Seoul.",
@@ -127,7 +508,54 @@
           }
         },
         {
-          "number": 2,
+          "number": 32,
+          "skill": "Vocabulary in Context (Cụm từ thay thế)",
+          "question": "The phrase 'wiped out' in paragraph 1 could be best replaced by ______.",
+          "options": ["cleaned", "destroyed", "protected", "relocated"],
+          "answerIndex": 1,
+          "evidenceQuote": "While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces.",
+          "explanationVi": "'wipe out' = xóa sổ, phá hủy hoàn toàn (= destroy). Ngữ cảnh đang nêu tác hại của bờ kè bê tông.",
+          "whyWrong": {
+            "0": "'cleaned' là hiểu theo nghĩa đen của 'wipe' (lau chùi).",
+            "2": "'protected' trái nghĩa hoàn toàn.",
+            "3": "'relocated' (di dời) không phải nghĩa của 'wipe out'."
+          }
+        },
+        {
+          "number": 33,
+          "skill": "Reference (Quy chiếu đại từ)",
+          "question": "The word 'they' in paragraph 1 refers to ______.",
+          "options": ["hard-engineering measures", "urban rivers", "concrete walls", "riverside ecosystems"],
+          "answerIndex": 0,
+          "evidenceQuote": "While these hard-engineering measures offered temporary safety, they frequently wiped out riverside ecosystems and cut residents off from natural green spaces.",
+          "explanationVi": "'they' là chủ ngữ của mệnh đề chính, chỉ lại chủ ngữ của mệnh đề 'While' ngay trước: 'these hard-engineering measures'.",
+          "whyWrong": {
+            "1": "'urban rivers' nằm ở câu trước và là thứ BỊ tác động.",
+            "2": "'concrete walls' ở câu trước; chủ ngữ gần nhất cùng câu là 'these hard-engineering measures'.",
+            "3": "'riverside ecosystems' là tân ngữ bị 'wiped out', không thể là chủ thể gây ra."
+          }
+        },
+        {
+          "number": 34,
+          "skill": "Detail (Thông tin chi tiết)",
+          "question": "According to paragraph 2, what happened after Seoul removed the elevated highway?",
+          "options": [
+            "Nearby businesses suffered a permanent economic collapse.",
+            "Traffic became completely paralyzed across the whole city.",
+            "Public transport handled most of the traffic and summer heat dropped.",
+            "Over 160,000 vehicles continued driving inside the restored stream."
+          ],
+          "answerIndex": 2,
+          "evidenceQuote": "Contrary to those fears, upgraded public transit absorbed most of the displaced traffic, and the restored stream lowered local summer temperatures by more than three degrees Celsius while attracting millions of visitors.",
+          "explanationVi": "Trái với lo ngại ban đầu, giao thông công cộng nâng cấp đã gánh phần lớn lượng xe và dòng suối giúp hạ nhiệt độ mùa hè hơn 3 độ C.",
+          "whyWrong": {
+            "0": "Bài đọc nói 'Contrary to those fears' (trái với nỗi lo suy giảm kinh tế), thực tế thu hút hàng triệu khách.",
+            "1": "Đó chỉ là dự đoán của người chỉ trích trước khi làm, không phải kết quả thực tế.",
+            "3": "160,000 xe là con số trên đường cao tốc TRƯỚC KHI phá bỏ."
+          }
+        },
+        {
+          "number": 35,
           "skill": "Vocabulary in Context (Từ vựng mức B2-C1)",
           "question": "The phrase 'pricing out' in paragraph 3 mostly means ______.",
           "options": [
@@ -146,41 +574,93 @@
           }
         },
         {
-          "number": 3,
-          "skill": "Detail (Thông tin chi tiết)",
-          "question": "According to paragraph 2, what happened after Seoul removed the elevated highway?",
-          "options": [
-            "Nearby businesses suffered a permanent economic collapse.",
-            "Traffic became completely paralyzed across the whole city.",
-            "Public transport handled most of the traffic and summer heat dropped.",
-            "Over 160,000 vehicles continued driving inside the restored stream."
-          ],
-          "answerIndex": 2,
-          "evidenceQuote": "Contrary to those fears, upgraded public transit absorbed most of the displaced traffic, and the restored stream lowered local summer temperatures by more than three degrees Celsius while attracting millions of visitors.",
-          "explanationVi": "Trái với lo ngại ban đầu, giao thông công cộng nâng cấp đã gánh phần lớn lượng xe và dòng suối giúp hạ nhiệt độ mùa hè hơn 3 độ C.",
+          "number": 36,
+          "skill": "Vocabulary – OPPOSITE (Từ trái nghĩa)",
+          "question": "The word 'surge' in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": ["plunge", "soar", "climb", "expand"],
+          "answerIndex": 0,
+          "evidenceQuote": "property values and commercial rents surge",
+          "explanationVi": "'surge' = tăng vọt -> trái nghĩa là 'plunge' (lao dốc, giảm mạnh).",
           "whyWrong": {
-            "0": "Bài đọc nói 'Contrary to those fears' (Trái với nỗi lo suy giảm kinh tế), thực tế thu hút hàng triệu khách.",
-            "1": "Đó chỉ là dự đoán của người chỉ trích trước khi làm, không phải kết quả thực tế.",
-            "3": "160,000 xe là con số trên đường cao tốc TRƯỚC KHI phá bỏ."
+            "1": "'soar' (tăng vọt) là từ ĐỒNG nghĩa.",
+            "2": "'climb' (tăng lên) gần nghĩa với 'surge'.",
+            "3": "'expand' (mở rộng) không phải trái nghĩa."
           }
         },
         {
-          "number": 4,
-          "skill": "Inference (Suy luận sâu - Mức 9+)",
+          "number": 37,
+          "skill": "Paraphrasing (Diễn giải câu)",
+          "question": "Which of the following best paraphrases the sentence 'urban river restoration is far from a painless miracle' in paragraph 3?",
+          "options": [
+            "Urban river restoration is an impossible task for most cities.",
+            "Restoring rivers causes no difficulties for the people living nearby.",
+            "Urban rivers are too far away for restoration to succeed.",
+            "Restoring urban rivers brings benefits but also real costs."
+          ],
+          "answerIndex": 3,
+          "evidenceQuote": "Nonetheless, urban river restoration is far from a painless miracle.",
+          "explanationVi": "'far from' = hoàn toàn không phải; 'a painless miracle' = phép màu không đau đớn -> việc phục hồi có lợi ích nhưng cũng có cái giá phải trả.",
+          "whyWrong": {
+            "0": "Bài không nói là bất khả thi; Seoul đã làm thành công.",
+            "1": "Ngược nghĩa: câu gốc khẳng định CÓ khó khăn.",
+            "2": "Hiểu 'far from' theo nghĩa đen về khoảng cách."
+          }
+        },
+        {
+          "number": 38,
+          "skill": "Detail – NOT mentioned (Thông tin không được nhắc đến)",
+          "question": "Which of the following is NOT mentioned in paragraph 4 as a recommendation?",
+          "options": [
+            "Introducing rent controls before restoration begins",
+            "Consulting residents from the earliest design stage",
+            "Providing community-owned housing",
+            "Limiting the number of visitors to restored rivers"
+          ],
+          "answerIndex": 3,
+          "evidenceQuote": "Planners therefore recommend introducing safeguards such as rent controls and community-owned housing before restoration begins, rather than after prices have already risen.",
+          "explanationVi": "Đoạn 4 nêu: kiểm soát giá thuê, nhà ở do cộng đồng sở hữu, tham vấn cư dân từ sớm. Không có ý nào về hạn chế lượng khách tham quan.",
+          "whyWrong": {
+            "0": "Có nhắc: 'rent controls ... before restoration begins'.",
+            "1": "Có nhắc: 'residents should be consulted from the earliest design stage'.",
+            "2": "Có nhắc: 'community-owned housing'."
+          }
+        },
+        {
+          "number": 39,
+          "skill": "True statement (Thông tin đúng)",
+          "question": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Concrete riverbanks gave cities lasting protection and richer ecosystems.",
+            "Critics correctly predicted that removing Seoul's highway would cause traffic chaos.",
+            "Restored waterfronts can make an area less affordable for its original residents.",
+            "Urban planners believe ecological design makes housing policies unnecessary."
+          ],
+          "answerIndex": 2,
+          "evidenceQuote": "property values and commercial rents surge, gradually pricing out long-time low-income residents and small family workshops.",
+          "explanationVi": "Đoạn 3: giá nhà và tiền thuê tăng vọt, đẩy dần cư dân thu nhập thấp lâu năm ra khỏi khu vực.",
+          "whyWrong": {
+            "0": "Sai: chỉ 'temporary safety' và còn 'wiped out riverside ecosystems'.",
+            "1": "Sai: 'Contrary to those fears' — dự đoán đã không xảy ra.",
+            "3": "Sai: thiết kế sinh thái 'must be paired with affordable housing policies'."
+          }
+        },
+        {
+          "number": 40,
+          "skill": "Inference (Suy luận)",
           "question": "What can be inferred about the author's view on urban river restoration?",
           "options": [
-            "It should be avoided because it always harms low-income families.",
             "Ecological restoration alone is insufficient without social equity measures.",
+            "It should be avoided because it always harms low-income families.",
             "Concrete drainage channels are more effective at cooling cities than parks.",
             "Seoul's Cheonggyecheon project failed to attract enough public support."
           ],
-          "answerIndex": 1,
+          "answerIndex": 0,
           "evidenceQuote": "Consequently, urban planners increasingly argue that ecological design must be paired with affordable housing policies so that greener cities do not become exclusive playgrounds for the wealthy.",
-          "explanationVi": "Đoạn cuối nhấn mạnh thiết kế sinh thái PHẢI đi kèm chính sách nhà ở giá phải chăng để người thu nhập thấp không bị đẩy đi -> suy ra phục hồi sinh thái đơn thuần là chưa đủ nếu thiếu chính sách công bằng xã hội.",
+          "explanationVi": "Bài nhấn mạnh thiết kế sinh thái PHẢI đi kèm chính sách nhà ở giá phải chăng để người thu nhập thấp không bị đẩy đi -> phục hồi sinh thái đơn thuần là chưa đủ nếu thiếu chính sách công bằng xã hội.",
           "whyWrong": {
-            "0": "Tác giả không khuyên tránh làm, mà khuyên kết hợp thêm chính sách nhà ở.",
+            "1": "Tác giả không khuyên tránh làm, mà khuyên kết hợp thêm chính sách nhà ở.",
             "2": "Trái ngược hoàn toàn với nội dung bài đọc.",
-            "3": "Dự án ở Seoul rất thành công và thu hút hàng triệu du khách."
+            "3": "Dự án ở Seoul thu hút hàng triệu du khách."
           }
         }
       ]

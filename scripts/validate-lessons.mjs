@@ -170,6 +170,33 @@ for (const lv of thpt.levels) {
   }
   const unit = checkUnit(lv.dataFile);
   if (unit.level !== lv.level) fail(lv.dataFile, "unit", `level ${unit.level} khác roadmap ${lv.level}`);
+  if (lv.focusExamTypes.includes("full_mock_exam_40q")) checkFullMockExam(lv.dataFile, unit);
+}
+
+// Đề thi thử đầy đủ: đúng số câu từng dạng theo examFormat và đánh số liên tục 1..N.
+function checkFullMockExam(file, unit) {
+  const sectionKey = {
+    notice_cloze: "noticeCloze",
+    leaflet_cloze: "leafletCloze",
+    arrangement: "arrangement",
+    cloze_text: "clozeText",
+    reading_short: "readingShort",
+    reading_long: "readingLong",
+  };
+  const exam = unit.examPractice ?? {};
+  const numbers = [];
+  for (const section of thpt.examFormat.sections) {
+    const data = exam[sectionKey[section.type]];
+    const questions = data?.questions ?? data?.items ?? [];
+    if (questions.length !== section.count) {
+      fail(file, section.type, `có ${questions.length} câu nhưng cấu trúc đề yêu cầu ${section.count}`);
+    }
+    numbers.push(...questions.map((q) => q.number));
+  }
+  const expected = Array.from({ length: thpt.examFormat.totalQuestions }, (_, i) => i + 1);
+  if (numbers.join() !== expected.join()) {
+    fail(file, "đề thi thử", `số câu phải chạy liên tục 1..${expected.length} theo đúng thứ tự các dạng`);
+  }
 }
 
 if (errors.length > 0) {

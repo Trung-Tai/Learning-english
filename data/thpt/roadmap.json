@@ -43,11 +43,11 @@
     },
     {
       "level": 4,
-      "name": "Level 4: Luyện Dạng Phân Loại 8+ - 9+ (Đọc điền khuyết & Bài đọc dài)",
+      "name": "Level 4: Luyện Đề Chiến Thuật 8+ - 9+ (50 phút / 40 câu)",
       "cefr": "B2",
-      "gradeAlignment": "Hai dạng khó nhất của đề chuẩn Bộ GD&ĐT 2025+ (câu 18-22 và 31-40)",
+      "gradeAlignment": "Đề tổng hợp 40 câu đúng cấu trúc đề Bộ GD&ĐT 2025+ (chủ đề lớp 12)",
       "focusGrammar": ["Bẫy từ vựng cùng trường nghĩa", "Sentence insertion (chèn câu vào đoạn)", "Inference (suy luận)"],
-      "focusExamTypes": ["cloze_text", "reading_long (sentence insertion & inference)"],
+      "focusExamTypes": ["full_mock_exam_40q"],
       "dataFile": "data/thpt/sample-level-4-mock-9plus.json"
     }
   ]
