@@ -124,6 +124,11 @@ export class AuthService implements IAuthService {
     await this.refreshTokenRepo.revokeByHash(hash);
   }
 
+  async isRefreshTokenActive(rawRefreshToken: string): Promise<boolean> {
+    const hash = this.tokenService.hashRefreshToken(rawRefreshToken);
+    return (await this.refreshTokenRepo.findValidByHash(hash)) !== null;
+  }
+
   async getCurrentUser(userId: string): Promise<SafeUserDto> {
     const user = await this.userRepo.findById(userId);
     if (!user) {

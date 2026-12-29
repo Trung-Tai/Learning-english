@@ -2,6 +2,7 @@
 
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import type { SafeUserDto } from "@/core/interfaces/types";
+import { apiFetch } from "@/lib/apiFetch";
 
 interface AppContextValue {
   user: SafeUserDto | null;
@@ -41,16 +42,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const refreshUser = useCallback(async () => {
     try {
-      let res = await fetch("/api/v1/auth/me", { credentials: "include" });
-      if (res.status === 401) {
-        const refRes = await fetch("/api/v1/auth/refresh", {
-          method: "POST",
-          credentials: "include",
-        });
-        if (refRes.ok) {
-          res = await fetch("/api/v1/auth/me", { credentials: "include" });
-        }
-      }
+      const res = await apiFetch("/api/v1/auth/me");
       if (res.ok) {
         const json = (await res.json()) as { data?: { user?: SafeUserDto } };
         setUser(json.data?.user ?? null);
@@ -66,7 +58,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const logout = useCallback(async () => {
     await fetch("/api/v1/auth/logout", { method: "POST", credentials: "include" });
-    setUser(null);
+    // Tải lại cả trang để xóa nội dung bài học còn lưu tạm trong trình duyệt.
+    window.location.assign("/login");
   }, []);
 
   const speakEnglish = useCallback((text: string, rate = 0.95) => {

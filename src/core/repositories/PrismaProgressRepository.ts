@@ -9,6 +9,7 @@ export class PrismaProgressRepository implements IProgressRepository {
     unitId: string;
     track: string;
     vocabMastered: number;
+    masteredVocabIds: unknown;
     grammarScore: number;
     examScore: number;
     speakingDone: boolean;
@@ -20,6 +21,7 @@ export class PrismaProgressRepository implements IProgressRepository {
       unitId: row.unitId,
       track: row.track,
       vocabMastered: row.vocabMastered,
+      masteredVocabIds: Array.isArray(row.masteredVocabIds) ? row.masteredVocabIds.map(String) : [],
       grammarScore: row.grammarScore,
       examScore: row.examScore,
       speakingDone: row.speakingDone,
@@ -45,6 +47,7 @@ export class PrismaProgressRepository implements IProgressRepository {
     data: {
       track: string;
       vocabMastered?: number;
+      masteredVocabIds?: string[];
       grammarScore?: number;
       examScore?: number;
       speakingDone?: boolean;
@@ -52,6 +55,10 @@ export class PrismaProgressRepository implements IProgressRepository {
       completed?: boolean;
     }
   ): Promise<ProgressDto> {
+    // Có danh sách từ thì số lượng luôn tính từ danh sách, để hai giá trị không lệch nhau.
+    const masteredVocabIds = data.masteredVocabIds ? [...new Set(data.masteredVocabIds)] : undefined;
+    const vocabMastered = masteredVocabIds?.length ?? data.vocabMastered;
+
     const existing = await this.db.lessonProgress.findUnique({
       where: { userId_unitId: { userId, unitId } },
     });
@@ -60,7 +67,8 @@ export class PrismaProgressRepository implements IProgressRepository {
       where: { userId_unitId: { userId, unitId } },
       update: {
         track: data.track,
-        ...(data.vocabMastered !== undefined ? { vocabMastered: data.vocabMastered } : {}),
+        ...(vocabMastered !== undefined ? { vocabMastered } : {}),
+        ...(masteredVocabIds !== undefined ? { masteredVocabIds } : {}),
         ...(data.grammarScore !== undefined ? { grammarScore: data.grammarScore } : {}),
         ...(data.examScore !== undefined ? { examScore: data.examScore } : {}),
         ...(data.speakingDone !== undefined ? { speakingDone: data.speakingDone } : {}),
@@ -71,7 +79,8 @@ export class PrismaProgressRepository implements IProgressRepository {
         userId,
         unitId,
         track: data.track,
-        vocabMastered: data.vocabMastered ?? 0,
+        vocabMastered: vocabMastered ?? 0,
+        masteredVocabIds: masteredVocabIds ?? [],
         grammarScore: data.grammarScore ?? 0,
         examScore: data.examScore ?? 0,
         speakingDone: data.speakingDone ?? false,

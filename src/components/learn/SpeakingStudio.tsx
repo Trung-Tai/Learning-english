@@ -2,6 +2,7 @@
 
 import { CheckCircle2, Mic, MicOff, Sparkles, Volume2 } from "lucide-react";
 import { useState } from "react";
+import { createSpeechRecognition } from "@/lib/speechRecognition";
 import { useApp } from "../providers/AppContext";
 
 interface DialogueTurn {
@@ -20,27 +21,6 @@ interface Dialogue {
     promptVi: string;
     suggestedPattern: string;
   };
-}
-
-interface SpeechRecognitionAlternative {
-  transcript: string;
-  confidence: number;
-}
-interface SpeechRecognitionResult {
-  0: SpeechRecognitionAlternative;
-}
-interface SpeechRecognitionEventLike {
-  results: ArrayLike<SpeechRecognitionResult>;
-}
-interface SpeechRecognitionLike {
-  lang: string;
-  interimResults: boolean;
-  maxAlternatives: number;
-  onresult: ((ev: SpeechRecognitionEventLike) => void) | null;
-  onerror: (() => void) | null;
-  onend: (() => void) | null;
-  start: () => void;
-  stop: () => void;
 }
 
 function cleanWords(text: string): string[] {
@@ -65,19 +45,14 @@ export function SpeakingStudio({
 
   const startCheck = (key: string, targetText: string) => {
     setMicWarning(null);
-    const w = window as unknown as {
-      SpeechRecognition?: new () => SpeechRecognitionLike;
-      webkitSpeechRecognition?: new () => SpeechRecognitionLike;
-    };
-    const Recognition = w.SpeechRecognition ?? w.webkitSpeechRecognition;
-    if (!Recognition) {
+    const rec = createSpeechRecognition();
+    if (!rec) {
       setMicWarning(
         "Trình duyệt này chưa bật Web Speech Recognition. Bạn hãy dùng Chrome hoặc Microsoft Edge để bấm mic kiểm tra phát âm!"
       );
       return;
     }
 
-    const rec = new Recognition();
     rec.lang = "en-US";
     rec.interimResults = false;
     rec.maxAlternatives = 1;
@@ -106,22 +81,22 @@ export function SpeakingStudio({
   return (
     <div className="space-y-6">
       {micWarning && (
-        <div className="rounded-xl border border-amber-300 bg-[#FFF1A6] px-4 py-3 text-sm font-medium text-[#1E293B]">
+        <div className="rounded-2xl border border-sun-400 bg-sun-100 px-4 py-3 text-sm font-medium text-ink">
           {micWarning}
         </div>
       )}
 
       {dialogues.map((dlg) => (
-        <div key={dlg.id} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div key={dlg.id} className="card p-5 sm:p-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
             <div>
-              <h3 className="text-lg font-bold text-[#1E293B]">{dlg.title}</h3>
-              <p className="text-xs text-slate-500">{dlg.context}</p>
+              <h3 className="text-xl font-extrabold text-ink">{dlg.title}</h3>
+              <p className="mt-0.5 text-sm text-slate-600">{dlg.context}</p>
             </div>
             <button
               type="button"
               onClick={() => speakEnglish(dlg.turns.map((t) => t.en).join(". "), 0.92)}
-              className="flex items-center gap-1.5 rounded-xl bg-[#4682B4] px-3.5 py-2 text-xs font-bold text-white hover:bg-[#336691]"
+              className="btn btn-primary btn-sm"
             >
               <Volume2 className="h-4 w-4" />
               Nghe cả hội thoại
@@ -140,20 +115,20 @@ export function SpeakingStudio({
               return (
                 <div
                   key={turnKey}
-                  className={`rounded-xl border p-4 ${
-                    isYou ? "border-[#4682B4]/30 bg-[#F4F9FD]" : "border-slate-200 bg-slate-50"
+                  className={`rounded-2xl p-4 ring-1 ${
+                    isYou ? "bg-brand-50 ring-brand-200 sm:ml-12" : "bg-slate-50 ring-slate-200 sm:mr-12"
                   }`}
                 >
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div>
                       <span
-                        className={`inline-block rounded-md px-2 py-0.5 text-[11px] font-bold ${
-                          isYou ? "bg-[#4682B4] text-white" : "bg-[#FFF1A6] text-[#1E293B]"
+                        className={`chip ${
+                          isYou ? "bg-brand-600 text-white" : "chip-ink"
                         }`}
                       >
-                        {turn.speaker}
+                        {isYou ? "Bạn" : turn.speaker}
                       </span>
-                      <p className="mt-1.5 text-base font-bold text-[#1E293B]">{turn.en}</p>
+                      <p className="mt-2 text-lg leading-snug font-bold text-ink">{turn.en}</p>
                       <p className="mt-0.5 text-sm text-slate-600">{turn.vi}</p>
                     </div>
 
@@ -161,7 +136,7 @@ export function SpeakingStudio({
                       <button
                         type="button"
                         onClick={() => speakEnglish(turn.en, 0.9)}
-                        className="flex items-center gap-1 rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-[#4682B4] hover:bg-[#EAF2F8]"
+                        className="btn btn-ghost btn-sm"
                       >
                         <Volume2 className="h-3.5 w-3.5" />
                         Nghe
@@ -169,10 +144,10 @@ export function SpeakingStudio({
                       <button
                         type="button"
                         onClick={() => startCheck(turnKey, turn.en)}
-                        className={`flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-bold transition ${
+                        className={`btn btn-sm ${
                           isListening
                             ? "animate-pulse bg-rose-600 text-white"
-                            : "bg-[#FFF1A6] text-[#1E293B] hover:bg-[#f2dc6b]"
+                            : "btn-sun"
                         }`}
                       >
                         {isListening ? <MicOff className="h-3.5 w-3.5" /> : <Mic className="h-3.5 w-3.5" />}
@@ -183,7 +158,7 @@ export function SpeakingStudio({
 
                   {turn.pronunciationTip && (
                     <div className="mt-2 flex items-center gap-1.5 text-xs text-slate-500">
-                      <Sparkles className="h-3.5 w-3.5 text-[#4682B4]" />
+                      <Sparkles className="h-3.5 w-3.5 text-brand-600" />
                       <span>Mẹo nói: {turn.pronunciationTip}</span>
                     </div>
                   )}
@@ -227,10 +202,10 @@ export function SpeakingStudio({
           </div>
 
           {dlg.roleplayChallenge && (
-            <div className="mt-4 rounded-xl border border-[#F2DC6B] bg-[#FFF1A6]/60 p-4 text-sm text-[#1E293B]">
-              <div className="font-bold">Thử thách tự nói (Roleplay):</div>
+            <div className="mt-5 rounded-2xl border-l-4 border-sun-400 bg-sun-50 p-4 text-sm text-ink">
+              <div className="font-bold">Thử thách tự nói</div>
               <p className="mt-1">{dlg.roleplayChallenge.promptVi}</p>
-              <p className="mt-1 font-mono text-xs text-[#336691]">
+              <p className="mt-2 rounded-xl bg-white px-3 py-2 text-sm font-semibold text-brand-700">
                 Khung gợi ý: {dlg.roleplayChallenge.suggestedPattern}
               </p>
             </div>

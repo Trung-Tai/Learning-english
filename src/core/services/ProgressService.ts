@@ -15,6 +15,7 @@ export class ProgressService implements IProgressService {
     payload: {
       track: string;
       vocabMastered?: number;
+      masteredVocabIds?: string[];
       grammarScore?: number;
       examScore?: number;
       speakingDone?: boolean;

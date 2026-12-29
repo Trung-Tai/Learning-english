@@ -59,6 +59,7 @@ export interface ProgressDto {
   unitId: string;
   track: string;
   vocabMastered: number;
+  masteredVocabIds: string[];
   grammarScore: number;
   examScore: number;
   speakingDone: boolean;

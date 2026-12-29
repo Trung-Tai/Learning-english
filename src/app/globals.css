@@ -1,28 +1,155 @@
 @import "tailwindcss";
 
-:root {
-  --brand-blue: #4682b4;
-  --brand-blue-dark: #336691;
-  --brand-blue-soft: #eaf2f8;
-  --brand-sun: #fff1a6;
-  --brand-sun-dark: #f2dc6b;
-  --bg-canvas: #f7fafd;
-  --surface-card: #ffffff;
-  --text-main: #1e293b;
-  --text-muted: #526478;
+/*
+ * Hệ thiết kế "mực xanh & bút dạ quang trên giấy".
+ * Đổi màu toàn app chỉ cần sửa các biến trong @theme bên dưới.
+ */
+@theme {
+  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Mực và giấy */
+  --color-ink: #101a33;
+  --color-paper: #f6f4ee;
+
+  /* Xanh mực bút bi: màu hành động chính */
+  --color-brand-50: #eef3ff;
+  --color-brand-100: #dce6ff;
+  --color-brand-200: #bccfff;
+  --color-brand-300: #8faeff;
+  --color-brand-400: #5c86f5;
+  --color-brand-500: #3565e3;
+  --color-brand-600: #2450c8;
+  --color-brand-700: #1c3fa1;
+  --color-brand-800: #17337f;
+  --color-brand-900: #122863;
+
+  /* Vàng dạ quang: chỉ dùng để nhấn */
+  --color-sun-50: #fffce8;
+  --color-sun-100: #fff7bf;
+  --color-sun-200: #ffee80;
+  --color-sun-300: #ffe14d;
+  --color-sun-400: #ffd21f;
+  --color-sun-500: #edb800;
+
+  /* Xám ấm theo tông giấy, thay cho thang slate mặc định */
+  --color-slate-50: #f8f7f3;
+  --color-slate-100: #f0eee7;
+  --color-slate-200: #e5e1d7;
+  --color-slate-300: #d3cec2;
+  --color-slate-400: #a3a199;
+  --color-slate-500: #6b7080;
+  --color-slate-600: #4d5466;
+  --color-slate-700: #353d52;
+  --color-slate-800: #212a40;
+  --color-slate-900: #141c30;
+
+  --shadow-card: 0 1px 0 rgb(16 26 51 / 0.04), 0 12px 32px -20px rgb(16 26 51 / 0.28);
+  --shadow-pop: 0 22px 44px -22px rgb(16 26 51 / 0.45);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background-color: var(--bg-canvas);
-  color: var(--text-main);
-  font-family: var(--font-be-vietnam), system-ui, -apple-system, sans-serif;
+  background-color: var(--color-paper);
+  /* Chấm mờ kiểu giấy sổ tay */
+  background-image: radial-gradient(rgb(16 26 51 / 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
 }
 
-.brand-gradient {
-  background: linear-gradient(135deg, #4682b4 0%, #336691 100%);
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
 }
 
-.sun-highlight {
-  background-color: #fff1a6;
-  color: #1e293b;
+::selection {
+  background: var(--color-sun-300);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+/* Hàng cuộn ngang (menu, tab) không hiện thanh cuộn */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl border border-slate-200 bg-white shadow-card;
+  }
+
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold transition active:translate-y-px disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-sm {
+    @apply gap-1.5 px-3.5 py-1.5 text-xs;
+  }
+  .btn-primary {
+    @apply bg-brand-600 text-white shadow-sm hover:bg-brand-700;
+  }
+  .btn-ink {
+    @apply bg-ink text-white hover:bg-brand-800;
+  }
+  .btn-sun {
+    @apply bg-sun-300 text-ink hover:bg-sun-400;
+  }
+  .btn-ghost {
+    @apply border border-slate-300 bg-white text-slate-700 hover:border-ink hover:text-ink;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold whitespace-nowrap;
+  }
+  .chip-brand {
+    @apply bg-brand-50 text-brand-700;
+  }
+  .chip-sun {
+    @apply bg-sun-200 text-ink;
+  }
+  .chip-ink {
+    @apply bg-ink text-white;
+  }
+  .chip-muted {
+    @apply bg-slate-100 text-slate-600;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-100 focus:outline-none;
+  }
+
+  /* Phiên âm IPA: dùng font hệ thống có đủ ký hiệu, tránh lệch dấu trọng âm */
+  .ipa {
+    font-family: "Segoe UI", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+    @apply text-sm text-slate-500;
+  }
+
+  .eyebrow {
+    @apply text-xs font-bold tracking-[0.14em] text-brand-600 uppercase;
+  }
+
+  /* Vệt bút dạ quang dưới chữ */
+  .hl {
+    background-image: linear-gradient(
+      transparent 58%,
+      var(--color-sun-300) 58%,
+      var(--color-sun-300) 94%,
+      transparent 94%
+    );
+    padding-inline: 0.12em;
+    margin-inline: -0.12em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
 }

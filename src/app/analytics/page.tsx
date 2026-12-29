@@ -57,15 +57,15 @@ export default function AnalyticsPage() {
 
   if (!isAdmin) {
     return (
-      <div className="mx-auto max-w-md rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm">
-        <ShieldAlert className="mx-auto h-8 w-8 text-[#4682B4]" />
-        <h1 className="mt-3 text-lg font-extrabold text-[#1E293B]">Trang dành cho quản trị viên</h1>
+      <div className="card mx-auto mt-6 max-w-md p-8 text-center">
+        <ShieldAlert className="mx-auto h-8 w-8 text-brand-600" />
+        <h1 className="mt-3 text-lg font-extrabold text-ink">Trang dành cho quản trị viên</h1>
         <p className="mt-1.5 text-sm text-slate-600">
           Thống kê truy cập và thời gian sử dụng chỉ hiển thị với tài khoản admin.
         </p>
         <Link
           href={user ? "/" : "/login"}
-          className="mt-4 inline-block rounded-xl bg-[#4682B4] px-4 py-2 text-sm font-bold text-white hover:bg-[#336691]"
+          className="btn btn-primary mt-5"
         >
           {user ? "Về trang chủ" : "Đăng nhập"}
         </Link>
@@ -77,11 +77,11 @@ export default function AnalyticsPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-extrabold text-[#1E293B]">
+          <h1 className="text-3xl font-extrabold text-ink">
             Thống kê Truy cập &amp; Thời gian Sử dụng
           </h1>
           <p className="text-sm text-slate-600">
-            Dữ liệu ghi nhận trực tiếp vào PostgreSQL qua REST API (`/api/v1/analytics/...`).
+            Số liệu ghi nhận từ lượt truy cập và thời gian học của người dùng.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export default function AnalyticsPage() {
           <select
             value={days}
             onChange={(e) => setDays(Number(e.target.value))}
-            className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-700"
+            className="input w-auto py-2 font-semibold"
           >
             <option value={7}>7 ngày gần đây</option>
             <option value={14}>14 ngày gần đây</option>
@@ -98,7 +98,7 @@ export default function AnalyticsPage() {
           <button
             type="button"
             onClick={() => void loadData()}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#4682B4] px-4 py-2 text-sm font-bold text-white hover:bg-[#336691]"
+            className="btn btn-primary"
           >
             <RefreshCw className={`h-4 w-4 ${loading ? "animate-spin" : ""}`} />
             Làm mới
@@ -107,30 +107,30 @@ export default function AnalyticsPage() {
       </div>
 
       {error && (
-        <div className="rounded-2xl border border-amber-300 bg-[#FFF1A6] p-4 text-sm font-semibold text-[#1E293B]">
+        <div className="rounded-2xl border border-sun-400 bg-sun-100 p-4 text-sm font-semibold text-ink">
           {error}
         </div>
       )}
 
       {/* KPI CARDS */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+        <div className="card p-5 sm:p-6">
           <div className="flex items-center justify-between text-xs font-bold text-slate-500">
             <span>TỔNG LƯỢT TRUY CẬP</span>
-            <BarChart3 className="h-4 w-4 text-[#4682B4]" />
+            <BarChart3 className="h-4 w-4 text-brand-600" />
           </div>
-          <div className="mt-2 text-3xl font-extrabold text-[#1E293B]">
+          <div className="mt-2 text-3xl font-extrabold text-ink">
             {summary?.totalVisits ?? 0}
           </div>
           <div className="mt-1 text-xs text-slate-500">Hôm nay: {summary?.todayVisits ?? 0} lượt</div>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+        <div className="card p-5 sm:p-6">
           <div className="flex items-center justify-between text-xs font-bold text-slate-500">
             <span>NGƯỜI DÙNG DUY NHẤT</span>
-            <Users className="h-4 w-4 text-[#4682B4]" />
+            <Users className="h-4 w-4 text-brand-600" />
           </div>
-          <div className="mt-2 text-3xl font-extrabold text-[#1E293B]">
+          <div className="mt-2 text-3xl font-extrabold text-ink">
             {summary?.uniqueVisitors ?? 0}
           </div>
           <div className="mt-1 text-xs text-slate-500">
@@ -138,12 +138,12 @@ export default function AnalyticsPage() {
           </div>
         </div>
 
-        <div className="rounded-2xl border border-[#F2DC6B] bg-[#FFF1A6] p-5 shadow-xs">
-          <div className="flex items-center justify-between text-xs font-bold text-[#336691]">
+        <div className="rounded-3xl border border-sun-300 bg-sun-200 p-5 shadow-card sm:p-6">
+          <div className="flex items-center justify-between text-xs font-bold text-brand-700">
             <span>TỔNG THỜI GIAN HỌC</span>
-            <Clock className="h-4 w-4 text-[#4682B4]" />
+            <Clock className="h-4 w-4 text-brand-600" />
           </div>
-          <div className="mt-2 text-2xl font-extrabold text-[#1E293B]">
+          <div className="mt-2 text-2xl font-extrabold text-ink">
             {summary ? formatDuration(summary.totalStudySeconds) : "0 giây"}
           </div>
           <div className="mt-1 text-xs font-medium text-slate-700">
@@ -151,7 +151,7 @@ export default function AnalyticsPage() {
           </div>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+        <div className="card p-5 sm:p-6">
           <div className="flex items-center justify-between text-xs font-bold text-slate-500">
             <span>ĐANG HỌC HIỆN TẠI</span>
             <Activity className="h-4 w-4 text-emerald-600" />
@@ -165,8 +165,8 @@ export default function AnalyticsPage() {
 
       {/* BAR CHART */}
       {summary && (
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
-          <h2 className="mb-4 text-lg font-bold text-[#1E293B]">
+        <div className="card p-5 sm:p-7">
+          <h2 className="mb-4 text-lg font-bold text-ink">
             Lưu lượng truy cập &amp; Phút học theo ngày
           </h2>
           <div className="grid grid-cols-7 gap-3 pt-4">
@@ -174,15 +174,15 @@ export default function AnalyticsPage() {
               const heightPct = Math.max(8, Math.round((point.visits / maxVisits) * 100));
               return (
                 <div key={point.date} className="flex flex-col items-center gap-2">
-                  <div className="text-xs font-bold text-[#4682B4]">{point.visits} lượt</div>
-                  <div className="flex h-36 w-full items-end justify-center rounded-xl bg-[#F7FAFC] p-2">
+                  <div className="text-xs font-bold text-brand-600">{point.visits} lượt</div>
+                  <div className="flex h-36 w-full items-end justify-center rounded-xl bg-slate-50 p-2">
                     <div
                       style={{ height: `${heightPct}%` }}
-                      className="w-full max-w-[36px] rounded-t-lg bg-[#4682B4] transition-all"
+                      className="w-full max-w-[36px] rounded-t-lg bg-brand-600 transition-all"
                       title={`${point.date}: ${point.visits} lượt, ${point.studyMinutes} phút học`}
                     />
                   </div>
-                  <div className="rounded bg-[#FFF1A6] px-1.5 py-0.5 text-[10px] font-bold text-[#1E293B]">
+                  <div className="rounded bg-sun-200 px-1.5 py-0.5 text-[10px] font-bold text-ink">
                     {point.studyMinutes}p
                   </div>
                   <div className="text-[11px] font-medium text-slate-500">{point.date.slice(5)}</div>
@@ -196,8 +196,8 @@ export default function AnalyticsPage() {
       {/* TOP UNITS & RECENT SESSIONS */}
       {summary && (
         <div className="grid gap-6 lg:grid-cols-2">
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
-            <h3 className="mb-3 text-base font-bold text-[#1E293B]">Bài học được học nhiều nhất</h3>
+          <div className="card p-5 sm:p-6">
+            <h3 className="mb-3 text-base font-bold text-ink">Bài học được học nhiều nhất</h3>
             {summary.topUnits.length === 0 ? (
               <p className="text-sm text-slate-500">Chưa có phiên học bài cụ thể nào.</p>
             ) : (
@@ -205,15 +205,15 @@ export default function AnalyticsPage() {
                 {summary.topUnits.map((u) => (
                   <div
                     key={u.unitId}
-                    className="flex items-center justify-between rounded-xl bg-[#F7FAFC] px-3.5 py-2.5 text-sm"
+                    className="flex items-center justify-between rounded-xl bg-slate-50 px-3.5 py-2.5 text-sm"
                   >
                     <div>
-                      <div className="font-bold text-[#1E293B]">{u.unitId}</div>
+                      <div className="font-bold text-ink">{u.unitId}</div>
                       <div className="text-xs text-slate-500">
                         {u.track} · {u.sessionsCount} phiên học
                       </div>
                     </div>
-                    <span className="rounded-lg bg-[#FFF1A6] px-2.5 py-1 text-xs font-extrabold text-[#1E293B]">
+                    <span className="rounded-lg bg-sun-200 px-2.5 py-1 text-xs font-extrabold text-ink">
                       {formatDuration(u.totalSeconds)}
                     </span>
                   </div>
@@ -222,8 +222,8 @@ export default function AnalyticsPage() {
             )}
           </div>
 
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
-            <h3 className="mb-3 text-base font-bold text-[#1E293B]">Phiên sử dụng gần đây</h3>
+          <div className="card p-5 sm:p-6">
+            <h3 className="mb-3 text-base font-bold text-ink">Phiên sử dụng gần đây</h3>
             {summary.recentSessions.length === 0 ? (
               <p className="text-sm text-slate-500">Chưa có phiên sử dụng nào.</p>
             ) : (
@@ -234,7 +234,7 @@ export default function AnalyticsPage() {
                     className="flex items-center justify-between rounded-xl border border-slate-100 px-3.5 py-2.5 text-xs"
                   >
                     <div>
-                      <div className="flex items-center gap-2 font-bold text-[#1E293B]">
+                      <div className="flex items-center gap-2 font-bold text-ink">
                         <span>{s.userName}</span>
                         {s.isActive && (
                           <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] text-emerald-700">
@@ -246,7 +246,7 @@ export default function AnalyticsPage() {
                         {s.unitId ? `Đang học: ${s.unitId}` : "Xem trang tổng quan"}
                       </div>
                     </div>
-                    <div className="text-right font-bold text-[#4682B4]">
+                    <div className="text-right font-bold text-brand-600">
                       {formatDuration(s.durationSeconds)}
                     </div>
                   </div>

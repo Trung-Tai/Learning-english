@@ -1,6 +1,6 @@
 # EngPath — Web Học Tiếng Anh Đi Làm Cấp Tốc & Ôn Thi THPT 8+
 
-Ứng dụng Full-stack **Next.js (App Router)** + **PostgreSQL** + **Docker**, thiết kế theo nguyên lý **SOLID**, xác thực **JWT + OAuth 2.0**, chuẩn **RESTful API**, theo dõi **lượt truy cập & thời gian học**, và giao diện tối ưu với bảng màu `#4682B4` (Steel Blue) & `#FFF1A6` (Warm Sun).
+Ứng dụng Full-stack **Next.js (App Router)** + **PostgreSQL** + **Docker**, thiết kế theo nguyên lý **SOLID**, xác thực **JWT + OAuth 2.0**, chuẩn **RESTful API**, theo dõi **lượt truy cập & thời gian học**, và giao diện theo phong cách "mực xanh & bút dạ quang trên giấy" (màu và thành phần dùng chung khai báo trong `src/app/globals.css`).
 
 ---
 
@@ -37,7 +37,11 @@ docker compose up --build -d
 
 ---
 
-## 4. Tài khoản admin
+## 4. Đăng nhập & tài khoản admin
+
+Phải đăng nhập mới xem được trang chủ và bài học. Khách chỉ mở được `/login` và `/register`; đăng nhập xong sẽ quay lại đúng trang đang muốn mở.
+
+Bản chạy production (kể cả Docker) đặt cookie đăng nhập kèm cờ `Secure`, nên trình duyệt chỉ giữ đăng nhập khi mở qua `http://localhost` hoặc `https://`. Mở bằng địa chỉ IP trong mạng LAN (`http://192.168.x.x:3311`) sẽ không đăng nhập được nếu chưa có HTTPS.
 
 Đăng ký mới luôn tạo tài khoản thường. Để một tài khoản thành admin (xem được mục **Thống kê truy cập** và đồng hồ thời gian học), hãy đăng ký tài khoản đó trên web trước, rồi chạy lệnh sau trên máy có quyền truy cập database (đọc `DATABASE_URL` từ `.env`):
 
@@ -63,8 +67,8 @@ Quyền có hiệu lực ngay, chỉ cần tải lại trang. Khi chạy web b�
   - `GET /api/v1/auth/oauth/[provider]` & `/callback` — OAuth 2.0 Authorization Code (`google`, `github`)
   - `POST /api/v1/oauth/token` — Chuẩn OAuth 2.0 token endpoint (`grant_type=password | refresh_token`)
 - **Bài học & Tiến độ:**
-  - `GET /api/v1/tracks` — Lấy lộ trình Worker & THPT 8+
-  - `GET /api/v1/tracks/[track]/units/[unitId]` — Lấy nội dung chi tiết bài học
+  - `GET /api/v1/tracks` — Lấy lộ trình Worker & THPT 8+ (yêu cầu JWT)
+  - `GET /api/v1/tracks/[track]/units/[unitId]` — Lấy nội dung chi tiết bài học (yêu cầu JWT)
   - `GET /api/v1/progress`, `POST /api/v1/progress`, `PUT /api/v1/progress/[unitId]` — Lưu tiến độ & lịch sử trả lời (yêu cầu JWT)
 - **Thống kê truy cập & Thời gian học:**
   - `POST /api/v1/analytics/visit` — Ghi nhận lượt truy cập (`VisitLog`)

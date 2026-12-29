@@ -28,6 +28,7 @@ export const oauthTokenSchema = z.discriminatedUnion("grant_type", [
 export const saveProgressSchema = z.object({
   track: z.enum(["worker_fast_track", "thpt_8plus"]),
   vocabMastered: z.number().int().min(0).optional(),
+  masteredVocabIds: z.array(z.string().min(1).max(120)).max(500).optional(),
   grammarScore: z.number().int().min(0).max(100).optional(),
   examScore: z.number().int().min(0).max(100).optional(),
   speakingDone: z.boolean().optional(),

@@ -73,6 +73,7 @@ model LessonProgress {
   track            String
   unitId           String
   vocabMastered    Int       @default(0)
+  masteredVocabIds Json      @default("[]")
   grammarScore     Int       @default(0)
   examScore        Int       @default(0)
   speakingDone     Boolean   @default(false)

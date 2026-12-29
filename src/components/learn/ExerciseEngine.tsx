@@ -37,6 +37,23 @@ interface ExerciseEngineProps {
   onResult?: (questionId: string, isCorrect: boolean, selectedAnswer: string) => void;
 }
 
+/** Tên dạng bài hiển thị cho người học (thay cho mã nội bộ như "context_fill"). */
+const TYPE_LABELS: Record<string, string> = {
+  multiple_choice: "Trắc nghiệm",
+  context_fill: "Điền từ theo ngữ cảnh",
+  error_spot: "Chọn câu đúng",
+  word_family: "Từ loại",
+  word_form_mcq: "Từ loại",
+  collocation_phrasal: "Cụm từ cố định",
+  preposition_mcq: "Giới từ",
+  article_mcq: "Mạo từ",
+  gerund_mcq: "V-ing / To-V",
+  to_infinitive_mcq: "V-ing / To-V",
+  passive_mcq: "Câu bị động",
+  reduced_relative_mcq: "Rút gọn mệnh đề",
+  sentence_rewrite: "Viết lại câu",
+};
+
 function normalizeText(value: string): string {
   return value.trim().toLowerCase().replace(/\s+/g, " ");
 }
@@ -105,13 +122,13 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h3 className="text-lg font-bold text-[#1E293B]">{title}</h3>
+        <h3 className="text-2xl font-extrabold text-ink">{title}</h3>
         <div className="flex items-center gap-2">
           {wrongIds.length > 0 && !retryOnlyMode && (
             <button
               type="button"
               onClick={handleStartRetryWrong}
-              className="flex items-center gap-1.5 rounded-lg bg-[#FFF1A6] px-3 py-1.5 text-xs font-bold text-[#1E293B] shadow-sm transition hover:bg-[#f2dc6b]"
+              className="btn btn-sun btn-sm"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               Làm lại {wrongIds.length} câu sai
@@ -121,7 +138,7 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
             <button
               type="button"
               onClick={() => setRetryOnlyMode(false)}
-              className="rounded-lg border border-[#4682B4] px-3 py-1.5 text-xs font-semibold text-[#4682B4] hover:bg-[#EAF2F8]"
+              className="btn btn-ghost btn-sm"
             >
               Hiện tất cả ({exercises.length})
             </button>
@@ -130,12 +147,12 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
       </div>
 
       {retryOnlyMode && visibleExercises.length === 0 && (
-        <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-center">
+        <div className="rounded-3xl border border-emerald-200 bg-emerald-50 p-6 text-center">
           <p className="font-bold text-emerald-800">Tuyệt vời! Bạn đã sửa đúng toàn bộ câu sai.</p>
           <button
             type="button"
             onClick={() => setRetryOnlyMode(false)}
-            className="mt-3 rounded-lg bg-[#4682B4] px-4 py-1.5 text-sm font-semibold text-white"
+            className="btn btn-primary btn-sm mt-3"
           >
             Quay lại danh sách đầy đủ
           </button>
@@ -150,10 +167,10 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
           const rightOptions = [...ex.pairs].sort((a, b) => a.right.localeCompare(b.right));
 
           return (
-            <div key={ex.id} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div key={ex.id} className="card p-5 sm:p-6">
               <div className="mb-3 flex items-center justify-between">
-                <span className="rounded-md bg-[#EAF2F8] px-2.5 py-0.5 text-xs font-bold text-[#4682B4]">
-                  Ghép cặp #{idx + 1}
+                <span className="chip chip-brand">
+                  Câu {idx + 1} · Ghép cặp
                 </span>
                 <span className="text-xs font-semibold text-slate-500">
                   Đã ghép {matched.length}/{ex.pairs.length}
@@ -172,12 +189,12 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                         type="button"
                         disabled={isDone}
                         onClick={() => setSelectedLeft((prev) => ({ ...prev, [ex.id]: p.left }))}
-                        className={`w-full rounded-xl border px-3.5 py-2.5 text-left text-sm font-semibold transition ${
+                        className={`w-full cursor-pointer rounded-2xl border-2 px-4 py-3 text-left text-sm font-bold transition disabled:cursor-default ${
                           isDone
                             ? "border-emerald-300 bg-emerald-50 text-emerald-800"
                             : isActive
-                              ? "border-[#4682B4] bg-[#FFF1A6] text-[#1E293B]"
-                              : "border-slate-200 bg-slate-50 hover:border-[#4682B4]"
+                              ? "border-brand-600 bg-sun-200 text-ink"
+                              : "border-slate-200 bg-slate-50 hover:border-brand-600"
                         }`}
                       >
                         {p.left}
@@ -212,11 +229,11 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                             onResult?.(ex.id, false, `${currentLeft}->${p.right}`);
                           }
                         }}
-                        className={`w-full rounded-xl border px-3.5 py-2.5 text-left text-sm transition ${
+                        className={`w-full cursor-pointer rounded-2xl border-2 px-4 py-3 text-left text-sm transition disabled:cursor-default ${
                           isDone
                             ? "border-emerald-300 bg-emerald-50 text-emerald-800"
                             : currentLeft
-                              ? "border-slate-200 bg-white hover:border-[#4682B4] hover:bg-[#EAF2F8]"
+                              ? "border-slate-200 bg-white hover:border-brand-600 hover:bg-brand-50"
                               : "border-slate-200 bg-slate-50 text-slate-400"
                         }`}
                       >
@@ -251,13 +268,13 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
           const isCorrect = submitted && (normVal === expected || variants.includes(normVal));
 
           return (
-            <div key={ex.id} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div key={ex.id} className="card p-5 sm:p-6">
               <div className="mb-2 flex items-center justify-between">
-                <span className="rounded-md bg-[#EAF2F8] px-2.5 py-0.5 text-xs font-bold text-[#4682B4]">
-                  Gõ lại từ #{idx + 1}
+                <span className="chip chip-brand">
+                  Câu {idx + 1} · Gõ lại từ
                 </span>
                 {ex.hintFirstLetter && (
-                  <span className="rounded-md bg-[#FFF1A6] px-2 py-0.5 font-mono text-xs font-bold text-[#1E293B]">
+                  <span className="rounded-md bg-sun-200 px-2 py-0.5 font-mono text-xs font-bold text-ink">
                     Gợi ý: {ex.hintFirstLetter}
                   </span>
                 )}
@@ -281,12 +298,12 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                   disabled={submitted}
                   onChange={(e) => setTypedAnswers((prev) => ({ ...prev, [ex.id]: e.target.value }))}
                   placeholder="Nhập từ tiếng Anh..."
-                  className="min-w-[200px] flex-1 rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:border-[#4682B4] focus:outline-none"
+                  className="input min-w-[200px] flex-1"
                 />
                 {!submitted ? (
                   <button
                     type="submit"
-                    className="rounded-xl bg-[#4682B4] px-4 py-2 text-sm font-bold text-white hover:bg-[#336691]"
+                    className="btn btn-primary"
                   >
                     Kiểm tra
                   </button>
@@ -297,7 +314,7 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                       setTypedSubmitted((prev) => ({ ...prev, [ex.id]: false }));
                       setTypedAnswers((prev) => ({ ...prev, [ex.id]: "" }));
                     }}
-                    className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50"
+                    className="btn btn-ghost btn-sm"
                   >
                     Thử lại
                   </button>
@@ -326,13 +343,13 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
           const isCorrect = submitted && normalizeText(built) === normalizeText(ex.answerSentence ?? "");
 
           return (
-            <div key={ex.id} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-              <span className="rounded-md bg-[#EAF2F8] px-2.5 py-0.5 text-xs font-bold text-[#4682B4]">
-                Sắp xếp câu #{idx + 1}
+            <div key={ex.id} className="card p-5 sm:p-6">
+              <span className="chip chip-brand">
+                Câu {idx + 1} · Sắp xếp câu
               </span>
               <p className="mt-2 mb-3 text-sm font-semibold text-slate-800">{ex.instruction}</p>
 
-              <div className="mb-3 min-h-[48px] rounded-xl border-2 border-dashed border-[#4682B4]/40 bg-[#F7FAFC] p-3">
+              <div className="mb-3 min-h-[56px] rounded-2xl border-2 border-dashed border-brand-300 bg-brand-50/50 p-3">
                 {picked.length === 0 ? (
                   <span className="text-xs text-slate-400">Bấm vào các mảnh từ bên dưới để ghép câu...</span>
                 ) : (
@@ -348,7 +365,7 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                             [ex.id]: (prev[ex.id] ?? []).filter((_, p) => p !== pos),
                           }))
                         }
-                        className="rounded-lg bg-[#FFF1A6] px-3 py-1 text-sm font-bold text-[#1E293B] shadow-sm"
+                        className="cursor-pointer rounded-xl bg-sun-300 px-3.5 py-1.5 text-sm font-bold text-ink shadow-sm"
                       >
                         {ex.scrambledWords![chipIdx]}
                       </button>
@@ -371,10 +388,10 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                           [ex.id]: [...(prev[ex.id] ?? []), chipIdx],
                         }))
                       }
-                      className={`rounded-lg border px-3 py-1.5 text-sm font-semibold transition ${
+                      className={`cursor-pointer rounded-xl border-2 px-3.5 py-1.5 text-sm font-semibold transition disabled:cursor-default ${
                         used
                           ? "border-slate-200 bg-slate-100 text-slate-300"
-                          : "border-slate-300 bg-white text-slate-800 hover:border-[#4682B4] hover:bg-[#EAF2F8]"
+                          : "border-slate-300 bg-white text-slate-800 hover:border-brand-600 hover:bg-brand-50"
                       }`}
                     >
                       {word}
@@ -395,14 +412,14 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                         onResult?.(ex.id, ok, built);
                         if (ex.sentenceCompleted) speakEnglish(ex.sentenceCompleted);
                       }}
-                      className="rounded-xl bg-[#4682B4] px-4 py-2 text-sm font-bold text-white disabled:opacity-40"
+                      className="btn btn-primary"
                     >
                       Kiểm tra câu
                     </button>
                     <button
                       type="button"
                       onClick={() => setWordChipsState((prev) => ({ ...prev, [ex.id]: [] }))}
-                      className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-600"
+                      className="btn btn-ghost btn-sm"
                     >
                       Xếp lại
                     </button>
@@ -414,7 +431,7 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                       setWordOrderSubmitted((prev) => ({ ...prev, [ex.id]: false }));
                       setWordChipsState((prev) => ({ ...prev, [ex.id]: [] }));
                     }}
-                    className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-600"
+                    className="btn btn-ghost btn-sm"
                   >
                     Làm lại câu này
                   </button>
@@ -443,16 +460,16 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
           answered && !isCorrect && ex.whyWrong ? ex.whyWrong[String(chosen)] : undefined;
 
         return (
-          <div key={ex.id} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+          <div key={ex.id} className="card p-5 sm:p-6">
             <div className="mb-2 flex items-center justify-between">
-              <span className="rounded-md bg-[#EAF2F8] px-2.5 py-0.5 text-xs font-bold text-[#4682B4]">
-                Câu #{idx + 1} · {ex.type}
+              <span className="chip chip-brand">
+                Câu {idx + 1} · {TYPE_LABELS[ex.type] ?? "Trắc nghiệm"}
               </span>
               {ex.sentenceCompleted && (
                 <button
                   type="button"
                   onClick={() => speakEnglish(ex.sentenceCompleted!)}
-                  className="flex items-center gap-1 rounded-lg px-2 py-1 text-xs font-semibold text-[#4682B4] hover:bg-[#EAF2F8]"
+                  className="flex cursor-pointer items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold text-brand-700 hover:bg-brand-50"
                 >
                   <Volume2 className="h-3.5 w-3.5" />
                   Nghe mẫu
@@ -460,13 +477,13 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
               )}
             </div>
 
-            <p className="mb-4 whitespace-pre-line text-base font-semibold text-[#1E293B]">{ex.question}</p>
+            <p className="mb-4 whitespace-pre-line text-lg leading-snug font-bold text-ink">{ex.question}</p>
 
             <div className="grid gap-2.5 sm:grid-cols-2">
               {(ex.options ?? []).map((opt, optIdx) => {
                 const isThisChosen = chosen === optIdx;
                 const isThisRight = optIdx === ex.answerIndex;
-                let style = "border-slate-200 bg-white text-slate-800 hover:border-[#4682B4] hover:bg-[#EAF2F8]";
+                let style = "border-slate-200 bg-white text-slate-800 hover:border-brand-600 hover:bg-brand-50";
                 if (answered) {
                   if (isThisRight) {
                     style = "border-emerald-500 bg-emerald-50 text-emerald-900 font-bold";
@@ -488,9 +505,9 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                       onResult?.(ex.id, ok, opt);
                       if (ex.sentenceCompleted) speakEnglish(ex.sentenceCompleted);
                     }}
-                    className={`flex items-center gap-2.5 rounded-xl border px-3.5 py-2.5 text-left text-sm transition ${style}`}
+                    className={`flex cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-[15px] font-medium transition disabled:cursor-default ${style}`}
                   >
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-100 text-xs font-bold text-slate-700">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white text-xs font-extrabold text-slate-700 shadow-card">
                       {String.fromCharCode(65 + optIdx)}
                     </span>
                     <span>{opt}</span>
@@ -538,8 +555,8 @@ export function FeedbackBanner({
 }) {
   return (
     <div
-      className={`mt-4 rounded-xl border p-4 text-sm ${
-        isCorrect ? "border-emerald-200 bg-emerald-50" : "border-amber-300 bg-[#FFFDF0]"
+      className={`mt-4 rounded-2xl border p-4 text-sm ${
+        isCorrect ? "border-emerald-200 bg-emerald-50" : "border-amber-300 bg-sun-50"
       }`}
     >
       <div className="flex items-start justify-between gap-3">
@@ -554,7 +571,7 @@ export function FeedbackBanner({
               <XCircle className="h-5 w-5 text-rose-600" />
               <span className="text-rose-700">
                 Chưa đúng — Đáp án đúng là{" "}
-                <span className="rounded bg-[#FFF1A6] px-1.5 py-0.5 text-[#1E293B]">
+                <span className="rounded bg-sun-200 px-1.5 py-0.5 text-ink">
                   {correctAnswerDisplay}
                 </span>
               </span>
@@ -565,7 +582,7 @@ export function FeedbackBanner({
           <button
             type="button"
             onClick={onSpeak}
-            className="flex shrink-0 items-center gap-1 rounded-lg bg-[#4682B4] px-2.5 py-1 text-xs font-semibold text-white hover:bg-[#336691]"
+            className="btn btn-primary btn-sm shrink-0"
           >
             <Volume2 className="h-3.5 w-3.5" />
             Nghe câu đúng
@@ -574,20 +591,20 @@ export function FeedbackBanner({
       </div>
 
       {sentenceCompleted && (
-        <div className="mt-2.5 rounded-lg bg-white p-2.5 shadow-xs">
-          <div className="font-semibold text-[#1E293B]">Câu hoàn chỉnh: {sentenceCompleted}</div>
+        <div className="mt-3 rounded-xl bg-white p-3">
+          <div className="font-semibold text-ink">Câu hoàn chỉnh: {sentenceCompleted}</div>
           {sentenceVi && <div className="mt-0.5 text-slate-600">Nghĩa: {sentenceVi}</div>}
         </div>
       )}
 
       {whyWrongSelected && (
-        <div className="mt-2 rounded-lg bg-rose-50 px-3 py-2 text-xs font-medium text-rose-800">
+        <div className="mt-2.5 rounded-xl bg-rose-50 px-3 py-2 text-sm font-medium text-rose-800">
           <strong>Vì sao lựa chọn của bạn chưa đúng:</strong> {whyWrongSelected}
         </div>
       )}
 
       {explanationVi && (
-        <div className="mt-2 text-xs leading-relaxed text-slate-700">
+        <div className="mt-2.5 text-sm leading-relaxed text-slate-700">
           <strong>Giải thích:</strong> {explanationVi}
         </div>
       )}

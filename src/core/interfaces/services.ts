@@ -34,6 +34,7 @@ export interface IAuthService {
   login(input: { email: string; password: string; scope?: string }): Promise<AuthTokenResponse>;
   refresh(rawRefreshToken: string): Promise<AuthTokenResponse>;
   logout(rawRefreshToken?: string): Promise<void>;
+  isRefreshTokenActive(rawRefreshToken: string): Promise<boolean>;
   getCurrentUser(userId: string): Promise<SafeUserDto>;
   loginWithOAuth(profile: OAuthUserProfile): Promise<AuthTokenResponse>;
 }
@@ -52,6 +53,7 @@ export interface IProgressService {
     payload: {
       track: string;
       vocabMastered?: number;
+      masteredVocabIds?: string[];
       grammarScore?: number;
       examScore?: number;
       speakingDone?: boolean;

@@ -43,6 +43,7 @@ export interface IProgressRepository {
     data: {
       track: string;
       vocabMastered?: number;
+      masteredVocabIds?: string[];
       grammarScore?: number;
       examScore?: number;
       speakingDone?: boolean;
