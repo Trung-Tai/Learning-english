@@ -1,0 +1,614 @@
+{
+  "unitId": "worker-u11",
+  "track": "worker_fast_track",
+  "stage": 5,
+  "level": "B1",
+  "title": "Chăm sóc khách hàng & Xử lý phàn nàn",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng chăm sóc khách hàng, xin lỗi và đưa ra hướng xử lý chuyên nghiệp, và tường thuật lại lời khách bằng said / told / asked.",
+  "vocabulary": [
+    {
+      "id": "w11-complaint",
+      "word": "complaint",
+      "ipa": "/kəmˈpleɪnt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "lời phàn nàn, khiếu nại",
+      "collocations": ["make a complaint", "handle a complaint"],
+      "exampleEn": "We received a complaint about the delivery.",
+      "exampleVi": "Chúng tôi nhận được một khiếu nại về việc giao hàng.",
+      "audioFile": "audio/worker/u11/complaint.mp3"
+    },
+    {
+      "id": "w11-refund",
+      "word": "refund",
+      "ipa": "/ˈriː.fʌnd/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "khoản hoàn tiền",
+      "collocations": ["get a refund", "a full refund"],
+      "exampleEn": "The customer asked for a full refund.",
+      "exampleVi": "Khách hàng yêu cầu hoàn tiền toàn bộ.",
+      "audioFile": "audio/worker/u11/refund.mp3"
+    },
+    {
+      "id": "w11-exchange",
+      "word": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pos": "verb / noun",
+      "level": "B1",
+      "meaningVi": "đổi (hàng); sự trao đổi",
+      "collocations": ["exchange a product", "exchange it for another one"],
+      "exampleEn": "You can exchange this shirt for a bigger size.",
+      "exampleVi": "Anh/chị có thể đổi áo này lấy cỡ lớn hơn.",
+      "audioFile": "audio/worker/u11/exchange.mp3"
+    },
+    {
+      "id": "w11-replacement",
+      "word": "replacement",
+      "ipa": "/rɪˈpleɪs.mənt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "hàng đổi mới, sự thay thế",
+      "collocations": ["send a replacement", "a free replacement"],
+      "exampleEn": "We will send you a replacement tomorrow.",
+      "exampleVi": "Ngày mai chúng tôi sẽ gửi anh/chị sản phẩm thay thế.",
+      "audioFile": "audio/worker/u11/replacement.mp3"
+    },
+    {
+      "id": "w11-warranty",
+      "word": "warranty",
+      "ipa": "/ˈwɔːr.ən.ti/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "bảo hành",
+      "collocations": ["under warranty", "a one-year warranty"],
+      "exampleEn": "This laptop has a two-year warranty.",
+      "exampleVi": "Chiếc laptop này được bảo hành hai năm.",
+      "audioFile": "audio/worker/u11/warranty.mp3"
+    },
+    {
+      "id": "w11-receipt",
+      "word": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "biên lai, hóa đơn bán lẻ",
+      "collocations": ["keep the receipt", "show your receipt"],
+      "exampleEn": "Do you still have the receipt?",
+      "exampleVi": "Anh/chị còn giữ biên lai không ạ?",
+      "audioFile": "audio/worker/u11/receipt.mp3"
+    },
+    {
+      "id": "w11-defective",
+      "word": "defective",
+      "ipa": "/dɪˈfek.tɪv/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "bị lỗi (sản phẩm)",
+      "collocations": ["a defective product", "a defective part"],
+      "exampleEn": "We are sorry that the product was defective.",
+      "exampleVi": "Chúng tôi xin lỗi vì sản phẩm bị lỗi.",
+      "audioFile": "audio/worker/u11/defective.mp3"
+    },
+    {
+      "id": "w11-inconvenience",
+      "word": "inconvenience",
+      "ipa": "/ˌɪn.kənˈviː.ni.əns/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "sự bất tiện",
+      "collocations": ["apologize for the inconvenience", "cause inconvenience"],
+      "exampleEn": "We apologize for the inconvenience.",
+      "exampleVi": "Chúng tôi xin lỗi vì sự bất tiện này.",
+      "audioFile": "audio/worker/u11/inconvenience.mp3"
+    },
+    {
+      "id": "w11-satisfied",
+      "word": "satisfied",
+      "ipa": "/ˈsæt.ɪs.faɪd/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "hài lòng",
+      "collocations": ["satisfied with the service", "a satisfied customer"],
+      "exampleEn": "Most customers are satisfied with our service.",
+      "exampleVi": "Đa số khách hàng hài lòng với dịch vụ của chúng tôi.",
+      "audioFile": "audio/worker/u11/satisfied.mp3"
+    },
+    {
+      "id": "w11-policy",
+      "word": "policy",
+      "ipa": "/ˈpɑː.lə.si/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "chính sách",
+      "collocations": ["return policy", "company policy"],
+      "exampleEn": "Our return policy is 30 days.",
+      "exampleVi": "Chính sách đổi trả của chúng tôi là 30 ngày.",
+      "audioFile": "audio/worker/u11/policy.mp3"
+    },
+    {
+      "id": "w11-discount",
+      "word": "discount",
+      "ipa": "/ˈdɪs.kaʊnt/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "khoản giảm giá",
+      "collocations": ["offer a discount", "a 10% discount"],
+      "exampleEn": "We can offer you a 10% discount on your next order.",
+      "exampleVi": "Chúng tôi có thể giảm giá 10% cho đơn hàng tiếp theo.",
+      "audioFile": "audio/worker/u11/discount.mp3"
+    },
+    {
+      "id": "w11-purchase",
+      "word": "purchase",
+      "ipa": "/ˈpɜːr.tʃəs/",
+      "pos": "noun / verb",
+      "level": "B1",
+      "meaningVi": "món hàng đã mua; mua (trang trọng)",
+      "collocations": ["make a purchase", "date of purchase"],
+      "exampleEn": "Thank you for your purchase.",
+      "exampleVi": "Cảm ơn anh/chị đã mua hàng.",
+      "audioFile": "audio/worker/u11/purchase.mp3"
+    },
+    {
+      "id": "w11-delivery",
+      "word": "delivery",
+      "ipa": "/dɪˈlɪv.ər.i/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "việc giao hàng",
+      "collocations": ["free delivery", "a late delivery"],
+      "exampleEn": "Delivery takes two to three days.",
+      "exampleVi": "Giao hàng mất hai đến ba ngày.",
+      "audioFile": "audio/worker/u11/delivery.mp3"
+    },
+    {
+      "id": "w11-out-of-stock",
+      "word": "out of stock",
+      "ipa": "/aʊt əv stɑːk/",
+      "pos": "phrase",
+      "level": "B1",
+      "meaningVi": "hết hàng",
+      "collocations": ["be out of stock", "temporarily out of stock"],
+      "exampleEn": "I'm sorry, this color is out of stock.",
+      "exampleVi": "Rất tiếc, màu này đã hết hàng.",
+      "audioFile": "audio/worker/u11/out-of-stock.mp3"
+    },
+    {
+      "id": "w11-patient",
+      "word": "patient",
+      "ipa": "/ˈpeɪ.ʃənt/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "kiên nhẫn",
+      "collocations": ["be patient with", "stay patient"],
+      "exampleEn": "Stay patient when a customer is angry.",
+      "exampleVi": "Hãy giữ kiên nhẫn khi khách hàng tức giận.",
+      "audioFile": "audio/worker/u11/patient.mp3"
+    },
+    {
+      "id": "w11-look-into",
+      "word": "look into",
+      "ipa": "/lʊk ˈɪn.tuː/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "tìm hiểu, xem xét (vấn đề)",
+      "collocations": ["look into the problem", "look into it right away"],
+      "exampleEn": "I will look into this right away.",
+      "exampleVi": "Tôi sẽ xem xét việc này ngay.",
+      "audioFile": "audio/worker/u11/look-into.mp3"
+    },
+    {
+      "id": "w11-make-sure",
+      "word": "make sure",
+      "ipa": "/meɪk ʃʊr/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "đảm bảo, chắc chắn rằng",
+      "collocations": ["make sure it works", "make sure that"],
+      "exampleEn": "I'll make sure it doesn't happen again.",
+      "exampleVi": "Tôi sẽ đảm bảo việc này không tái diễn.",
+      "audioFile": "audio/worker/u11/make-sure.mp3"
+    },
+    {
+      "id": "w11-compensate",
+      "word": "compensate",
+      "ipa": "/ˈkɑːm.pən.seɪt/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "đền bù, bồi thường",
+      "collocations": ["compensate the customer", "compensate for the delay"],
+      "exampleEn": "We would like to compensate you for the delay.",
+      "exampleVi": "Chúng tôi muốn đền bù cho anh/chị vì sự chậm trễ.",
+      "audioFile": "audio/worker/u11/compensate.mp3"
+    },
+    {
+      "id": "w11-loyal",
+      "word": "loyal",
+      "ipa": "/ˈlɔɪ.əl/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "trung thành",
+      "collocations": ["a loyal customer", "stay loyal to a brand"],
+      "exampleEn": "She has been a loyal customer for five years.",
+      "exampleVi": "Cô ấy là khách hàng trung thành suốt năm năm.",
+      "audioFile": "audio/worker/u11/loyal.mp3"
+    },
+    {
+      "id": "w11-rating",
+      "word": "rating",
+      "ipa": "/ˈreɪ.tɪŋ/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "điểm đánh giá",
+      "collocations": ["a five-star rating", "a low rating"],
+      "exampleEn": "Our app has a high rating.",
+      "exampleVi": "Ứng dụng của chúng tôi có điểm đánh giá cao.",
+      "audioFile": "audio/worker/u11/rating.mp3"
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"shirt","ipa":"/ʃɜːrt/","partOfSpeech":"n","meaningVi":"áo sơ mi, áo","section":"vocabulary","exampleEn":"You can exchange this shirt for a bigger size.","exampleVi":"Anh/chị có thể đổi áo này lấy cỡ lớn hơn."},
+    {"word":"size","ipa":"/saɪz/","partOfSpeech":"n","meaningVi":"kích cỡ","section":"vocabulary","exampleEn":"You can exchange this shirt for a bigger size.","exampleVi":"Anh/chị có thể đổi áo này lấy cỡ lớn hơn."},
+    {"word":"under","ipa":"/ˈʌn.dər/","partOfSpeech":"prep","meaningVi":"dưới; đang trong (under warranty = còn bảo hành)","section":"vocabulary","exampleEn":"Your laptop is still under ______, so the repair is free.","exampleVi":"Laptop của anh/chị vẫn còn bảo hành nên sửa miễn phí."},
+    {"word":"show","ipa":"/ʃoʊ/","partOfSpeech":"v","meaningVi":"cho thấy, cho xem","pastForm":"showed","section":"vocabulary","exampleEn":"show your receipt"},
+    {"word":"return","ipa":"/rɪˈtɜːrn/","partOfSpeech":"n/v","meaningVi":"sự trả lại; trả lại, quay lại","pastForm":"returned","section":"vocabulary","exampleEn":"Our return policy is 30 days.","exampleVi":"Chính sách đổi trả của chúng tôi là 30 ngày."},
+    {"word":"offer","ipa":"/ˈɔː.fər/","partOfSpeech":"v/n","meaningVi":"đưa ra, đề nghị; lời đề nghị","pastForm":"offered","section":"vocabulary","exampleEn":"We can offer you a 10% discount on your next order.","exampleVi":"Chúng tôi có thể giảm giá 10% cho đơn hàng tiếp theo."},
+    {"word":"color","ipa":"/ˈkʌl.ər/","partOfSpeech":"n","meaningVi":"màu sắc","section":"vocabulary","exampleEn":"I'm sorry, this color is out of stock.","exampleVi":"Rất tiếc, màu này đã hết hàng."},
+    {"word":"temporarily","ipa":"/ˌtem.pəˈrer.ə.li/","partOfSpeech":"adv","meaningVi":"một cách tạm thời","section":"vocabulary","exampleEn":"temporarily out of stock"},
+    {"word":"brand","ipa":"/brænd/","partOfSpeech":"n","meaningVi":"thương hiệu (brand new = mới tinh)","section":"vocabulary","exampleEn":"stay loyal to a brand"},
+    {"word":"star","ipa":"/stɑːr/","partOfSpeech":"n","meaningVi":"ngôi sao","section":"vocabulary","exampleEn":"a five-star rating"},
+    {"word":"low","ipa":"/loʊ/","partOfSpeech":"adj","meaningVi":"thấp","section":"vocabulary","exampleEn":"a low rating"},
+    {"word":"repair","ipa":"/rɪˈper/","partOfSpeech":"n/v","meaningVi":"việc sửa chữa; sửa chữa","pastForm":"repaired","section":"vocabulary","exampleEn":"Your laptop is still under ______, so the repair is free.","exampleVi":"Laptop của anh/chị vẫn còn bảo hành nên sửa miễn phí."},
+    {"word":"package","ipa":"/ˈpæk.ɪdʒ/","partOfSpeech":"n","meaningVi":"gói hàng","section":"grammar","exampleEn":"The customer ______ me that the package was late.","exampleVi":"Khách nói với tôi rằng gói hàng bị trễ."},
+    {"word":"prefer","ipa":"/prɪˈfɜːr/","partOfSpeech":"v","meaningVi":"thích hơn","pastForm":"preferred","section":"speaking","exampleEn":"I'd prefer a replacement, please.","exampleVi":"Tôi muốn đổi cái mới."}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv11-01",
+      "type": "matching",
+      "instruction": "Ghép từ về đổi trả hàng với nghĩa:",
+      "pairs": [
+        { "left": "refund", "right": "khoản hoàn tiền", "meaningVi": "get a refund", "exampleEn": "The customer asked for a full refund." },
+        { "left": "replacement", "right": "hàng đổi mới, sự thay thế", "meaningVi": "send a replacement", "exampleEn": "We will send you a replacement tomorrow." },
+        { "left": "warranty", "right": "bảo hành", "meaningVi": "under warranty", "exampleEn": "This laptop has a two-year warranty." },
+        { "left": "receipt", "right": "biên lai, hóa đơn bán lẻ", "meaningVi": "keep the receipt", "exampleEn": "Do you still have the receipt?" },
+        { "left": "policy", "right": "chính sách", "meaningVi": "return policy", "exampleEn": "Our return policy is 30 days." },
+        { "left": "out of stock", "right": "hết hàng", "meaningVi": "be out of stock", "exampleEn": "I'm sorry, this color is out of stock." }
+      ]
+    },
+    {
+      "id": "wv11-02",
+      "type": "matching",
+      "instruction": "Ghép từ về cảm nhận và cách xử lý với nghĩa:",
+      "pairs": [
+        { "left": "complaint", "right": "lời phàn nàn, khiếu nại", "meaningVi": "make a complaint", "exampleEn": "We received a complaint about the delivery." },
+        { "left": "satisfied", "right": "hài lòng", "meaningVi": "satisfied with the service", "exampleEn": "Most customers are satisfied with our service." },
+        { "left": "patient", "right": "kiên nhẫn", "meaningVi": "be patient with", "exampleEn": "Stay patient when a customer is angry." },
+        { "left": "look into", "right": "tìm hiểu, xem xét (vấn đề)", "meaningVi": "look into the problem", "exampleEn": "I will look into this right away." },
+        { "left": "compensate", "right": "đền bù, bồi thường", "meaningVi": "compensate the customer", "exampleEn": "We would like to compensate you for the delay." },
+        { "left": "loyal", "right": "trung thành", "meaningVi": "a loyal customer", "exampleEn": "She has been a loyal customer for five years." }
+      ]
+    },
+    {
+      "id": "wv11-03",
+      "type": "context_fill",
+      "question": "We are very sorry for the ______. A new one will arrive tomorrow.",
+      "options": ["discount", "inconvenience", "policy", "rating"],
+      "answerIndex": 1,
+      "sentenceCompleted": "We are very sorry for the inconvenience. A new one will arrive tomorrow.",
+      "sentenceVi": "Chúng tôi rất xin lỗi vì sự bất tiện này. Sản phẩm mới sẽ đến vào ngày mai.",
+      "explanationVi": "Câu xin lỗi chuẩn trong dịch vụ khách hàng: 'We are sorry / We apologize for the inconvenience'.",
+      "whyWrong": {
+        "0": "'discount' nghĩa là \"khoản giảm giá\", không hợp nghĩa câu này.",
+        "2": "'policy' nghĩa là \"chính sách\", không hợp nghĩa câu này.",
+        "3": "'rating' nghĩa là \"điểm đánh giá\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv11-04",
+      "type": "context_fill",
+      "question": "The screen doesn't turn on. I think this phone is ______.",
+      "options": ["defective", "loyal", "patient", "satisfied"],
+      "answerIndex": 0,
+      "sentenceCompleted": "The screen doesn't turn on. I think this phone is defective.",
+      "sentenceVi": "Màn hình không lên. Tôi nghĩ điện thoại này bị lỗi.",
+      "explanationVi": "'defective' dùng cho sản phẩm bị lỗi từ khâu sản xuất.",
+      "whyWrong": {
+        "1": "'loyal' nghĩa là \"trung thành\", không hợp nghĩa câu này.",
+        "2": "'patient' nghĩa là \"kiên nhẫn\", không hợp nghĩa câu này.",
+        "3": "'satisfied' nghĩa là \"hài lòng\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv11-05",
+      "type": "context_fill",
+      "question": "Your laptop is still under ______, so the repair is free.",
+      "options": ["purchase", "delivery", "complaint", "warranty"],
+      "answerIndex": 3,
+      "sentenceCompleted": "Your laptop is still under warranty, so the repair is free.",
+      "sentenceVi": "Laptop của anh/chị vẫn còn bảo hành nên sửa miễn phí.",
+      "explanationVi": "Cụm cố định: 'under warranty' = còn trong thời hạn bảo hành.",
+      "whyWrong": {
+        "0": "'purchase' nghĩa là \"món hàng đã mua; mua (trang trọng)\", không hợp nghĩa câu này.",
+        "1": "'delivery' nghĩa là \"việc giao hàng\", không hợp nghĩa câu này.",
+        "2": "'complaint' nghĩa là \"lời phàn nàn, khiếu nại\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv11-06",
+      "type": "context_fill",
+      "question": "Thank you for telling us. I'll ______ the problem and call you this afternoon.",
+      "options": ["exchange", "compensate", "purchase", "look into"],
+      "answerIndex": 3,
+      "sentenceCompleted": "Thank you for telling us. I'll look into the problem and call you this afternoon.",
+      "sentenceVi": "Cảm ơn anh/chị đã cho biết. Tôi sẽ xem xét vấn đề và gọi lại chiều nay.",
+      "explanationVi": "'look into a problem' = tìm hiểu, điều tra vấn đề.",
+      "whyWrong": {
+        "0": "'exchange' nghĩa là \"đổi (hàng); sự trao đổi\", không hợp nghĩa câu này.",
+        "1": "'compensate' nghĩa là \"đền bù, bồi thường\", không hợp nghĩa câu này.",
+        "2": "'purchase' nghĩa là \"món hàng đã mua; mua (trang trọng)\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv11-07",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'khoản hoàn tiền'",
+      "hintFirstLetter": "r_____",
+      "answer": "refund",
+      "acceptVariants": ["refund"],
+      "sentenceCompleted": "The customer asked for a full refund.",
+      "sentenceVi": "Khách hàng yêu cầu hoàn tiền toàn bộ.",
+      "explanationVi": "refund (/ˈriː.fʌnd/) = khoản hoàn tiền."
+    },
+    {
+      "id": "wv11-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'lời phàn nàn, khiếu nại'",
+      "hintFirstLetter": "c________",
+      "answer": "complaint",
+      "acceptVariants": ["complaint"],
+      "sentenceCompleted": "We received a complaint about the delivery.",
+      "sentenceVi": "Chúng tôi nhận được một khiếu nại về việc giao hàng.",
+      "explanationVi": "complaint (/kəmˈpleɪnt/) = lời phàn nàn, khiếu nại."
+    }
+  ],
+  "grammar": {
+    "id": "g-reported-speech",
+    "title": "Câu tường thuật: thuật lại lời khách cho đồng nghiệp",
+    "summary": "Khi kể lại lời người khác, tiếng Anh thường lùi động từ về một thì trong quá khứ (is -> was, will -> would, can -> could) và đổi 'I/my' cho đúng người.",
+    "tenses": [
+      {
+        "name": "Thuật lại câu kể: said / told",
+        "formulas": {
+          "pattern": "S + said (that) + S + V (lùi thì)   |   S + told + người nghe + (that) + S + V (lùi thì)"
+        },
+        "whenToUse": [
+          {
+            "situation": "Khách nói: \"The box is broken.\"",
+            "en": "The customer said that the box was broken.",
+            "vi": "Khách nói rằng cái hộp bị vỡ."
+          },
+          {
+            "situation": "Khách nói: \"I will wait until Friday.\"",
+            "en": "She told me that she would wait until Friday.",
+            "vi": "Chị ấy nói với tôi rằng chị ấy sẽ đợi đến thứ Sáu."
+          }
+        ]
+      },
+      {
+        "name": "Thuật lại câu hỏi và lời yêu cầu: asked",
+        "formulas": {
+          "question": "S + asked (+ người) + if / từ để hỏi + S + V (lùi thì)",
+          "pattern": "S + asked + người + to + V  (yêu cầu ai làm gì)"
+        },
+        "whenToUse": [
+          {
+            "situation": "Khách hỏi: \"Can I get a refund?\"",
+            "en": "He asked if he could get a refund.",
+            "vi": "Anh ấy hỏi liệu có được hoàn tiền không."
+          },
+          {
+            "situation": "Khách yêu cầu: \"Please call me back.\"",
+            "en": "She asked us to call her back.",
+            "vi": "Chị ấy yêu cầu chúng ta gọi lại."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng 'said me' và KHÔNG dùng 'told that' thiếu người nghe",
+        "explanation": "'say' không đi thẳng với người nghe; 'tell' thì bắt buộc phải có người nghe ngay sau.",
+        "wrong": "The client said me that he was busy. / He told that he was busy.",
+        "right": "The client said that he was busy. / He told me that he was busy."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg11-01",
+        "type": "multiple_choice",
+        "question": "The customer ______ me that the package was late.",
+        "options": ["said", "told", "spoke", "talked"],
+        "answerIndex": 1,
+        "sentenceCompleted": "The customer told me that the package was late.",
+        "sentenceVi": "Khách nói với tôi rằng gói hàng bị trễ.",
+        "explanationVi": "Có người nghe 'me' đứng ngay sau -> dùng 'told'.",
+        "whyWrong": {
+          "0": "'said' không đi thẳng với người nghe (sai: said me).",
+          "2": "'spoke' phải đi với 'to': spoke to me.",
+          "3": "'talked' phải đi với 'to' và không nối với 'that'."
+        }
+      },
+      {
+        "id": "wg11-02",
+        "type": "multiple_choice",
+        "question": "\"I want a refund.\" -> She said that she ______ a refund.",
+        "options": ["wants to", "wanting", "wanted", "will want"],
+        "answerIndex": 2,
+        "sentenceCompleted": "She said that she wanted a refund.",
+        "sentenceVi": "Chị ấy nói rằng chị ấy muốn được hoàn tiền.",
+        "explanationVi": "Lùi thì: 'want' (hiện tại đơn) -> 'wanted' (quá khứ đơn).",
+        "whyWrong": {
+          "0": "Sai cả thì lẫn cấu trúc: sau 'wants to' phải là động từ.",
+          "1": "'wanting' thiếu 'to be' và không làm động từ chính.",
+          "3": "'will want' sai nghĩa: khách muốn ngay lúc nói."
+        }
+      },
+      {
+        "id": "wg11-03",
+        "type": "multiple_choice",
+        "question": "\"Can I exchange it?\" -> He asked ______ he could exchange it.",
+        "options": ["that", "if", "do", "what"],
+        "answerIndex": 1,
+        "sentenceCompleted": "He asked if he could exchange it.",
+        "sentenceVi": "Anh ấy hỏi liệu có thể đổi hàng không.",
+        "explanationVi": "Thuật lại câu hỏi Yes/No dùng 'if' (hoặc 'whether').",
+        "whyWrong": {
+          "0": "'that' dùng để thuật lại câu kể, không dùng cho câu hỏi.",
+          "2": "Không dùng trợ động từ để nối.",
+          "3": "'what' hỏi về sự vật, trong khi đây là câu hỏi có/không."
+        }
+      },
+      {
+        "id": "wg11-04",
+        "type": "multiple_choice",
+        "question": "The manager asked us ______ the customer today.",
+        "options": ["call", "calling", "to call", "called"],
+        "answerIndex": 2,
+        "sentenceCompleted": "The manager asked us to call the customer today.",
+        "sentenceVi": "Quản lý yêu cầu chúng tôi gọi cho khách trong hôm nay.",
+        "explanationVi": "'ask someone to do something' = yêu cầu ai làm gì.",
+        "whyWrong": {
+          "0": "Thiếu 'to' trước động từ.",
+          "1": "'ask someone' không đi với V-ing.",
+          "3": "'called' là quá khứ, sai cấu trúc sau 'asked us'."
+        }
+      },
+      {
+        "id": "wg11-05",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp:",
+        "options": [
+          "He said me that he was angry.",
+          "He told that he was angry.",
+          "He told me that he was angry.",
+          "He told to me that he was angry."
+        ],
+        "answerIndex": 2,
+        "sentenceCompleted": "He told me that he was angry.",
+        "sentenceVi": "Anh ấy nói với tôi rằng anh ấy đang bực.",
+        "explanationVi": "'tell + người nghe + that...'.",
+        "whyWrong": {
+          "0": "'said' không đi thẳng với 'me'.",
+          "1": "'told' thiếu người nghe.",
+          "3": "'told' không đi với 'to'."
+        }
+      },
+      {
+        "id": "wg11-06",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu báo lại cho quản lý:",
+        "scrambledWords": ["the product", "She", "was", "said", "defective.", "that"],
+        "answerSentence": "She said that the product was defective.",
+        "sentenceCompleted": "She said that the product was defective.",
+        "sentenceVi": "Chị ấy nói rằng sản phẩm bị lỗi.",
+        "explanationVi": "'said that + S + V lùi thì': 'is defective' -> 'was defective'."
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk11-01",
+        "title": "Hội thoại 1: Khách phàn nàn hàng bị lỗi",
+        "context": "Khách gọi điện vì chiếc tai nghe vừa mua không hoạt động.",
+        "turns": [
+          {
+            "speaker": "Customer",
+            "en": "Hello. I bought a headset last week, and it doesn't work.",
+            "vi": "Xin chào. Tuần trước tôi mua một chiếc tai nghe mà nó không dùng được.",
+            "pronunciationTip": "Nhấn 'DOESN'T WORK'."
+          },
+          {
+            "speaker": "You",
+            "en": "I'm very sorry to hear that. Do you still have the receipt?",
+            "vi": "Tôi rất tiếc khi nghe vậy. Anh còn giữ biên lai không ạ?",
+            "pronunciationTip": "Chữ 'p' trong 'receipt' là âm câm: /rɪˈsiːt/."
+          },
+          {
+            "speaker": "Customer",
+            "en": "Yes, I do. Can I get a refund?",
+            "vi": "Còn. Tôi được hoàn tiền không?",
+            "pronunciationTip": "'RE-fund' (danh từ) nhấn âm đầu."
+          },
+          {
+            "speaker": "You",
+            "en": "Of course. We can give you a refund or send you a replacement.",
+            "vi": "Dĩ nhiên ạ. Chúng tôi có thể hoàn tiền hoặc gửi sản phẩm thay thế.",
+            "pronunciationTip": "Lên giọng ở 'REfund', xuống giọng ở 're-PLACE-ment'."
+          },
+          {
+            "speaker": "Customer",
+            "en": "I'd prefer a replacement, please.",
+            "vi": "Tôi muốn đổi cái mới.",
+            "pronunciationTip": "'I'd pre-FER' đọc nhẹ 'I'd'."
+          },
+          {
+            "speaker": "You",
+            "en": "No problem. I'll make sure you get it by Thursday. We apologize for the inconvenience.",
+            "vi": "Không vấn đề ạ. Tôi sẽ đảm bảo anh nhận được trước thứ Năm. Xin lỗi anh vì sự bất tiện này.",
+            "pronunciationTip": "Nhấn 'in-con-VE-nience'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Khách phàn nàn giao hàng trễ ba ngày. Xin lỗi, nói bạn sẽ kiểm tra, và đưa ra một cách bù đắp.",
+          "suggestedPattern": "I'm very sorry about... I'll look into it... We can offer you..."
+        }
+      },
+      {
+        "id": "spk11-02",
+        "title": "Hội thoại 2: Báo lại cho quản lý",
+        "context": "Bạn kể lại cuộc gọi của khách cho quản lý.",
+        "turns": [
+          {
+            "speaker": "Manager",
+            "en": "What did the customer say?",
+            "vi": "Khách nói gì vậy?",
+            "pronunciationTip": "Nhấn 'SAY', xuống giọng."
+          },
+          {
+            "speaker": "You",
+            "en": "He said that the headset was defective, and he asked if he could get a replacement.",
+            "vi": "Anh ấy nói tai nghe bị lỗi, và hỏi liệu có đổi cái mới được không.",
+            "pronunciationTip": "Ngắt nhẹ trước 'and'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "What did you tell him?",
+            "vi": "Bạn trả lời sao?",
+            "pronunciationTip": "'TELL him' đọc lướt chữ 'h'."
+          },
+          {
+            "speaker": "You",
+            "en": "I told him that we would send a new one by Thursday.",
+            "vi": "Tôi nói với anh ấy rằng mình sẽ gửi cái mới trước thứ Năm.",
+            "pronunciationTip": "Nhấn 'NEW one' và 'THURS-day'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "Good. Please make sure he is satisfied.",
+            "vi": "Tốt. Nhớ đảm bảo khách hài lòng nhé.",
+            "pronunciationTip": "Nhấn 'SAT-is-fied'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Kể lại cho quản lý một cuộc nói chuyện với khách bằng 3 câu dùng said, told, asked.",
+          "suggestedPattern": "The customer said that... He/She asked if... I told him/her that..."
+        }
+      }
+    ]
+  }
+}

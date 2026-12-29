@@ -4,8 +4,8 @@
   "stage": 3,
   "level": "B1",
   "title": "Họp nhóm & Xử lý vấn đề (Câu điều kiện 1 & Bị động)",
-  "estimatedMinutes": 20,
-  "learningGoal": "Nắm 10 từ vựng họp nhóm & xử lý sự cố, biết dùng Câu điều kiện loại 1 để đề xuất phương án ('Nếu... thì...') và Câu bị động mô tả quy trình làm việc.",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng họp nhóm & xử lý sự cố, biết dùng Câu điều kiện loại 1 để đề xuất phương án ('Nếu... thì...') và Câu bị động mô tả quy trình làm việc.",
   "vocabulary": [
     {
       "id": "w7-solution",
@@ -126,7 +126,160 @@
       "exampleEn": "The network problem was resolved this morning.",
       "exampleVi": "Sự cố mạng đã được giải quyết dứt điểm sáng nay.",
       "audioFile": "audio/worker/u07/resolve.mp3"
+    },
+    {
+      "id": "w7-error",
+      "word": "error",
+      "ipa": "/ˈer.ər/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "lỗi (hệ thống, kỹ thuật)",
+      "collocations": ["an error message", "fix an error"],
+      "exampleEn": "If you see an error message, take a screenshot.",
+      "exampleVi": "Nếu thấy thông báo lỗi, bạn hãy chụp màn hình.",
+      "audioFile": "audio/worker/u07/error.mp3"
+    },
+    {
+      "id": "w7-crash",
+      "word": "crash",
+      "ipa": "/kræʃ/",
+      "pos": "verb / noun",
+      "level": "B1",
+      "meaningVi": "bị sập, bị treo (máy, ứng dụng)",
+      "collocations": ["the app crashes", "a system crash"],
+      "exampleEn": "The app crashes when I upload a large file.",
+      "exampleVi": "Ứng dụng bị sập khi tôi tải lên file lớn.",
+      "audioFile": "audio/worker/u07/crash.mp3"
+    },
+    {
+      "id": "w7-risk",
+      "word": "risk",
+      "ipa": "/rɪsk/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "rủi ro",
+      "collocations": ["reduce the risk", "take a risk"],
+      "exampleEn": "There is a risk of losing data.",
+      "exampleVi": "Có rủi ro bị mất dữ liệu.",
+      "audioFile": "audio/worker/u07/risk.mp3"
+    },
+    {
+      "id": "w7-prevent",
+      "word": "prevent",
+      "ipa": "/prɪˈvent/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "ngăn ngừa, phòng tránh",
+      "collocations": ["prevent errors", "prevent a problem"],
+      "exampleEn": "Regular checks prevent serious problems.",
+      "exampleVi": "Kiểm tra thường xuyên giúp ngăn ngừa sự cố nghiêm trọng.",
+      "audioFile": "audio/worker/u07/prevent.mp3"
+    },
+    {
+      "id": "w7-replace",
+      "word": "replace",
+      "ipa": "/rɪˈpleɪs/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "thay thế",
+      "collocations": ["replace a part", "replace the old system"],
+      "exampleEn": "The old machine was replaced last month.",
+      "exampleVi": "Chiếc máy cũ đã được thay tháng trước.",
+      "audioFile": "audio/worker/u07/replace.mp3"
+    },
+    {
+      "id": "w7-brainstorm",
+      "word": "brainstorm",
+      "ipa": "/ˈbreɪn.stɔːrm/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "cùng nhau nghĩ ý tưởng",
+      "collocations": ["brainstorm ideas", "a brainstorming session"],
+      "exampleEn": "Let's brainstorm some ideas before lunch.",
+      "exampleVi": "Mình cùng nghĩ vài ý tưởng trước giờ trưa nhé.",
+      "audioFile": "audio/worker/u07/brainstorm.mp3"
+    },
+    {
+      "id": "w7-figure-out",
+      "word": "figure out",
+      "ipa": "/ˈfɪɡ.jər aʊt/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "tìm ra, hiểu ra",
+      "collocations": ["figure out the problem", "figure out how to do it"],
+      "exampleEn": "We need to figure out why the order is late.",
+      "exampleVi": "Chúng ta cần tìm ra vì sao đơn hàng bị trễ.",
+      "audioFile": "audio/worker/u07/figure-out.mp3"
+    },
+    {
+      "id": "w7-root-cause",
+      "word": "root cause",
+      "ipa": "/ruːt kɔːz/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "nguyên nhân gốc rễ",
+      "collocations": ["find the root cause", "root cause analysis"],
+      "exampleEn": "The root cause was a wrong setting.",
+      "exampleVi": "Nguyên nhân gốc rễ là một cài đặt sai.",
+      "audioFile": "audio/worker/u07/root-cause.mp3"
+    },
+    {
+      "id": "w7-workaround",
+      "word": "workaround",
+      "ipa": "/ˈwɜːrk.ə.raʊnd/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "cách xử lý tạm thời",
+      "collocations": ["a temporary workaround", "find a workaround"],
+      "exampleEn": "We are using a workaround until the bug is fixed.",
+      "exampleVi": "Chúng tôi đang dùng cách tạm thời cho đến khi lỗi được sửa.",
+      "audioFile": "audio/worker/u07/workaround.mp3"
+    },
+    {
+      "id": "w7-escalate",
+      "word": "escalate",
+      "ipa": "/ˈes.kə.leɪt/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "báo lên cấp trên để xử lý",
+      "collocations": ["escalate an issue", "escalate to a manager"],
+      "exampleEn": "If we can't solve it today, I will escalate it to the manager.",
+      "exampleVi": "Nếu hôm nay không giải quyết được, tôi sẽ báo lên quản lý.",
+      "audioFile": "audio/worker/u07/escalate.mp3"
     }
+  ],
+  "supportVocabulary": [
+    {"word":"together","ipa":"/təˈɡeð.ər/","partOfSpeech":"adv","meaningVi":"cùng nhau","section":"vocabulary","exampleEn":"Let's work together to find a quick solution.","exampleVi":"Hãy cùng nhau tìm một giải pháp nhanh chóng nhé."},
+    {"word":"system","ipa":"/ˈsɪs.təm/","partOfSpeech":"n","meaningVi":"hệ thống","section":"vocabulary","exampleEn":"I suggest testing the system again before lunch.","exampleVi":"Tôi đề xuất kiểm tra lại hệ thống trước giờ ăn trưa."},
+    {"word":"suggestion","ipa":"/səˈdʒes.tʃən/","partOfSpeech":"n","meaningVi":"gợi ý, đề xuất","section":"vocabulary","exampleEn":"make a suggestion"},
+    {"word":"point","ipa":"/pɔɪnt/","partOfSpeech":"n","meaningVi":"điểm, ý chính","section":"vocabulary","exampleEn":"I completely agree with your point.","exampleVi":"Tôi hoàn toàn đồng ý với quan điểm của bạn."},
+    {"word":"step","ipa":"/step/","partOfSpeech":"n","meaningVi":"bước","section":"vocabulary","exampleEn":"step-by-step process"},
+    {"word":"Wi-Fi","ipa":"/ˈwaɪ.faɪ/","partOfSpeech":"n","meaningVi":"mạng không dây","section":"vocabulary","exampleEn":"If the Wi-Fi drops, we have a 4G backup plan.","exampleVi":"Nếu Wi-Fi mất mạng, chúng ta đã có phương án dự phòng 4G."},
+    {"word":"drop","ipa":"/drɑːp/","partOfSpeech":"v","meaningVi":"rớt, giảm; bị ngắt (mạng)","pastForm":"dropped","section":"vocabulary","exampleEn":"If the Wi-Fi drops, we have a 4G backup plan.","exampleVi":"Nếu Wi-Fi mất mạng, chúng ta đã có phương án dự phòng 4G."},
+    {"word":"data","ipa":"/ˈdeɪ.tə/","partOfSpeech":"n","meaningVi":"dữ liệu","section":"vocabulary","exampleEn":"There is a risk of losing data.","exampleVi":"Có rủi ro bị mất dữ liệu."},
+    {"word":"network","ipa":"/ˈnet.wɜːrk/","partOfSpeech":"n","meaningVi":"mạng (máy tính)","section":"vocabulary","exampleEn":"The network problem was resolved this morning.","exampleVi":"Sự cố mạng đã được giải quyết dứt điểm sáng nay."},
+    {"word":"screenshot","ipa":"/ˈskriːn.ʃɑːt/","partOfSpeech":"n","meaningVi":"ảnh chụp màn hình","section":"vocabulary","exampleEn":"If you see an error message, take a screenshot.","exampleVi":"Nếu thấy thông báo lỗi, bạn hãy chụp màn hình."},
+    {"word":"lose","ipa":"/luːz/","partOfSpeech":"v","meaningVi":"mất, đánh mất","pastForm":"lost","section":"vocabulary","exampleEn":"There is a risk of losing data.","exampleVi":"Có rủi ro bị mất dữ liệu."},
+    {"word":"reduce","ipa":"/rɪˈduːs/","partOfSpeech":"v","meaningVi":"giảm","pastForm":"reduced","section":"vocabulary","exampleEn":"reduce the risk"},
+    {"word":"regular","ipa":"/ˈreɡ.jə.lər/","partOfSpeech":"adj","meaningVi":"đều đặn, thường xuyên","section":"vocabulary","exampleEn":"Regular checks prevent serious problems.","exampleVi":"Kiểm tra thường xuyên giúp ngăn ngừa sự cố nghiêm trọng."},
+    {"word":"serious","ipa":"/ˈsɪr.i.əs/","partOfSpeech":"adj","meaningVi":"nghiêm trọng","section":"vocabulary","exampleEn":"Regular checks prevent serious problems.","exampleVi":"Kiểm tra thường xuyên giúp ngăn ngừa sự cố nghiêm trọng."},
+    {"word":"old","ipa":"/oʊld/","partOfSpeech":"adj","meaningVi":"cũ; già","section":"vocabulary","exampleEn":"The old machine was replaced last month.","exampleVi":"Chiếc máy cũ đã được thay tháng trước."},
+    {"word":"machine","ipa":"/məˈʃiːn/","partOfSpeech":"n","meaningVi":"máy móc","section":"vocabulary","exampleEn":"The old machine was replaced last month.","exampleVi":"Chiếc máy cũ đã được thay tháng trước."},
+    {"word":"part","ipa":"/pɑːrt/","partOfSpeech":"n","meaningVi":"phần; linh kiện","section":"vocabulary","exampleEn":"replace a part"},
+    {"word":"idea","ipa":"/aɪˈdiː.ə/","partOfSpeech":"n","meaningVi":"ý tưởng","section":"vocabulary","exampleEn":"Let's brainstorm some ideas before lunch.","exampleVi":"Mình cùng nghĩ vài ý tưởng trước giờ trưa nhé."},
+    {"word":"wrong","ipa":"/rɑːŋ/","partOfSpeech":"adj","meaningVi":"sai","section":"vocabulary","exampleEn":"The root cause was a wrong setting.","exampleVi":"Nguyên nhân gốc rễ là một cài đặt sai."},
+    {"word":"analysis","ipa":"/əˈnæl.ə.sɪs/","partOfSpeech":"n","meaningVi":"sự phân tích","section":"vocabulary","exampleEn":"root cause analysis"},
+    {"word":"temporary","ipa":"/ˈtem.pə.rer.i/","partOfSpeech":"adj","meaningVi":"tạm thời","section":"vocabulary","exampleEn":"a temporary workaround"},
+    {"word":"quickly","ipa":"/ˈkwɪk.li/","partOfSpeech":"adv","meaningVi":"một cách nhanh chóng","section":"vocabulary","exampleEn":"She works quickly.","exampleVi":"Cô ấy làm việc nhanh."},
+    {"word":"unhappy","ipa":"/ʌnˈhæp.i/","partOfSpeech":"adj","meaningVi":"không vui, không hài lòng","section":"vocabulary","exampleEn":"If the customer is still unhappy, please ______ the case to your manager.","exampleVi":"Nếu khách vẫn chưa hài lòng, vui lòng báo vụ việc lên quản lý của bạn."},
+    {"word":"case","ipa":"/keɪs/","partOfSpeech":"n","meaningVi":"trường hợp, vụ việc","section":"vocabulary","exampleEn":"Great. I suggest preparing a backup plan just in case.","exampleVi":"Tuyệt. Mình đề xuất chuẩn bị thêm một phương án dự phòng cho chắc chắn."},
+    {"word":"connect","ipa":"/kəˈnekt/","partOfSpeech":"v","meaningVi":"kết nối","pastForm":"connected","section":"vocabulary","exampleEn":"I can't ______ how to connect the new printer. Can you help me?","exampleVi":"Tôi không tìm ra cách kết nối máy in mới. Bạn giúp tôi được không?"},
+    {"word":"restart","ipa":"/ˌriːˈstɑːrt/","partOfSpeech":"v","meaningVi":"khởi động lại","pastForm":"restarted","section":"grammar","exampleEn":"I suggest restarting the router."},
+    {"word":"router","ipa":"/ˈraʊ.tər/","partOfSpeech":"n","meaningVi":"bộ phát mạng","section":"grammar","exampleEn":"I suggest restarting the router."},
+    {"word":"switch","ipa":"/swɪtʃ/","partOfSpeech":"v","meaningVi":"chuyển, đổi","pastForm":"switched","section":"grammar","exampleEn":"If the server ______ down again, we will switch to the backup system.","exampleVi":"Nếu máy chủ bị sập lần nữa, chúng ta sẽ chuyển sang hệ thống dự phòng."},
+    {"word":"refund","ipa":"/ˈriː.fʌnd/","partOfSpeech":"n","meaningVi":"khoản hoàn tiền","section":"grammar","exampleEn":"Every refund request ______ within three working days.","exampleVi":"Mỗi yêu cầu hoàn tiền đều được xử lý trong vòng ba ngày làm việc."},
+    {"word":"live","ipa":"/laɪv/","partOfSpeech":"adj","meaningVi":"(hệ thống) đang chạy thật; trực tiếp","section":"grammar","exampleEn":"I suggest ______ a quick backup plan before the live demo.","exampleVi":"Tôi đề xuất chuẩn bị một phương án dự phòng nhanh trước buổi demo trực tiếp."},
+    {"word":"avoid","ipa":"/əˈvɔɪd/","partOfSpeech":"v","meaningVi":"tránh","pastForm":"avoided","section":"speaking","exampleEn":"If we test it early, we will avoid any delay."}
   ],
   "vocabularyExercises": [
     {
@@ -181,6 +334,86 @@
       "sentenceCompleted": "Let's work together to find a quick solution.",
       "sentenceVi": "Hãy cùng nhau tìm một giải pháp nhanh chóng nhé.",
       "explanationVi": "solution (/səˈluː.ʃən/) = giải pháp. Hay đi với: find a solution, a solution to the problem."
+    },
+    {
+      "id": "wv7-05",
+      "type": "matching",
+      "instruction": "Ghép từ về sự cố và cách xử lý với nghĩa:",
+      "pairs": [
+        { "left": "error", "right": "lỗi (hệ thống, kỹ thuật)", "meaningVi": "an error message", "exampleEn": "If you see an error message, take a screenshot." },
+        { "left": "risk", "right": "rủi ro", "meaningVi": "reduce the risk", "exampleEn": "There is a risk of losing data." },
+        { "left": "prevent", "right": "ngăn ngừa, phòng tránh", "meaningVi": "prevent errors", "exampleEn": "Regular checks prevent serious problems." },
+        { "left": "replace", "right": "thay thế", "meaningVi": "replace a part", "exampleEn": "The old machine was replaced last month." },
+        { "left": "root cause", "right": "nguyên nhân gốc rễ", "meaningVi": "find the root cause", "exampleEn": "The root cause was a wrong setting." },
+        { "left": "workaround", "right": "cách xử lý tạm thời", "meaningVi": "a temporary workaround", "exampleEn": "We are using a workaround until the bug is fixed." }
+      ]
+    },
+    {
+      "id": "wv7-06",
+      "type": "context_fill",
+      "question": "We fixed the bug, but we still need to find the ______, or it will happen again.",
+      "options": ["workaround", "root cause", "brainstorm", "replace"],
+      "answerIndex": 1,
+      "sentenceCompleted": "We fixed the bug, but we still need to find the root cause, or it will happen again.",
+      "sentenceVi": "Mình đã sửa lỗi, nhưng vẫn cần tìm nguyên nhân gốc rễ, nếu không nó sẽ lặp lại.",
+      "explanationVi": "'root cause' = nguyên nhân sâu xa. Sửa xong phần ngọn mà chưa tìm ra gốc thì lỗi dễ tái diễn.",
+      "whyWrong": {
+        "0": "'workaround' nghĩa là \"cách xử lý tạm thời\", không hợp nghĩa câu này.",
+        "2": "'brainstorm' nghĩa là \"cùng nhau nghĩ ý tưởng\", không hợp nghĩa câu này.",
+        "3": "'replace' nghĩa là \"thay thế\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv7-07",
+      "type": "context_fill",
+      "question": "If the customer is still unhappy, please ______ the case to your manager.",
+      "options": ["crash", "escalate", "prevent", "brainstorm"],
+      "answerIndex": 1,
+      "sentenceCompleted": "If the customer is still unhappy, please escalate the case to your manager.",
+      "sentenceVi": "Nếu khách vẫn chưa hài lòng, vui lòng báo vụ việc lên quản lý của bạn.",
+      "explanationVi": "'escalate something to someone' = chuyển vấn đề lên cấp cao hơn để xử lý.",
+      "whyWrong": {
+        "0": "'crash' nghĩa là \"bị sập, bị treo (máy, ứng dụng)\", không hợp nghĩa câu này.",
+        "2": "'prevent' nghĩa là \"ngăn ngừa, phòng tránh\", không hợp nghĩa câu này.",
+        "3": "'brainstorm' nghĩa là \"cùng nhau nghĩ ý tưởng\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv7-08",
+      "type": "context_fill",
+      "question": "I can't ______ how to connect the new printer. Can you help me?",
+      "options": ["prevent", "crash", "figure out", "escalate"],
+      "answerIndex": 2,
+      "sentenceCompleted": "I can't figure out how to connect the new printer. Can you help me?",
+      "sentenceVi": "Tôi không tìm ra cách kết nối máy in mới. Bạn giúp tôi được không?",
+      "explanationVi": "'figure out how to + V' = tìm ra cách làm gì.",
+      "whyWrong": {
+        "0": "'prevent' nghĩa là \"ngăn ngừa, phòng tránh\", không hợp nghĩa câu này.",
+        "1": "'crash' nghĩa là \"bị sập, bị treo (máy, ứng dụng)\", không hợp nghĩa câu này.",
+        "3": "'escalate' nghĩa là \"báo lên cấp trên để xử lý\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv7-09",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'thay thế'",
+      "hintFirstLetter": "r______",
+      "answer": "replace",
+      "acceptVariants": ["replace"],
+      "sentenceCompleted": "The old machine was replaced last month.",
+      "sentenceVi": "Chiếc máy cũ đã được thay tháng trước.",
+      "explanationVi": "replace (/rɪˈpleɪs/) = thay thế."
+    },
+    {
+      "id": "wv7-10",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'rủi ro'",
+      "hintFirstLetter": "r___",
+      "answer": "risk",
+      "acceptVariants": ["risk"],
+      "sentenceCompleted": "There is a risk of losing data.",
+      "sentenceVi": "Có rủi ro bị mất dữ liệu.",
+      "explanationVi": "risk (/rɪsk/) = rủi ro."
     }
   ],
   "grammar": {

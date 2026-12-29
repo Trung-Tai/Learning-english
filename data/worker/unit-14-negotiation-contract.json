@@ -1,0 +1,604 @@
+{
+  "unitId": "worker-u14",
+  "track": "worker_fast_track",
+  "stage": 5,
+  "level": "B1+",
+  "title": "Thương lượng & Chốt hợp đồng",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng thương lượng, đưa ra đề nghị có điều kiện, từ chối khéo, và dùng câu điều kiện loại 2 để thăm dò mà không cam kết.",
+  "vocabulary": [
+    {
+      "id": "w14-negotiate",
+      "word": "negotiate",
+      "ipa": "/nəˈɡoʊ.ʃi.eɪt/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "thương lượng, đàm phán",
+      "collocations": ["negotiate a price", "negotiate with a supplier"],
+      "exampleEn": "We are negotiating the price with the supplier.",
+      "exampleVi": "Chúng tôi đang thương lượng giá với nhà cung cấp.",
+      "audioFile": "audio/worker/u14/negotiate.mp3"
+    },
+    {
+      "id": "w14-contract",
+      "word": "contract",
+      "ipa": "/ˈkɑːn.trækt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "hợp đồng",
+      "collocations": ["sign a contract", "a one-year contract"],
+      "exampleEn": "Please read the contract before you sign it.",
+      "exampleVi": "Vui lòng đọc hợp đồng trước khi ký.",
+      "audioFile": "audio/worker/u14/contract.mp3"
+    },
+    {
+      "id": "w14-terms",
+      "word": "terms",
+      "ipa": "/tɜːrmz/",
+      "pos": "noun (plural)",
+      "level": "B2",
+      "meaningVi": "các điều khoản",
+      "collocations": ["payment terms", "agree on the terms"],
+      "exampleEn": "We need to discuss the payment terms.",
+      "exampleVi": "Chúng ta cần bàn về điều khoản thanh toán.",
+      "audioFile": "audio/worker/u14/terms.mp3"
+    },
+    {
+      "id": "w14-offer",
+      "word": "offer",
+      "ipa": "/ˈɔː.fər/",
+      "pos": "noun / verb",
+      "level": "B1",
+      "meaningVi": "lời đề nghị; đề nghị",
+      "collocations": ["make an offer", "accept an offer"],
+      "exampleEn": "This is our best offer.",
+      "exampleVi": "Đây là đề nghị tốt nhất của chúng tôi.",
+      "audioFile": "audio/worker/u14/offer.mp3"
+    },
+    {
+      "id": "w14-quote",
+      "word": "quote",
+      "ipa": "/kwoʊt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "báo giá",
+      "collocations": ["ask for a quote", "send a quote"],
+      "exampleEn": "Could you send us a quote for 200 chairs?",
+      "exampleVi": "Anh/chị gửi chúng tôi báo giá cho 200 chiếc ghế được không?",
+      "audioFile": "audio/worker/u14/quote.mp3"
+    },
+    {
+      "id": "w14-supplier",
+      "word": "supplier",
+      "ipa": "/səˈplaɪ.ər/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "nhà cung cấp",
+      "collocations": ["a reliable supplier", "change suppliers"],
+      "exampleEn": "We have worked with this supplier for years.",
+      "exampleVi": "Chúng tôi đã làm việc với nhà cung cấp này nhiều năm.",
+      "audioFile": "audio/worker/u14/supplier.mp3"
+    },
+    {
+      "id": "w14-bulk-order",
+      "word": "bulk order",
+      "ipa": "/bʌlk ˈɔːr.dər/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "đơn hàng số lượng lớn",
+      "collocations": ["place a bulk order", "a discount for bulk orders"],
+      "exampleEn": "Do you offer a discount for bulk orders?",
+      "exampleVi": "Bên anh/chị có giảm giá cho đơn số lượng lớn không?",
+      "audioFile": "audio/worker/u14/bulk-order.mp3"
+    },
+    {
+      "id": "w14-quantity",
+      "word": "quantity",
+      "ipa": "/ˈkwɑːn.tə.ti/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "số lượng",
+      "collocations": ["a large quantity", "the minimum quantity"],
+      "exampleEn": "The minimum quantity is 100 boxes.",
+      "exampleVi": "Số lượng tối thiểu là 100 thùng.",
+      "audioFile": "audio/worker/u14/quantity.mp3"
+    },
+    {
+      "id": "w14-reasonable",
+      "word": "reasonable",
+      "ipa": "/ˈriː.zən.ə.bəl/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "hợp lý",
+      "collocations": ["a reasonable price", "sound reasonable"],
+      "exampleEn": "That sounds reasonable.",
+      "exampleVi": "Nghe hợp lý đấy.",
+      "audioFile": "audio/worker/u14/reasonable.mp3"
+    },
+    {
+      "id": "w14-competitive",
+      "word": "competitive",
+      "ipa": "/kəmˈpet.ə.tɪv/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "có tính cạnh tranh",
+      "collocations": ["a competitive price", "a competitive market"],
+      "exampleEn": "Your price is not very competitive.",
+      "exampleVi": "Giá của bên anh/chị chưa cạnh tranh lắm.",
+      "audioFile": "audio/worker/u14/competitive.mp3"
+    },
+    {
+      "id": "w14-flexible",
+      "word": "flexible",
+      "ipa": "/ˈflek.sə.bəl/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "linh hoạt",
+      "collocations": ["flexible payment terms", "be flexible about"],
+      "exampleEn": "We can be flexible about the delivery date.",
+      "exampleVi": "Chúng tôi có thể linh hoạt về ngày giao hàng.",
+      "audioFile": "audio/worker/u14/flexible.mp3"
+    },
+    {
+      "id": "w14-deal",
+      "word": "deal",
+      "ipa": "/diːl/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "thỏa thuận, giao dịch",
+      "collocations": ["make a deal", "close a deal"],
+      "exampleEn": "It's a deal!",
+      "exampleVi": "Chốt nhé!",
+      "audioFile": "audio/worker/u14/deal.mp3"
+    },
+    {
+      "id": "w14-compromise",
+      "word": "compromise",
+      "ipa": "/ˈkɑːm.prə.maɪz/",
+      "pos": "noun / verb",
+      "level": "B2",
+      "meaningVi": "sự nhượng bộ; thỏa hiệp",
+      "collocations": ["reach a compromise", "compromise on price"],
+      "exampleEn": "Both sides reached a compromise.",
+      "exampleVi": "Hai bên đã đi đến thỏa hiệp.",
+      "audioFile": "audio/worker/u14/compromise.mp3"
+    },
+    {
+      "id": "w14-deposit",
+      "word": "deposit",
+      "ipa": "/dɪˈpɑː.zɪt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "tiền đặt cọc",
+      "collocations": ["pay a deposit", "a 30% deposit"],
+      "exampleEn": "We require a 30% deposit.",
+      "exampleVi": "Chúng tôi yêu cầu đặt cọc 30%.",
+      "audioFile": "audio/worker/u14/deposit.mp3"
+    },
+    {
+      "id": "w14-clause",
+      "word": "clause",
+      "ipa": "/klɔːz/",
+      "pos": "noun",
+      "level": "C1",
+      "meaningVi": "điều khoản (một mục trong hợp đồng)",
+      "collocations": ["add a clause", "clause 5"],
+      "exampleEn": "Could you explain clause 5?",
+      "exampleVi": "Anh/chị giải thích điều khoản số 5 được không?",
+      "audioFile": "audio/worker/u14/clause.mp3"
+    },
+    {
+      "id": "w14-renew",
+      "word": "renew",
+      "ipa": "/rɪˈnuː/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "gia hạn",
+      "collocations": ["renew a contract", "renew every year"],
+      "exampleEn": "We would like to renew the contract.",
+      "exampleVi": "Chúng tôi muốn gia hạn hợp đồng.",
+      "audioFile": "audio/worker/u14/renew.mp3"
+    },
+    {
+      "id": "w14-lower",
+      "word": "lower",
+      "ipa": "/ˈloʊ.ər/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "hạ xuống, giảm",
+      "collocations": ["lower the price", "lower the cost"],
+      "exampleEn": "Could you lower the price a little?",
+      "exampleVi": "Anh/chị giảm giá một chút được không?",
+      "audioFile": "audio/worker/u14/lower.mp3"
+    },
+    {
+      "id": "w14-turn-down",
+      "word": "turn down",
+      "ipa": "/tɜːrn daʊn/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "từ chối",
+      "collocations": ["turn down an offer", "turn down a request"],
+      "exampleEn": "They turned down our first offer.",
+      "exampleVi": "Họ đã từ chối đề nghị đầu tiên của chúng tôi.",
+      "audioFile": "audio/worker/u14/turn-down.mp3"
+    },
+    {
+      "id": "w14-meet-halfway",
+      "word": "meet halfway",
+      "ipa": "/miːt ˌhæfˈweɪ/",
+      "pos": "phrase",
+      "level": "B2",
+      "meaningVi": "mỗi bên nhường một chút",
+      "collocations": ["meet someone halfway", "let's meet halfway"],
+      "exampleEn": "Let's meet halfway: 45 dollars per unit.",
+      "exampleVi": "Mỗi bên nhường một chút nhé: 45 đô một cái.",
+      "audioFile": "audio/worker/u14/meet-halfway.mp3"
+    },
+    {
+      "id": "w14-in-writing",
+      "word": "in writing",
+      "ipa": "/ɪn ˈraɪ.tɪŋ/",
+      "pos": "phrase",
+      "level": "B1",
+      "meaningVi": "bằng văn bản",
+      "collocations": ["confirm in writing", "put it in writing"],
+      "exampleEn": "Please confirm the new price in writing.",
+      "exampleVi": "Vui lòng xác nhận giá mới bằng văn bản.",
+      "audioFile": "audio/worker/u14/in-writing.mp3"
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"accept","ipa":"/əkˈsept/","partOfSpeech":"v","meaningVi":"chấp nhận","pastForm":"accepted","section":"vocabulary","exampleEn":"If we had a bigger budget, we would accept your offer.","exampleVi":"Nếu ngân sách lớn hơn thì chúng tôi đã nhận đề nghị của anh/chị."},
+    {"word":"chair","ipa":"/tʃer/","partOfSpeech":"n","meaningVi":"cái ghế","section":"vocabulary","exampleEn":"Could you send us a quote for 200 chairs?","exampleVi":"Anh/chị gửi chúng tôi báo giá cho 200 chiếc ghế được không?"},
+    {"word":"reliable","ipa":"/rɪˈlaɪ.ə.bəl/","partOfSpeech":"adj","meaningVi":"đáng tin cậy","section":"vocabulary","exampleEn":"a reliable supplier"},
+    {"word":"minimum","ipa":"/ˈmɪn.ə.məm/","partOfSpeech":"adj","meaningVi":"tối thiểu","section":"vocabulary","exampleEn":"The minimum quantity is 100 boxes.","exampleVi":"Số lượng tối thiểu là 100 thùng."},
+    {"word":"market","ipa":"/ˈmɑːr.kɪt/","partOfSpeech":"n","meaningVi":"thị trường","section":"vocabulary","exampleEn":"a competitive market"},
+    {"word":"close","ipa":"/kloʊz/","partOfSpeech":"v/adj","meaningVi":"đóng, chốt (thỏa thuận); (đọc /kloʊs/) gần","pastForm":"closed","section":"vocabulary","exampleEn":"close a deal"},
+    {"word":"ready","ipa":"/ˈred.i/","partOfSpeech":"adj","meaningVi":"sẵn sàng","section":"grammar","exampleEn":"We are ready to sign. If you send the contract today, we ______ it tomorrow.","exampleVi":"Chúng tôi sẵn sàng ký. Nếu hôm nay anh/chị gửi hợp đồng, ngày mai chúng tôi sẽ ký."},
+    {"word":"quality","ipa":"/ˈkwɑː.lə.ti/","partOfSpeech":"n","meaningVi":"chất lượng","section":"speaking","exampleEn":"Thank you for the quote. The quality is great, but the price is a little high.","exampleVi":"Cảm ơn báo giá của anh. Chất lượng rất tốt, nhưng giá hơi cao."},
+    {"word":"difficult","ipa":"/ˈdɪf.ə.kəlt/","partOfSpeech":"adj","meaningVi":"khó khăn","section":"speaking","exampleEn":"40 is difficult for us. Could we meet halfway at 45?","exampleVi":"40 thì khó cho chúng tôi. Mỗi bên nhường một chút, 45 được không?"},
+    {"word":"correct","ipa":"/kəˈrekt/","partOfSpeech":"adj","meaningVi":"đúng, chính xác","section":"speaking","exampleEn":"Correct. Could you pay the rest in 15 days?","exampleVi":"Đúng rồi. Bên bạn thanh toán phần còn lại trong 15 ngày được không?"}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv14-01",
+      "type": "matching",
+      "instruction": "Ghép từ về hợp đồng với nghĩa:",
+      "pairs": [
+        { "left": "contract", "right": "hợp đồng", "meaningVi": "sign a contract", "exampleEn": "Please read the contract before you sign it." },
+        { "left": "terms", "right": "các điều khoản", "meaningVi": "payment terms", "exampleEn": "We need to discuss the payment terms." },
+        { "left": "clause", "right": "điều khoản (một mục trong hợp đồng)", "meaningVi": "add a clause", "exampleEn": "Could you explain clause 5?" },
+        { "left": "deposit", "right": "tiền đặt cọc", "meaningVi": "pay a deposit", "exampleEn": "We require a 30% deposit." },
+        { "left": "renew", "right": "gia hạn", "meaningVi": "renew a contract", "exampleEn": "We would like to renew the contract." },
+        { "left": "in writing", "right": "bằng văn bản", "meaningVi": "confirm in writing", "exampleEn": "Please confirm the new price in writing." }
+      ]
+    },
+    {
+      "id": "wv14-02",
+      "type": "matching",
+      "instruction": "Ghép từ khi thương lượng với nghĩa:",
+      "pairs": [
+        { "left": "quote", "right": "báo giá", "meaningVi": "ask for a quote", "exampleEn": "Could you send us a quote for 200 chairs?" },
+        { "left": "bulk order", "right": "đơn hàng số lượng lớn", "meaningVi": "place a bulk order", "exampleEn": "Do you offer a discount for bulk orders?" },
+        { "left": "reasonable", "right": "hợp lý", "meaningVi": "a reasonable price", "exampleEn": "That sounds reasonable." },
+        { "left": "compromise", "right": "sự nhượng bộ; thỏa hiệp", "meaningVi": "reach a compromise", "exampleEn": "Both sides reached a compromise." },
+        { "left": "turn down", "right": "từ chối", "meaningVi": "turn down an offer", "exampleEn": "They turned down our first offer." },
+        { "left": "meet halfway", "right": "mỗi bên nhường một chút", "meaningVi": "meet someone halfway", "exampleEn": "Let's meet halfway: 45 dollars per unit." }
+      ]
+    },
+    {
+      "id": "wv14-03",
+      "type": "context_fill",
+      "question": "Could you send us a ______ for 500 T-shirts? We want to compare prices.",
+      "options": ["deposit", "clause", "compromise", "quote"],
+      "answerIndex": 3,
+      "sentenceCompleted": "Could you send us a quote for 500 T-shirts? We want to compare prices.",
+      "sentenceVi": "Anh/chị gửi chúng tôi báo giá cho 500 áo thun được không? Chúng tôi muốn so sánh giá.",
+      "explanationVi": "'quote' = bản báo giá. Dấu hiệu: 'compare prices'.",
+      "whyWrong": {
+        "0": "'deposit' nghĩa là \"tiền đặt cọc\", không hợp nghĩa câu này.",
+        "1": "'clause' nghĩa là \"điều khoản (một mục trong hợp đồng)\", không hợp nghĩa câu này.",
+        "2": "'compromise' nghĩa là \"sự nhượng bộ; thỏa hiệp\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv14-04",
+      "type": "context_fill",
+      "question": "The delivery date can change. We are ______ about it.",
+      "options": ["flexible", "competitive", "reasonable", "in writing"],
+      "answerIndex": 0,
+      "sentenceCompleted": "The delivery date can change. We are flexible about it.",
+      "sentenceVi": "Ngày giao có thể thay đổi. Chúng tôi linh hoạt về việc đó.",
+      "explanationVi": "'be flexible about something' = linh hoạt, sẵn sàng thay đổi.",
+      "whyWrong": {
+        "1": "'competitive' nghĩa là \"có tính cạnh tranh\", không hợp nghĩa câu này.",
+        "2": "'reasonable' nghĩa là \"hợp lý\", không hợp nghĩa câu này.",
+        "3": "'in writing' nghĩa là \"bằng văn bản\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv14-05",
+      "type": "context_fill",
+      "question": "You want $50 and we want $40. Let's ______ and say $45.",
+      "options": ["turn down", "meet halfway", "renew", "lower"],
+      "answerIndex": 1,
+      "sentenceCompleted": "You want $50 and we want $40. Let's meet halfway and say $45.",
+      "sentenceVi": "Bên anh muốn 50 đô, bên tôi muốn 40 đô. Mỗi bên nhường một chút, lấy 45 đô nhé.",
+      "explanationVi": "45 nằm giữa 40 và 50 -> 'meet halfway' (gặp nhau ở giữa).",
+      "whyWrong": {
+        "0": "'turn down' nghĩa là \"từ chối\", không hợp nghĩa câu này.",
+        "2": "'renew' nghĩa là \"gia hạn\", không hợp nghĩa câu này.",
+        "3": "'lower' nghĩa là \"hạ xuống, giảm\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv14-06",
+      "type": "context_fill",
+      "question": "You need to pay a 30% ______ before we start making the products.",
+      "options": ["supplier", "quote", "deposit", "contract"],
+      "answerIndex": 2,
+      "sentenceCompleted": "You need to pay a 30% deposit before we start making the products.",
+      "sentenceVi": "Anh/chị cần đặt cọc 30% trước khi chúng tôi bắt đầu sản xuất.",
+      "explanationVi": "'pay a deposit' = trả trước một phần tiền để giữ đơn hàng.",
+      "whyWrong": {
+        "0": "'supplier' nghĩa là \"nhà cung cấp\", không hợp nghĩa câu này.",
+        "1": "'quote' nghĩa là \"báo giá\", không hợp nghĩa câu này.",
+        "3": "'contract' nghĩa là \"hợp đồng\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv14-07",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'hợp đồng'",
+      "hintFirstLetter": "c_______",
+      "answer": "contract",
+      "acceptVariants": ["contract"],
+      "sentenceCompleted": "Please read the contract before you sign it.",
+      "sentenceVi": "Vui lòng đọc hợp đồng trước khi ký.",
+      "explanationVi": "contract (/ˈkɑːn.trækt/) = hợp đồng."
+    },
+    {
+      "id": "wv14-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'nhà cung cấp'",
+      "hintFirstLetter": "s_______",
+      "answer": "supplier",
+      "acceptVariants": ["supplier"],
+      "sentenceCompleted": "We have worked with this supplier for years.",
+      "sentenceVi": "Chúng tôi đã làm việc với nhà cung cấp này nhiều năm.",
+      "explanationVi": "supplier (/səˈplaɪ.ər/) = nhà cung cấp."
+    }
+  ],
+  "grammar": {
+    "id": "g-second-conditional",
+    "title": "Câu điều kiện loại 2: thăm dò mà không cam kết",
+    "summary": "'If we ordered 500, would you...?' nghe mềm hơn 'If we order 500, will you...?'. Dùng quá khứ để đặt giả định, giúp bạn thăm dò khi chưa muốn hứa chắc.",
+    "tenses": [
+      {
+        "name": "Công thức câu điều kiện loại 2",
+        "formulas": {
+          "pattern": "If + S + V2/ed, S + would / could + V nguyên mẫu",
+          "question": "Would you + V nguyên mẫu + if + S + V2/ed?",
+          "note": "Với 'be', văn phong trang trọng dùng 'were' cho mọi ngôi: If I were you..."
+        },
+        "whenToUse": [
+          {
+            "situation": "Thăm dò khi thương lượng",
+            "en": "If we ordered 500 units, would you lower the price?",
+            "vi": "Nếu chúng tôi đặt 500 cái, bên anh/chị có giảm giá không?"
+          },
+          {
+            "situation": "Đưa ra lời khuyên",
+            "en": "If I were you, I would ask for a longer contract.",
+            "vi": "Nếu tôi là bạn, tôi sẽ đề nghị hợp đồng dài hơn."
+          },
+          {
+            "situation": "Từ chối khéo",
+            "en": "If we had a bigger budget, we would accept your offer.",
+            "vi": "Nếu ngân sách lớn hơn thì chúng tôi đã nhận đề nghị của anh/chị."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG đặt 'would' trong vế 'if'",
+        "explanation": "'would' chỉ nằm ở vế chính. Vế 'if' dùng quá khứ đơn.",
+        "wrong": "If you would give us a discount, we would sign today.",
+        "right": "If you gave us a discount, we would sign today."
+      },
+      {
+        "rule": "KHÔNG dùng loại 2 cho việc đã chắc chắn hoặc cam kết thật",
+        "explanation": "Khi đã sẵn sàng cam kết, dùng loại 1: If you sign today, we will give you 10% off.",
+        "wrong": "If you signed today, we will give you 10% off.",
+        "right": "If you sign today, we will give you 10% off."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg14-01",
+        "type": "multiple_choice",
+        "question": "If we ______ a bulk order, would you give us a discount?",
+        "options": ["place", "placed", "would place", "will place"],
+        "answerIndex": 1,
+        "sentenceCompleted": "If we placed a bulk order, would you give us a discount?",
+        "sentenceVi": "Nếu chúng tôi đặt đơn số lượng lớn, bên anh/chị có giảm giá không?",
+        "explanationVi": "Vế chính có 'would' -> câu điều kiện loại 2 -> vế 'if' dùng quá khứ đơn 'placed'.",
+        "whyWrong": {
+          "0": "'place' là hiện tại, dùng cho loại 1 (đi với 'will').",
+          "2": "Không dùng 'would' trong vế 'if'.",
+          "3": "Không dùng 'will' trong vế 'if'."
+        }
+      },
+      {
+        "id": "wg14-02",
+        "type": "multiple_choice",
+        "question": "If I ______ you, I would read the contract again.",
+        "options": ["am", "be", "were", "will be"],
+        "answerIndex": 2,
+        "sentenceCompleted": "If I were you, I would read the contract again.",
+        "sentenceVi": "Nếu tôi là bạn, tôi sẽ đọc lại hợp đồng.",
+        "explanationVi": "Cụm cố định khi khuyên: 'If I were you, I would...'.",
+        "whyWrong": {
+          "0": "'am' là hiện tại, không dùng cho giả định trái thực tế.",
+          "1": "'be' chưa được chia.",
+          "3": "Không dùng 'will' trong vế 'if'."
+        }
+      },
+      {
+        "id": "wg14-03",
+        "type": "multiple_choice",
+        "question": "If the price were lower, we ______ 1,000 units.",
+        "options": ["buy", "bought", "will buy", "would buy"],
+        "answerIndex": 3,
+        "sentenceCompleted": "If the price were lower, we would buy 1,000 units.",
+        "sentenceVi": "Nếu giá thấp hơn, chúng tôi sẽ mua 1.000 cái.",
+        "explanationVi": "Vế 'if' dùng 'were' (loại 2) -> vế chính 'would + V nguyên mẫu'.",
+        "whyWrong": {
+          "0": "Thiếu 'would' ở vế chính.",
+          "1": "Quá khứ đơn dùng cho vế 'if', không dùng cho vế chính.",
+          "2": "'will' thuộc câu điều kiện loại 1."
+        }
+      },
+      {
+        "id": "wg14-04",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp:",
+        "options": [
+          "If you would pay a deposit, we would start today.",
+          "If you paid a deposit, we would start today.",
+          "If you paid a deposit, we will started today.",
+          "If you pay a deposit, we would started today."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "If you paid a deposit, we would start today.",
+        "sentenceVi": "Nếu anh/chị đặt cọc, chúng tôi sẽ bắt đầu ngay hôm nay.",
+        "explanationVi": "If + V2/ed, would + V nguyên mẫu.",
+        "whyWrong": {
+          "0": "Thừa 'would' trong vế 'if'.",
+          "2": "Sau 'will' phải là nguyên mẫu, và 'will' không đi với vế quá khứ.",
+          "3": "Sau 'would' phải là động từ nguyên mẫu 'start'."
+        }
+      },
+      {
+        "id": "wg14-05",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu thăm dò khi thương lượng:",
+        "scrambledWords": ["if", "the price", "Would you", "a two-year contract?", "we signed", "lower"],
+        "answerSentence": "Would you lower the price if we signed a two-year contract?",
+        "sentenceCompleted": "Would you lower the price if we signed a two-year contract?",
+        "sentenceVi": "Bên anh/chị có giảm giá nếu chúng tôi ký hợp đồng hai năm không?",
+        "explanationVi": "Vế 'if' đứng sau thì không cần dấu phẩy: Would you + V + if + S + V2/ed."
+      },
+      {
+        "id": "wg14-06",
+        "type": "multiple_choice",
+        "question": "We are ready to sign. If you send the contract today, we ______ it tomorrow.",
+        "options": ["would sign", "signed", "will sign", "would have signed"],
+        "answerIndex": 2,
+        "sentenceCompleted": "We are ready to sign. If you send the contract today, we will sign it tomorrow.",
+        "sentenceVi": "Chúng tôi sẵn sàng ký. Nếu hôm nay anh/chị gửi hợp đồng, ngày mai chúng tôi sẽ ký.",
+        "explanationVi": "Vế 'if' ở hiện tại ('send') và đây là cam kết thật -> loại 1 -> 'will sign'.",
+        "whyWrong": {
+          "0": "'would sign' đi với vế 'if' ở quá khứ.",
+          "1": "'signed' là quá khứ, trong khi việc này ở ngày mai.",
+          "3": "'would have signed' nói về giả định trong quá khứ."
+        }
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk14-01",
+        "title": "Hội thoại 1: Thương lượng giá",
+        "context": "Bạn mua hàng số lượng lớn và muốn được giảm giá.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "Thank you for the quote. The quality is great, but the price is a little high.",
+            "vi": "Cảm ơn báo giá của anh. Chất lượng rất tốt, nhưng giá hơi cao.",
+            "pronunciationTip": "Khen trước, nêu vấn đề sau; nhấn 'a LIT-tle high'."
+          },
+          {
+            "speaker": "Supplier",
+            "en": "I understand. What price did you have in mind?",
+            "vi": "Tôi hiểu. Chị đang nghĩ đến mức giá nào?",
+            "pronunciationTip": "'have in MIND' = đang nghĩ đến."
+          },
+          {
+            "speaker": "You",
+            "en": "If we ordered 500 units, would you lower the price to 40 dollars?",
+            "vi": "Nếu chúng tôi đặt 500 cái, anh có giảm xuống 40 đô không?",
+            "pronunciationTip": "Lên giọng cuối vế 'units', nhấn 'FOR-ty'."
+          },
+          {
+            "speaker": "Supplier",
+            "en": "40 is difficult for us. Could we meet halfway at 45?",
+            "vi": "40 thì khó cho chúng tôi. Mỗi bên nhường một chút, 45 được không?",
+            "pronunciationTip": "Nhấn 'HALF-way'."
+          },
+          {
+            "speaker": "You",
+            "en": "45 sounds reasonable if delivery is free.",
+            "vi": "45 nghe hợp lý, nếu miễn phí giao hàng.",
+            "pronunciationTip": "Nhấn 'REA-son-a-ble' và 'FREE'."
+          },
+          {
+            "speaker": "Supplier",
+            "en": "All right. It's a deal!",
+            "vi": "Được rồi. Chốt nhé!",
+            "pronunciationTip": "Nhấn 'DEAL'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Bạn muốn thuê văn phòng nhưng giá cao. Khen một điểm, nêu giá mong muốn và đưa ra điều kiện đổi lại.",
+          "suggestedPattern": "I like..., but... If we signed for two years, would you...?"
+        }
+      },
+      {
+        "id": "spk14-02",
+        "title": "Hội thoại 2: Chốt lại điều khoản",
+        "context": "Hai bên nhắc lại thỏa thuận trước khi ký.",
+        "turns": [
+          {
+            "speaker": "Partner",
+            "en": "Let's go over the main terms again.",
+            "vi": "Mình điểm lại các điều khoản chính nhé.",
+            "pronunciationTip": "'go O-ver' = xem lại."
+          },
+          {
+            "speaker": "You",
+            "en": "Sure. It is a one-year contract, with a 30% deposit.",
+            "vi": "Vâng. Hợp đồng một năm, đặt cọc 30%.",
+            "pronunciationTip": "Nhấn các con số: 'ONE-year', 'THIR-ty per-CENT'."
+          },
+          {
+            "speaker": "Partner",
+            "en": "Correct. Could you pay the rest in 15 days?",
+            "vi": "Đúng rồi. Bên bạn thanh toán phần còn lại trong 15 ngày được không?",
+            "pronunciationTip": "Phân biệt 'fif-TEEN' và 'FIF-ty'."
+          },
+          {
+            "speaker": "You",
+            "en": "15 days is a bit short for us. Would 30 days be possible?",
+            "vi": "15 ngày hơi gấp với chúng tôi. 30 ngày có được không ạ?",
+            "pronunciationTip": "Từ chối nhẹ rồi đề nghị ngay phương án khác."
+          },
+          {
+            "speaker": "Partner",
+            "en": "Yes, we can be flexible. I'll confirm everything in writing.",
+            "vi": "Được, chúng tôi linh hoạt được. Tôi sẽ xác nhận mọi thứ bằng văn bản.",
+            "pronunciationTip": "Nhấn 'FLEX-i-ble' và 'in WRIT-ing'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Tóm tắt một thỏa thuận bằng 3 câu: thời hạn hợp đồng, tiền đặt cọc, thời hạn thanh toán.",
+          "suggestedPattern": "It is a ... contract. We will pay a ... deposit. The rest will be paid in ... days."
+        }
+      }
+    ]
+  }
+}

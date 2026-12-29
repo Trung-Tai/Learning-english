@@ -39,21 +39,15 @@ export class FileLessonRepository implements ILessonRepository {
         }
       }
     } else {
-      const levels = (roadmap.levels as Array<Record<string, unknown>>) ?? [];
-      const found = levels.find(
-        (lv) => `thpt-lv${lv.level}` === unitId || `level-${lv.level}` === unitId || String(lv.level) === unitId
-      );
+      const levels =
+        (roadmap.levels as Array<{ level: number; units?: Array<Record<string, unknown>> }>) ?? [];
+      const units = levels.flatMap((lv) => lv.units ?? []);
+      // "thpt-lv2" (không kèm số bài) là đường dẫn cũ, mở bài đầu tiên của level đó.
+      const found =
+        units.find((u) => u.id === unitId) ??
+        levels.find((lv) => `thpt-lv${lv.level}` === unitId)?.units?.[0];
       if (found?.dataFile) {
         targetFile = String(found.dataFile);
-      } else {
-        // Also allow matching unitId inside the files directly
-        for (const lv of levels) {
-          if (!lv.dataFile) continue;
-          const content = await this.readJsonSafe(String(lv.dataFile));
-          if (content?.unitId === unitId) {
-            return content;
-          }
-        }
       }
     }
 

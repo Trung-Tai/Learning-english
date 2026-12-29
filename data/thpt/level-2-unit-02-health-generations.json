@@ -1,0 +1,800 @@
+{
+  "unitId": "thpt-lv2-u02",
+  "track": "thpt_8plus",
+  "level": 2,
+  "targetScore": "6.5 - 7.5",
+  "cefr": "B1",
+  "title": "Sức Khỏe & Khoảng Cách Thế Hệ (Lớp 11)",
+  "learningGoal": "Nắm 20 từ vựng chủ đề Sức khỏe & Thế hệ (lớp 11), dùng đúng mệnh đề quan hệ who / which / that / whose / where, và luyện Đọc điền Tờ rơi, Sắp xếp đoạn văn, Đọc hiểu ngắn.",
+  "vocabulary": [
+    {
+      "id": "thpt2b-balanced-diet",
+      "word": "balanced diet",
+      "ipa": "/ˌbæl.ənst ˈdaɪ.ət/",
+      "pos": "noun phrase",
+      "level": "B1",
+      "meaningVi": "chế độ ăn cân bằng",
+      "collocations": ["eat a balanced diet", "keep a balanced diet"],
+      "exampleEn": "A balanced diet includes plenty of vegetables.",
+      "exampleVi": "Một chế độ ăn cân bằng gồm nhiều rau."
+    },
+    {
+      "id": "thpt2b-nutrient",
+      "word": "nutrient",
+      "ipa": "/ˈnjuː.tri.ənt/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "chất dinh dưỡng",
+      "wordFamily": ["nutrition (n)", "nutritious (adj)"],
+      "collocations": ["essential nutrients", "rich in nutrients"],
+      "exampleEn": "Fruit provides many essential nutrients.",
+      "exampleVi": "Trái cây cung cấp nhiều chất dinh dưỡng thiết yếu."
+    },
+    {
+      "id": "thpt2b-work-out",
+      "word": "work out",
+      "ipa": "/wɜːk aʊt/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "tập thể dục",
+      "collocations": ["work out at the gym", "work out regularly"],
+      "exampleEn": "My brother works out three times a week.",
+      "exampleVi": "Anh trai tôi tập thể dục ba lần một tuần."
+    },
+    {
+      "id": "thpt2b-regularly",
+      "word": "regularly",
+      "ipa": "/ˈreɡ.jə.lə.li/",
+      "pos": "adverb",
+      "level": "B1",
+      "meaningVi": "thường xuyên, đều đặn",
+      "wordFamily": ["regular (adj)", "regularity (n)"],
+      "collocations": ["exercise regularly", "meet regularly"],
+      "exampleEn": "You will feel better if you exercise regularly.",
+      "exampleVi": "Bạn sẽ thấy khỏe hơn nếu tập thể dục đều đặn."
+    },
+    {
+      "id": "thpt2b-life-expectancy",
+      "word": "life expectancy",
+      "ipa": "/ˈlaɪf ɪkˌspek.tən.si/",
+      "pos": "noun phrase",
+      "level": "C1",
+      "meaningVi": "tuổi thọ trung bình",
+      "collocations": ["average life expectancy", "increase life expectancy"],
+      "exampleEn": "Better healthcare has increased life expectancy.",
+      "exampleVi": "Y tế tốt hơn đã làm tăng tuổi thọ trung bình."
+    },
+    {
+      "id": "thpt2b-treatment",
+      "word": "treatment",
+      "ipa": "/ˈtriːt.mənt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "sự điều trị",
+      "wordFamily": ["treat (v)"],
+      "collocations": ["medical treatment", "receive treatment"],
+      "exampleEn": "He received treatment at a local hospital.",
+      "exampleVi": "Ông ấy được điều trị ở bệnh viện địa phương."
+    },
+    {
+      "id": "thpt2b-infection",
+      "word": "infection",
+      "ipa": "/ɪnˈfek.ʃən/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "sự nhiễm trùng, lây nhiễm",
+      "wordFamily": ["infect (v)", "infectious (adj)"],
+      "collocations": ["prevent infection", "a serious infection"],
+      "exampleEn": "Washing your hands helps prevent infection.",
+      "exampleVi": "Rửa tay giúp phòng ngừa lây nhiễm."
+    },
+    {
+      "id": "thpt2b-mental-health",
+      "word": "mental health",
+      "ipa": "/ˌmen.təl ˈhelθ/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "sức khỏe tinh thần",
+      "collocations": ["look after your mental health", "mental health problems"],
+      "exampleEn": "Getting enough sleep is good for your mental health.",
+      "exampleVi": "Ngủ đủ giấc tốt cho sức khỏe tinh thần của bạn."
+    },
+    {
+      "id": "thpt2b-give-up",
+      "word": "give up",
+      "ipa": "/ɡɪv ʌp/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "từ bỏ",
+      "collocations": ["give up smoking", "give up fast food"],
+      "exampleEn": "My uncle gave up smoking two years ago.",
+      "exampleVi": "Chú tôi đã bỏ thuốc lá hai năm trước."
+    },
+    {
+      "id": "thpt2b-suffer-from",
+      "word": "suffer from",
+      "ipa": "/ˈsʌf.ə frɒm/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaningVi": "bị, mắc (bệnh), chịu đựng",
+      "collocations": ["suffer from stress", "suffer from a disease"],
+      "exampleEn": "Many students suffer from stress before exams.",
+      "exampleVi": "Nhiều học sinh bị căng thẳng trước kỳ thi."
+    },
+    {
+      "id": "thpt2b-generation-gap",
+      "word": "generation gap",
+      "ipa": "/ˌdʒen.əˈreɪ.ʃən ɡæp/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "khoảng cách thế hệ",
+      "collocations": ["bridge the generation gap", "a wide generation gap"],
+      "exampleEn": "Open conversations can bridge the generation gap.",
+      "exampleVi": "Trò chuyện cởi mở có thể thu hẹp khoảng cách thế hệ."
+    },
+    {
+      "id": "thpt2b-conflict",
+      "word": "conflict",
+      "ipa": "/ˈkɒn.flɪkt/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "mâu thuẫn, xung đột",
+      "collocations": ["family conflicts", "avoid conflict"],
+      "exampleEn": "Different opinions about clothes can cause conflicts.",
+      "exampleVi": "Quan điểm khác nhau về quần áo có thể gây mâu thuẫn."
+    },
+    {
+      "id": "thpt2b-viewpoint",
+      "word": "viewpoint",
+      "ipa": "/ˈvjuː.pɔɪnt/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "quan điểm",
+      "collocations": ["respect different viewpoints", "from my viewpoint"],
+      "exampleEn": "Try to see the problem from your parents' viewpoint.",
+      "exampleVi": "Hãy thử nhìn vấn đề từ quan điểm của bố mẹ bạn."
+    },
+    {
+      "id": "thpt2b-strict",
+      "word": "strict",
+      "ipa": "/strɪkt/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "nghiêm khắc",
+      "wordFamily": ["strictly (adv)"],
+      "collocations": ["strict parents", "strict about homework"],
+      "exampleEn": "My parents are strict about screen time.",
+      "exampleVi": "Bố mẹ tôi nghiêm khắc về thời gian dùng màn hình."
+    },
+    {
+      "id": "thpt2b-extended-family",
+      "word": "extended family",
+      "ipa": "/ɪkˌsten.dɪd ˈfæm.əl.i/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "gia đình nhiều thế hệ",
+      "collocations": ["live in an extended family", "a large extended family"],
+      "exampleEn": "Mai lives in an extended family with her grandparents.",
+      "exampleVi": "Mai sống trong gia đình nhiều thế hệ cùng ông bà."
+    },
+    {
+      "id": "thpt2b-nuclear-family",
+      "word": "nuclear family",
+      "ipa": "/ˌnjuː.klɪə ˈfæm.əl.i/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "gia đình hạt nhân (bố mẹ và con)",
+      "collocations": ["a small nuclear family", "live in a nuclear family"],
+      "exampleEn": "Nuclear families are common in big cities.",
+      "exampleVi": "Gia đình hạt nhân phổ biến ở các thành phố lớn."
+    },
+    {
+      "id": "thpt2b-adapt-to",
+      "word": "adapt to",
+      "ipa": "/əˈdæpt tuː/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaningVi": "thích nghi với",
+      "wordFamily": ["adaptation (n)", "adaptable (adj)"],
+      "collocations": ["adapt to change", "adapt to a new school"],
+      "exampleEn": "Older people may find it hard to adapt to new technology.",
+      "exampleVi": "Người lớn tuổi có thể thấy khó thích nghi với công nghệ mới."
+    },
+    {
+      "id": "thpt2b-influence",
+      "word": "influence",
+      "ipa": "/ˈɪn.flu.əns/",
+      "pos": "noun / verb",
+      "level": "B1",
+      "meaningVi": "ảnh hưởng",
+      "wordFamily": ["influential (adj)"],
+      "collocations": ["have an influence on", "influence a decision"],
+      "exampleEn": "Social media has a strong influence on teenagers.",
+      "exampleVi": "Mạng xã hội có ảnh hưởng lớn đến thiếu niên."
+    },
+    {
+      "id": "thpt2b-independent",
+      "word": "independent",
+      "ipa": "/ˌɪn.dɪˈpen.dənt/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "độc lập, tự lập",
+      "wordFamily": ["independence (n)", "independently (adv)"],
+      "collocations": ["become independent", "independent of your parents"],
+      "exampleEn": "Part-time jobs help teenagers become independent.",
+      "exampleVi": "Việc làm thêm giúp thiếu niên trở nên tự lập."
+    },
+    {
+      "id": "thpt2b-get-on-with",
+      "word": "get on with",
+      "ipa": "/ɡet ɒn wɪð/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "hòa thuận với",
+      "collocations": ["get on well with", "get on with your parents"],
+      "exampleEn": "I get on well with my grandmother.",
+      "exampleVi": "Tôi rất hòa thuận với bà."
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"balance","ipa":"/ˈbæl.əns/","partOfSpeech":"v/n","meaningVi":"cân bằng; sự cân bằng","pastForm":"balanced","section":"vocabulary","exampleEn":"A balanced diet includes plenty of vegetables.","exampleVi":"Một chế độ ăn cân bằng gồm nhiều rau."},
+    {"word":"include","ipa":"/ɪnˈkluːd/","partOfSpeech":"v","meaningVi":"bao gồm","pastForm":"included","section":"vocabulary","exampleEn":"A balanced diet includes plenty of vegetables.","exampleVi":"Một chế độ ăn cân bằng gồm nhiều rau."},
+    {"word":"plenty","ipa":"/ˈplen.ti/","partOfSpeech":"pron","meaningVi":"nhiều (plenty of)","section":"vocabulary","exampleEn":"A balanced diet includes plenty of vegetables.","exampleVi":"Một chế độ ăn cân bằng gồm nhiều rau."},
+    {"word":"vegetable","ipa":"/ˈvedʒ.tə.bəl/","partOfSpeech":"n","meaningVi":"rau củ","section":"vocabulary","exampleEn":"A balanced diet includes plenty of vegetables.","exampleVi":"Một chế độ ăn cân bằng gồm nhiều rau."},
+    {"word":"keep","ipa":"/kiːp/","partOfSpeech":"v","meaningVi":"giữ","pastForm":"kept","section":"vocabulary","exampleEn":"keep a balanced diet"},
+    {"word":"fruit","ipa":"/fruːt/","partOfSpeech":"n","meaningVi":"trái cây","section":"vocabulary","exampleEn":"Fruit provides many essential nutrients.","exampleVi":"Trái cây cung cấp nhiều chất dinh dưỡng thiết yếu."},
+    {"word":"rich","ipa":"/rɪtʃ/","partOfSpeech":"adj","meaningVi":"giàu","section":"vocabulary","exampleEn":"rich in nutrients"},
+    {"word":"brother","ipa":"/ˈbrʌð.ə/","partOfSpeech":"n","meaningVi":"anh, em trai","section":"vocabulary","exampleEn":"My brother works out three times a week.","exampleVi":"Anh trai tôi tập thể dục ba lần một tuần."},
+    {"word":"gym","ipa":"/dʒɪm/","partOfSpeech":"n","meaningVi":"phòng tập","section":"vocabulary","exampleEn":"A short conversation at dinner may be as good for you as an hour at the gym."},
+    {"word":"feel","ipa":"/fiːl/","partOfSpeech":"v","meaningVi":"cảm thấy","pastForm":"felt","section":"vocabulary","exampleEn":"You will feel better if you exercise regularly.","exampleVi":"Bạn sẽ thấy khỏe hơn nếu tập thể dục đều đặn."},
+    {"word":"exercise","ipa":"/ˈek.sə.saɪz/","partOfSpeech":"n/v","meaningVi":"bài tập; tập thể dục","pastForm":"exercised","section":"vocabulary","exampleEn":"You will feel better if you exercise regularly.","exampleVi":"Bạn sẽ thấy khỏe hơn nếu tập thể dục đều đặn."},
+    {"word":"healthcare","ipa":"/ˈhelθ.keə/","partOfSpeech":"n","meaningVi":"chăm sóc sức khỏe","section":"vocabulary","exampleEn":"Better healthcare has increased life expectancy.","exampleVi":"Y tế tốt hơn đã làm tăng tuổi thọ trung bình."},
+    {"word":"increase","ipa":"/ɪnˈkriːs/","partOfSpeech":"v","meaningVi":"tăng lên","pastForm":"increased","section":"vocabulary","exampleEn":"Better healthcare has increased life expectancy.","exampleVi":"Y tế tốt hơn đã làm tăng tuổi thọ trung bình."},
+    {"word":"average","ipa":"/ˈæv.ər.ɪdʒ/","partOfSpeech":"adj","meaningVi":"trung bình","section":"vocabulary","exampleEn":"average life expectancy"},
+    {"word":"medical","ipa":"/ˈmed.ɪ.kəl/","partOfSpeech":"adj","meaningVi":"(thuộc) y tế","section":"vocabulary","exampleEn":"medical treatment"},
+    {"word":"prevent","ipa":"/prɪˈvent/","partOfSpeech":"v","meaningVi":"ngăn ngừa","pastForm":"prevented","section":"vocabulary","exampleEn":"Washing your hands helps prevent infection.","exampleVi":"Rửa tay giúp phòng ngừa lây nhiễm."},
+    {"word":"enough","ipa":"/ɪˈnʌf/","partOfSpeech":"adj/adv","meaningVi":"đủ","section":"vocabulary","exampleEn":"Getting enough sleep is good for your mental health.","exampleVi":"Ngủ đủ giấc tốt cho sức khỏe tinh thần của bạn."},
+    {"word":"sleep","ipa":"/sliːp/","partOfSpeech":"v/n","meaningVi":"ngủ; giấc ngủ","pastForm":"slept","section":"vocabulary","exampleEn":"Getting enough sleep is good for your mental health.","exampleVi":"Ngủ đủ giấc tốt cho sức khỏe tinh thần của bạn."},
+    {"word":"uncle","ipa":"/ˈʌŋ.kəl/","partOfSpeech":"n","meaningVi":"chú, bác, cậu","section":"vocabulary","exampleEn":"My uncle gave up smoking two years ago.","exampleVi":"Chú tôi đã bỏ thuốc lá hai năm trước."},
+    {"word":"smoke","ipa":"/sməʊk/","partOfSpeech":"v","meaningVi":"hút thuốc","pastForm":"smoked","section":"vocabulary","exampleEn":"My uncle gave up smoking two years ago.","exampleVi":"Chú tôi đã bỏ thuốc lá hai năm trước."},
+    {"word":"fast","ipa":"/fɑːst/","partOfSpeech":"adj","meaningVi":"nhanh","section":"vocabulary","exampleEn":"The doctor advised him to ______ fast food to lower his blood pressure.","exampleVi":"Bác sĩ khuyên ông ấy bỏ đồ ăn nhanh để hạ huyết áp."},
+    {"word":"food","ipa":"/fuːd/","partOfSpeech":"n","meaningVi":"thức ăn","section":"vocabulary","exampleEn":"Choose food which contains a lot of nutrients.","exampleVi":"Hãy chọn thực phẩm chứa nhiều chất dinh dưỡng."},
+    {"word":"stress","ipa":"/stres/","partOfSpeech":"n","meaningVi":"căng thẳng","section":"vocabulary","exampleEn":"Many students suffer from stress before exams.","exampleVi":"Nhiều học sinh bị căng thẳng trước kỳ thi."},
+    {"word":"exam","ipa":"/ɪɡˈzæm/","partOfSpeech":"n","meaningVi":"kỳ thi","section":"vocabulary","exampleEn":"Many students suffer from stress before exams.","exampleVi":"Nhiều học sinh bị căng thẳng trước kỳ thi."},
+    {"word":"disease","ipa":"/dɪˈziːz/","partOfSpeech":"n","meaningVi":"bệnh","section":"vocabulary","exampleEn":"suffer from a disease"},
+    {"word":"conversation","ipa":"/ˌkɒn.vəˈseɪ.ʃən/","partOfSpeech":"n","meaningVi":"cuộc trò chuyện","section":"vocabulary","exampleEn":"Open conversations can bridge the generation gap.","exampleVi":"Trò chuyện cởi mở có thể thu hẹp khoảng cách thế hệ."},
+    {"word":"wide","ipa":"/waɪd/","partOfSpeech":"adj","meaningVi":"rộng","section":"vocabulary","exampleEn":"Instead, it means eating a wide variety of food in reasonable amounts."},
+    {"word":"different","ipa":"/ˈdɪf.ər.ənt/","partOfSpeech":"adj","meaningVi":"khác, khác nhau","section":"vocabulary","exampleEn":"Different opinions about clothes can cause conflicts.","exampleVi":"Quan điểm khác nhau về quần áo có thể gây mâu thuẫn."},
+    {"word":"avoid","ipa":"/əˈvɔɪd/","partOfSpeech":"v","meaningVi":"tránh","pastForm":"avoided","section":"vocabulary","exampleEn":"avoid conflict"},
+    {"word":"screen","ipa":"/skriːn/","partOfSpeech":"n","meaningVi":"màn hình","section":"vocabulary","exampleEn":"My parents are strict about screen time.","exampleVi":"Bố mẹ tôi nghiêm khắc về thời gian dùng màn hình."},
+    {"word":"homework","ipa":"/ˈhəʊm.wɜːk/","partOfSpeech":"n","meaningVi":"bài tập về nhà","section":"vocabulary","exampleEn":"strict about homework"},
+    {"word":"extend","ipa":"/ɪkˈstend/","partOfSpeech":"v","meaningVi":"kéo dài, gia hạn","pastForm":"extended","section":"vocabulary","exampleEn":"Mai lives in an extended family with her grandparents.","exampleVi":"Mai sống trong gia đình nhiều thế hệ cùng ông bà."},
+    {"word":"grandparent","ipa":"/ˈɡræn.peə.rənt/","partOfSpeech":"n","meaningVi":"ông hoặc bà","section":"vocabulary","exampleEn":"Mai lives in an extended family with her grandparents.","exampleVi":"Mai sống trong gia đình nhiều thế hệ cùng ông bà."},
+    {"word":"live","ipa":"/lɪv/","partOfSpeech":"v","meaningVi":"sống","pastForm":"lived","section":"vocabulary","exampleEn":"My grandparents, my parents and I live together. We are an ______.","exampleVi":"Ông bà, bố mẹ và tôi sống cùng nhau. Chúng tôi là gia đình nhiều thế hệ."},
+    {"word":"common","ipa":"/ˈkɒm.ən/","partOfSpeech":"adj","meaningVi":"phổ biến, chung","section":"vocabulary","exampleEn":"Nuclear families are common in big cities.","exampleVi":"Gia đình hạt nhân phổ biến ở các thành phố lớn."},
+    {"word":"decision","ipa":"/dɪˈsɪʒ.ən/","partOfSpeech":"n","meaningVi":"quyết định","section":"vocabulary","exampleEn":"influence a decision"},
+    {"word":"become","ipa":"/bɪˈkʌm/","partOfSpeech":"v","meaningVi":"trở nên, trở thành","pastForm":"became","section":"vocabulary","exampleEn":"Part-time jobs help teenagers become independent.","exampleVi":"Việc làm thêm giúp thiếu niên trở nên tự lập."},
+    {"word":"grandmother","ipa":"/ˈɡræn.mʌð.ə/","partOfSpeech":"n","meaningVi":"bà","section":"vocabulary","exampleEn":"I get on well with my grandmother.","exampleVi":"Tôi rất hòa thuận với bà."},
+    {"word":"worker","ipa":"/ˈwɜː.kə/","partOfSpeech":"n","meaningVi":"người lao động","section":"vocabulary","exampleEn":"Many office workers ______ back pain because they sit all day.","exampleVi":"Nhiều nhân viên văn phòng bị đau lưng vì ngồi cả ngày."},
+    {"word":"back","ipa":"/bæk/","partOfSpeech":"adv/n","meaningVi":"trở lại; cái lưng","section":"vocabulary","exampleEn":"Many office workers ______ back pain because they sit all day.","exampleVi":"Nhiều nhân viên văn phòng bị đau lưng vì ngồi cả ngày."},
+    {"word":"pain","ipa":"/peɪn/","partOfSpeech":"n","meaningVi":"cơn đau","section":"vocabulary","exampleEn":"Many office workers ______ back pain because they sit all day.","exampleVi":"Nhiều nhân viên văn phòng bị đau lưng vì ngồi cả ngày."},
+    {"word":"advice","ipa":"/ədˈvaɪs/","partOfSpeech":"n","meaningVi":"lời khuyên","section":"vocabulary","exampleEn":"Teenagers want more ______, but they still need advice from adults.","exampleVi":"Thiếu niên muốn được tự lập hơn, nhưng vẫn cần lời khuyên từ người lớn."},
+    {"word":"adult","ipa":"/ˈæd.ʌlt/","partOfSpeech":"n","meaningVi":"người lớn","section":"vocabulary","exampleEn":"Teenagers want more ______, but they still need advice from adults.","exampleVi":"Thiếu niên muốn được tự lập hơn, nhưng vẫn cần lời khuyên từ người lớn."},
+    {"word":"depend","ipa":"/dɪˈpend/","partOfSpeech":"v","meaningVi":"phụ thuộc (depend on)","pastForm":"depended","section":"vocabulary","exampleEn":"It depends on the weather.","exampleVi":"Điều đó phụ thuộc vào thời tiết."},
+    {"word":"bean","ipa":"/biːn/","partOfSpeech":"n","meaningVi":"hạt đậu","section":"vocabulary","exampleEn":"Beans and eggs are cheap but very ______.","exampleVi":"Đậu và trứng rẻ nhưng rất bổ dưỡng."},
+    {"word":"egg","ipa":"/eɡ/","partOfSpeech":"n","meaningVi":"trứng","section":"vocabulary","exampleEn":"Beans and eggs are cheap but very ______.","exampleVi":"Đậu và trứng rẻ nhưng rất bổ dưỡng."},
+    {"word":"cheap","ipa":"/tʃiːp/","partOfSpeech":"adj","meaningVi":"rẻ","section":"vocabulary","exampleEn":"Beans and eggs are cheap but very ______.","exampleVi":"Đậu và trứng rẻ nhưng rất bổ dưỡng."},
+    {"word":"doctor","ipa":"/ˈdɒk.tə/","partOfSpeech":"n","meaningVi":"bác sĩ","section":"vocabulary","exampleEn":"The doctor advised him to ______ fast food to lower his blood pressure.","exampleVi":"Bác sĩ khuyên ông ấy bỏ đồ ăn nhanh để hạ huyết áp."},
+    {"word":"advise","ipa":"/ədˈvaɪz/","partOfSpeech":"v","meaningVi":"khuyên","pastForm":"advised","section":"vocabulary","exampleEn":"The doctor advised him to ______ fast food to lower his blood pressure.","exampleVi":"Bác sĩ khuyên ông ấy bỏ đồ ăn nhanh để hạ huyết áp."},
+    {"word":"lower","ipa":"/ˈləʊ.ə/","partOfSpeech":"v","meaningVi":"hạ thấp, làm giảm","pastForm":"lowered","section":"vocabulary","exampleEn":"The doctor advised him to ______ fast food to lower his blood pressure.","exampleVi":"Bác sĩ khuyên ông ấy bỏ đồ ăn nhanh để hạ huyết áp."},
+    {"word":"blood","ipa":"/blʌd/","partOfSpeech":"n","meaningVi":"máu","section":"vocabulary","exampleEn":"The doctor advised him to ______ fast food to lower his blood pressure.","exampleVi":"Bác sĩ khuyên ông ấy bỏ đồ ăn nhanh để hạ huyết áp."},
+    {"word":"pressure","ipa":"/ˈpreʃ.ə/","partOfSpeech":"n","meaningVi":"áp lực (blood pressure = huyết áp)","section":"vocabulary","exampleEn":"The doctor advised him to ______ fast food to lower his blood pressure.","exampleVi":"Bác sĩ khuyên ông ấy bỏ đồ ăn nhanh để hạ huyết áp."},
+    {"word":"likely","ipa":"/ˈlaɪ.kli/","partOfSpeech":"adj","meaningVi":"có khả năng","section":"grammar","exampleEn":"People who sleep well are less likely to suffer from stress.","exampleVi":"Những người ngủ ngon ít bị căng thẳng hơn."},
+    {"word":"choose","ipa":"/tʃuːz/","partOfSpeech":"v","meaningVi":"chọn","pastForm":"chose","section":"grammar","exampleEn":"Choose food which contains a lot of nutrients.","exampleVi":"Hãy chọn thực phẩm chứa nhiều chất dinh dưỡng."},
+    {"word":"contain","ipa":"/kənˈteɪn/","partOfSpeech":"v","meaningVi":"chứa","pastForm":"contained","section":"grammar","exampleEn":"Choose food which contains a lot of nutrients.","exampleVi":"Hãy chọn thực phẩm chứa nhiều chất dinh dưỡng."},
+    {"word":"grandfather","ipa":"/ˈɡræn.fɑː.ðə/","partOfSpeech":"n","meaningVi":"ông","section":"grammar","exampleEn":"This is the park where my grandfather works out every morning.","exampleVi":"Đây là công viên nơi ông tôi tập thể dục mỗi sáng."},
+    {"word":"admire","ipa":"/ədˈmaɪə/","partOfSpeech":"v","meaningVi":"ngưỡng mộ","pastForm":"admired","section":"grammar","exampleEn":"I admire people ______ viewpoints are different from mine but who still listen to me.","exampleVi":"Tôi ngưỡng mộ những người có quan điểm khác tôi nhưng vẫn lắng nghe tôi."},
+    {"word":"offer","ipa":"/ˈɒf.ə/","partOfSpeech":"v/n","meaningVi":"đưa ra, đề nghị; lời đề nghị","pastForm":"offered","section":"grammar","exampleEn":"The health centre ______ my mother works offers free check-ups.","exampleVi":"Trung tâm y tế nơi mẹ tôi làm việc khám sức khỏe miễn phí."},
+    {"word":"check","ipa":"/tʃek/","partOfSpeech":"v/n","meaningVi":"kiểm tra","pastForm":"checked","section":"grammar","exampleEn":"The health centre ______ my mother works offers free check-ups.","exampleVi":"Trung tâm y tế nơi mẹ tôi làm việc khám sức khỏe miễn phí."},
+    {"word":"smartphone","ipa":"/ˈsmɑːt.fəʊn/","partOfSpeech":"n","meaningVi":"điện thoại thông minh","section":"grammar","exampleEn":"My grandmother, ______ is 78, is learning to use a smartphone.","exampleVi":"Bà tôi, 78 tuổi, đang học dùng điện thoại thông minh."},
+    {"word":"teen","ipa":"/tiːn/","partOfSpeech":"n","meaningVi":"thanh thiếu niên","section":"exam","exampleEn":"Many teens use this app.","exampleVi":"Nhiều thiếu niên dùng ứng dụng này."},
+    {"word":"fit","ipa":"/fɪt/","partOfSpeech":"adj","meaningVi":"khỏe khoắn, cân đối","section":"exam","exampleEn":"Why not get fit with the people ______ love you most?","exampleVi":"Sao không rèn luyện sức khỏe cùng những người yêu thương bạn nhất?"},
+    {"word":"minute","ipa":"/ˈmɪn.ɪt/","partOfSpeech":"n","meaningVi":"phút","section":"exam","exampleEn":"Walking for thirty minutes a day, for instance, can strengthen the heart and improve sleep."},
+    {"word":"such","ipa":"/sʌtʃ/","partOfSpeech":"det","meaningVi":"như vậy (such as = chẳng hạn như)","section":"exam","exampleEn":"I like fruit such as apples.","exampleVi":"Tôi thích trái cây, chẳng hạn như táo."},
+    {"word":"phone","ipa":"/fəʊn/","partOfSpeech":"n","meaningVi":"điện thoại","section":"exam","exampleEn":"- Talk more: turn off your phones at dinner and share your stories."},
+    {"word":"concentrate","ipa":"/ˈkɒn.sən.treɪt/","partOfSpeech":"v","meaningVi":"tập trung","pastForm":"concentrated","section":"exam","exampleEn":"Teenagers ______ sleep fewer than seven hours often find it hard to concentrate.","exampleVi":"Những thiếu niên ngủ ít hơn bảy tiếng thường khó tập trung."},
+    {"word":"interested","ipa":"/ˈɪn.trə.stɪd/","partOfSpeech":"adj","meaningVi":"quan tâm, hứng thú (interested in)","section":"exam","exampleEn":"Interested in ______ our Family Fitness Club?","exampleVi":"Bạn quan tâm đến việc tham gia Câu lạc bộ Thể dục Gia đình của chúng tôi?"},
+    {"word":"fitness","ipa":"/ˈfɪt.nəs/","partOfSpeech":"n","meaningVi":"thể lực, sự khỏe khoắn","section":"exam","exampleEn":"Interested in ______ our Family Fitness Club?","exampleVi":"Bạn quan tâm đến việc tham gia Câu lạc bộ Thể dục Gia đình của chúng tôi?"},
+    {"word":"today","ipa":"/təˈdeɪ/","partOfSpeech":"adv","meaningVi":"hôm nay","section":"exam","exampleEn":"It is hot today.","exampleVi":"Hôm nay trời nóng."},
+    {"word":"widen","ipa":"/ˈwaɪ.dən/","partOfSpeech":"v","meaningVi":"mở rộng, nới rộng","pastForm":"widened","section":"exam","exampleEn":"They will widen this road.","exampleVi":"Họ sẽ mở rộng con đường này."},
+    {"word":"example","ipa":"/ɪɡˈzɑːm.pəl/","partOfSpeech":"n","meaningVi":"ví dụ","section":"exam","exampleEn":"For example, many parents worry that their children spend too much time online."},
+    {"word":"worry","ipa":"/ˈwʌr.i/","partOfSpeech":"v","meaningVi":"lo lắng","pastForm":"worried","section":"exam","exampleEn":"For example, many parents worry that their children spend too much time online."},
+    {"word":"spend","ipa":"/spend/","partOfSpeech":"v","meaningVi":"tiêu (tiền); dành (thời gian)","pastForm":"spent","section":"exam","exampleEn":"For example, many parents worry that their children spend too much time online."},
+    {"word":"online","ipa":"/ˌɒnˈlaɪn/","partOfSpeech":"adj/adv","meaningVi":"trực tuyến, trên mạng","section":"exam","exampleEn":"For example, many parents worry that their children spend too much time online."},
+    {"word":"conclusion","ipa":"/kənˈkluː.ʒən/","partOfSpeech":"n","meaningVi":"kết luận","section":"exam","exampleEn":"In conclusion, listening and respect are the best ways to bring family members closer."},
+    {"word":"close","ipa":"/kləʊz/","partOfSpeech":"v/adj","meaningVi":"đóng; (đọc /kləʊs/) gần","pastForm":"closed","section":"exam","exampleEn":"In conclusion, listening and respect are the best ways to bring family members closer."},
+    {"word":"exist","ipa":"/ɪɡˈzɪst/","partOfSpeech":"v","meaningVi":"tồn tại","pastForm":"existed","section":"exam","exampleEn":"The generation gap exists in many families and often comes from different viewpoints."},
+    {"word":"solve","ipa":"/sɒlv/","partOfSpeech":"v","meaningVi":"giải quyết","pastForm":"solved","section":"exam","exampleEn":"To solve this problem, both sides should talk openly and agree on some clear rules."},
+    {"word":"side","ipa":"/saɪd/","partOfSpeech":"n","meaningVi":"bên, phía","section":"exam","exampleEn":"Print on one side of the paper.","exampleVi":"Hãy in trên một mặt giấy."},
+    {"word":"openly","ipa":"/ˈəʊ.pən.li/","partOfSpeech":"adv","meaningVi":"cởi mở, công khai","section":"exam","exampleEn":"To solve this problem, both sides should talk openly and agree on some clear rules."},
+    {"word":"agree","ipa":"/əˈɡriː/","partOfSpeech":"v","meaningVi":"đồng ý","pastForm":"agreed","section":"exam","exampleEn":"To solve this problem, both sides should talk openly and agree on some clear rules."},
+    {"word":"clear","ipa":"/klɪə/","partOfSpeech":"adj","meaningVi":"rõ ràng","section":"exam","exampleEn":"To solve this problem, both sides should talk openly and agree on some clear rules."},
+    {"word":"rule","ipa":"/ruːl/","partOfSpeech":"n","meaningVi":"quy tắc","section":"exam","exampleEn":"To solve this problem, both sides should talk openly and agree on some clear rules."},
+    {"word":"internet","ipa":"/ˈɪn.tə.net/","partOfSpeech":"n","meaningVi":"mạng internet","section":"exam","exampleEn":"Their children, however, see the Internet as a place to learn and meet friends."},
+    {"word":"believe","ipa":"/bɪˈliːv/","partOfSpeech":"v","meaningVi":"tin rằng","pastForm":"believed","section":"exam","exampleEn":"Many people believe that staying healthy requires expensive gyms and special food."},
+    {"word":"expensive","ipa":"/ɪkˈspen.sɪv/","partOfSpeech":"adj","meaningVi":"đắt","section":"exam","exampleEn":"Many people believe that staying healthy requires expensive gyms and special food."},
+    {"word":"special","ipa":"/ˈspeʃ.əl/","partOfSpeech":"adj","meaningVi":"đặc biệt","section":"exam","exampleEn":"Many people believe that staying healthy requires expensive gyms and special food."},
+    {"word":"say","ipa":"/seɪ/","partOfSpeech":"v","meaningVi":"nói","pastForm":"said","section":"exam","exampleEn":"However, doctors say that small daily habits matter more."},
+    {"word":"matter","ipa":"/ˈmæt.ə/","partOfSpeech":"v/n","meaningVi":"quan trọng, có vấn đề; vấn đề","pastForm":"mattered","section":"exam","exampleEn":"However, doctors say that small daily habits matter more."},
+    {"word":"instance","ipa":"/ˈɪn.stəns/","partOfSpeech":"n","meaningVi":"ví dụ (for instance = chẳng hạn)","section":"exam","exampleEn":"Walking for thirty minutes a day, for instance, can strengthen the heart and improve sleep."},
+    {"word":"heart","ipa":"/hɑːt/","partOfSpeech":"n","meaningVi":"tim","section":"exam","exampleEn":"Walking for thirty minutes a day, for instance, can strengthen the heart and improve sleep."},
+    {"word":"age","ipa":"/eɪdʒ/","partOfSpeech":"n","meaningVi":"tuổi; thời đại","section":"exam","exampleEn":"It is also free, and people of all ages can do it."},
+    {"word":"important","ipa":"/ɪmˈpɔː.tənt/","partOfSpeech":"adj","meaningVi":"quan trọng","section":"exam","exampleEn":"Food is equally important."},
+    {"word":"mean","ipa":"/miːn/","partOfSpeech":"v","meaningVi":"có nghĩa là","pastForm":"meant","section":"exam","exampleEn":"A balanced diet does not mean giving up everything you enjoy."},
+    {"word":"everything","ipa":"/ˈev.ri.θɪŋ/","partOfSpeech":"pron","meaningVi":"mọi thứ","section":"exam","exampleEn":"A balanced diet does not mean giving up everything you enjoy."},
+    {"word":"variety","ipa":"/vəˈraɪ.ə.ti/","partOfSpeech":"n","meaningVi":"sự đa dạng","section":"exam","exampleEn":"Instead, it means eating a wide variety of food in reasonable amounts."},
+    {"word":"reasonable","ipa":"/ˈriː.zən.ə.bəl/","partOfSpeech":"adj","meaningVi":"hợp lý","section":"exam","exampleEn":"Instead, it means eating a wide variety of food in reasonable amounts."},
+    {"word":"suggest","ipa":"/səˈdʒest/","partOfSpeech":"v","meaningVi":"gợi ý, cho thấy","pastForm":"suggested","section":"exam","exampleEn":"Nutrition experts suggest filling half of your plate with vegetables and fruit, and cutting down on sugary drinks."},
+    {"word":"fill","ipa":"/fɪl/","partOfSpeech":"v","meaningVi":"làm đầy","pastForm":"filled","section":"exam","exampleEn":"Nutrition experts suggest filling half of your plate with vegetables and fruit, and cutting down on sugary drinks."},
+    {"word":"half","ipa":"/hɑːf/","partOfSpeech":"n","meaningVi":"một nửa","section":"exam","exampleEn":"Nutrition experts suggest filling half of your plate with vegetables and fruit, and cutting down on sugary drinks."},
+    {"word":"plate","ipa":"/pleɪt/","partOfSpeech":"n","meaningVi":"cái đĩa","section":"exam","exampleEn":"Nutrition experts suggest filling half of your plate with vegetables and fruit, and cutting down on sugary drinks."},
+    {"word":"cut","ipa":"/kʌt/","partOfSpeech":"v","meaningVi":"cắt, giảm (cut down on)","pastForm":"cut","section":"exam","exampleEn":"Nutrition experts suggest filling half of your plate with vegetables and fruit, and cutting down on sugary drinks."},
+    {"word":"sugary","ipa":"/ˈʃʊɡ.ər.i/","partOfSpeech":"adj","meaningVi":"nhiều đường","section":"exam","exampleEn":"Nutrition experts suggest filling half of your plate with vegetables and fruit, and cutting down on sugary drinks."},
+    {"word":"finally","ipa":"/ˈfaɪ.nəl.i/","partOfSpeech":"adv","meaningVi":"cuối cùng","section":"exam","exampleEn":"Finally, health is not only about the body."},
+    {"word":"body","ipa":"/ˈbɒd.i/","partOfSpeech":"n","meaningVi":"cơ thể","section":"exam","exampleEn":"Finally, health is not only about the body."},
+    {"word":"danger","ipa":"/ˈdeɪn.dʒə/","partOfSpeech":"n","meaningVi":"mối nguy hiểm","section":"exam","exampleEn":"The dangers of sugary drinks"},
+    {"word":"advantage","ipa":"/ədˈvɑːn.tɪdʒ/","partOfSpeech":"n","meaningVi":"lợi thế, ưu điểm","section":"exam","exampleEn":"According to paragraph 1, what is an advantage of walking?"},
+    {"word":"sport","ipa":"/spɔːt/","partOfSpeech":"n","meaningVi":"thể thao","section":"exam","exampleEn":"It burns more energy than other sports."},
+    {"word":"cost","ipa":"/kɒst/","partOfSpeech":"v/n","meaningVi":"có giá; chi phí","pastForm":"cost","section":"exam","exampleEn":"It costs nothing."},
+    {"word":"nothing","ipa":"/ˈnʌθ.ɪŋ/","partOfSpeech":"pron","meaningVi":"không có gì","section":"exam","exampleEn":"It costs nothing."},
+    {"word":"suitable","ipa":"/ˈsuː.tə.bəl/","partOfSpeech":"adj","meaningVi":"phù hợp","section":"exam","exampleEn":"It is only suitable for young people."},
+    {"word":"phrase","ipa":"/freɪz/","partOfSpeech":"n","meaningVi":"cụm từ","section":"exam","exampleEn":"Learn this phrase by heart.","exampleVi":"Hãy học thuộc cụm từ này."},
+    {"word":"meaning","ipa":"/ˈmiː.nɪŋ/","partOfSpeech":"n","meaningVi":"ý nghĩa","section":"exam","exampleEn":"Do you know the meaning of this word?","exampleVi":"Bạn có biết nghĩa của từ này không?"},
+    {"word":"infer","ipa":"/ɪnˈfɜː/","partOfSpeech":"v","meaningVi":"suy ra","pastForm":"inferred","section":"exam","exampleEn":"What can be inferred from the last paragraph?"},
+    {"word":"completely","ipa":"/kəmˈpliːt.li/","partOfSpeech":"adv","meaningVi":"hoàn toàn","section":"exam","exampleEn":"Teenagers should stop using the Internet completely."},
+    {"word":"necessary","ipa":"/ˈnes.ə.ser.i/","partOfSpeech":"adj","meaningVi":"cần thiết","section":"exam","exampleEn":"Exercise is not necessary for teenagers."}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "tv2b-01",
+      "type": "matching",
+      "instruction": "Ghép từ chủ đề Sức khỏe với nghĩa:",
+      "pairs": [
+        { "left": "balanced diet", "right": "chế độ ăn cân bằng", "meaningVi": "eat a balanced diet", "exampleEn": "A balanced diet includes plenty of vegetables." },
+        { "left": "nutrient", "right": "chất dinh dưỡng", "meaningVi": "essential nutrients", "exampleEn": "Fruit provides many essential nutrients." },
+        { "left": "work out", "right": "tập thể dục", "meaningVi": "work out at the gym", "exampleEn": "My brother works out three times a week." },
+        { "left": "treatment", "right": "sự điều trị", "meaningVi": "medical treatment", "exampleEn": "He received treatment at a local hospital." },
+        { "left": "infection", "right": "sự nhiễm trùng, lây nhiễm", "meaningVi": "prevent infection", "exampleEn": "Washing your hands helps prevent infection." },
+        { "left": "mental health", "right": "sức khỏe tinh thần", "meaningVi": "look after your mental health", "exampleEn": "Getting enough sleep is good for your mental health." }
+      ]
+    },
+    {
+      "id": "tv2b-02",
+      "type": "matching",
+      "instruction": "Ghép từ chủ đề Thế hệ với nghĩa:",
+      "pairs": [
+        { "left": "generation gap", "right": "khoảng cách thế hệ", "meaningVi": "bridge the generation gap", "exampleEn": "Open conversations can bridge the generation gap." },
+        { "left": "conflict", "right": "mâu thuẫn, xung đột", "meaningVi": "family conflicts", "exampleEn": "Different opinions about clothes can cause conflicts." },
+        { "left": "viewpoint", "right": "quan điểm", "meaningVi": "respect different viewpoints", "exampleEn": "Try to see the problem from your parents' viewpoint." },
+        { "left": "strict", "right": "nghiêm khắc", "meaningVi": "strict parents", "exampleEn": "My parents are strict about screen time." },
+        { "left": "extended family", "right": "gia đình nhiều thế hệ", "meaningVi": "live in an extended family", "exampleEn": "Mai lives in an extended family with her grandparents." },
+        { "left": "adapt to", "right": "thích nghi với", "meaningVi": "adapt to change", "exampleEn": "Older people may find it hard to adapt to new technology." }
+      ]
+    },
+    {
+      "id": "tv2b-03",
+      "type": "context_fill",
+      "question": "Many office workers ______ back pain because they sit all day.",
+      "options": ["give up", "work out", "suffer from", "get on with"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Many office workers suffer from back pain because they sit all day.",
+      "sentenceVi": "Nhiều nhân viên văn phòng bị đau lưng vì ngồi cả ngày.",
+      "explanationVi": "'suffer from + bệnh/vấn đề' = bị, mắc phải.",
+      "whyWrong": {
+        "0": "'give up' nghĩa là \"từ bỏ\", không hợp nghĩa câu này.",
+        "1": "'work out' nghĩa là \"tập thể dục\", không hợp nghĩa câu này.",
+        "3": "'get on with' nghĩa là \"hòa thuận với\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "tv2b-04",
+      "type": "context_fill",
+      "question": "My grandparents, my parents and I live together. We are an ______.",
+      "options": ["influence", "extended family", "infection", "nutrient"],
+      "answerIndex": 1,
+      "sentenceCompleted": "My grandparents, my parents and I live together. We are an extended family.",
+      "sentenceVi": "Ông bà, bố mẹ và tôi sống cùng nhau. Chúng tôi là gia đình nhiều thế hệ.",
+      "explanationVi": "Có từ ba thế hệ sống chung -> 'extended family'. Chỉ có bố mẹ và con thì là 'nuclear family'.",
+      "whyWrong": {
+        "0": "'influence' nghĩa là \"ảnh hưởng\", không hợp nghĩa câu này.",
+        "2": "'infection' nghĩa là \"sự nhiễm trùng, lây nhiễm\", không hợp nghĩa câu này.",
+        "3": "'nutrient' nghĩa là \"chất dinh dưỡng\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "tv2b-05",
+      "type": "word_family",
+      "question": "Teenagers want more ______, but they still need advice from adults.",
+      "options": ["independent", "independence", "independently", "depend"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Teenagers want more independence, but they still need advice from adults.",
+      "sentenceVi": "Thiếu niên muốn được tự lập hơn, nhưng vẫn cần lời khuyên từ người lớn.",
+      "explanationVi": "Sau 'want more' cần danh từ -> 'independence' (sự độc lập).",
+      "whyWrong": {
+        "0": "'independent' là tính từ, câu này cần danh từ làm tân ngữ.",
+        "2": "'independently' là trạng từ.",
+        "3": "'depend' là động từ và trái nghĩa."
+      }
+    },
+    {
+      "id": "tv2b-06",
+      "type": "word_family",
+      "question": "Beans and eggs are cheap but very ______.",
+      "options": ["nutrient", "nutrition", "nutritious", "nutritiously"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Beans and eggs are cheap but very nutritious.",
+      "sentenceVi": "Đậu và trứng rẻ nhưng rất bổ dưỡng.",
+      "explanationVi": "Sau 'very' và đi với 'are' cần tính từ, song song với 'cheap' -> 'nutritious'.",
+      "whyWrong": {
+        "0": "'nutrient' là danh từ (chất dinh dưỡng).",
+        "1": "'nutrition' là danh từ (dinh dưỡng).",
+        "3": "'nutritiously' là trạng từ."
+      }
+    },
+    {
+      "id": "tv2b-07",
+      "type": "collocation_phrasal",
+      "question": "The doctor advised him to ______ fast food to lower his blood pressure.",
+      "options": ["give up", "work out", "get on with", "bring up"],
+      "answerIndex": 0,
+      "sentenceCompleted": "The doctor advised him to give up fast food to lower his blood pressure.",
+      "sentenceVi": "Bác sĩ khuyên ông ấy bỏ đồ ăn nhanh để hạ huyết áp.",
+      "explanationVi": "'give up + danh từ/V-ing' = từ bỏ thói quen.",
+      "whyWrong": {
+        "1": "'work out' = tập thể dục, không đi với 'fast food'.",
+        "2": "'get on with' = hòa thuận với.",
+        "3": "'bring up' = nuôi dưỡng hoặc nêu ra vấn đề."
+      }
+    },
+    {
+      "id": "tv2b-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'mâu thuẫn, xung đột'",
+      "hintFirstLetter": "c_______",
+      "answer": "conflict",
+      "acceptVariants": ["conflict"],
+      "sentenceCompleted": "Different opinions about clothes can cause conflicts.",
+      "sentenceVi": "Quan điểm khác nhau về quần áo có thể gây mâu thuẫn.",
+      "explanationVi": "conflict (/ˈkɒn.flɪkt/) = mâu thuẫn, xung đột."
+    },
+    {
+      "id": "tv2b-09",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'nghiêm khắc'",
+      "hintFirstLetter": "s_____",
+      "answer": "strict",
+      "acceptVariants": ["strict"],
+      "sentenceCompleted": "My parents are strict about screen time.",
+      "sentenceVi": "Bố mẹ tôi nghiêm khắc về thời gian dùng màn hình.",
+      "explanationVi": "strict (/strɪkt/) = nghiêm khắc."
+    }
+  ],
+  "grammar": {
+    "id": "thpt-g-relative-clauses",
+    "title": "Mệnh đề quan hệ: who / which / that / whose / where",
+    "summary": "Mệnh đề quan hệ bổ nghĩa cho danh từ đứng trước. Xác định danh từ đó là người, vật hay nơi chốn, rồi xem phía sau chỗ trống đang thiếu thành phần gì.",
+    "whenToUse": [
+      {
+        "type": "who / that: chỉ người",
+        "rule": "Danh từ phía trước là người, phía sau thường là động từ (who làm chủ ngữ).",
+        "exampleEn": "People who sleep well are less likely to suffer from stress.",
+        "exampleVi": "Những người ngủ ngon ít bị căng thẳng hơn."
+      },
+      {
+        "type": "which / that: chỉ vật",
+        "rule": "Danh từ phía trước là vật hoặc sự việc.",
+        "exampleEn": "Choose food which contains a lot of nutrients.",
+        "exampleVi": "Hãy chọn thực phẩm chứa nhiều chất dinh dưỡng."
+      },
+      {
+        "type": "whose + danh từ: chỉ sở hữu",
+        "rule": "Ngay sau chỗ trống là một danh từ KHÔNG có mạo từ, nghĩa 'của người/vật đó'.",
+        "exampleEn": "I have a friend whose parents are very strict.",
+        "exampleVi": "Tôi có một người bạn có bố mẹ rất nghiêm khắc."
+      },
+      {
+        "type": "where: chỉ nơi chốn",
+        "rule": "Phía sau 'where' là một câu đủ chủ ngữ và động từ. where = in/at which.",
+        "exampleEn": "This is the park where my grandfather works out every morning.",
+        "exampleVi": "Đây là công viên nơi ông tôi tập thể dục mỗi sáng."
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng 'that' sau dấu phẩy",
+        "explanation": "Mệnh đề không xác định (có dấu phẩy, bổ sung thông tin cho tên riêng hoặc danh từ đã rõ) chỉ dùng who, which, whose, where.",
+        "wrong": "My grandfather, that is 80, still works out.",
+        "right": "My grandfather, who is 80, still works out."
+      },
+      {
+        "rule": "KHÔNG dùng 'where' khi phía sau thiếu chủ ngữ hoặc tân ngữ",
+        "explanation": "Danh từ là nơi chốn chưa chắc đã dùng 'where'. Nếu phía sau là động từ ngay thì dùng 'which/that'.",
+        "wrong": "We visited a hospital where was built in 1950.",
+        "right": "We visited a hospital which was built in 1950."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "tg2b-01",
+        "type": "multiple_choice",
+        "question": "Teenagers ______ exercise regularly often sleep better.",
+        "options": ["which", "who", "whose", "where"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Teenagers who exercise regularly often sleep better.",
+        "sentenceVi": "Những thiếu niên tập thể dục đều đặn thường ngủ ngon hơn.",
+        "explanationVi": "'Teenagers' là người, sau chỗ trống là động từ 'exercise' -> 'who' làm chủ ngữ.",
+        "whyWrong": {
+          "0": "'which' chỉ dùng cho vật.",
+          "2": "Sau 'whose' phải là danh từ, còn 'exercise' ở đây là động từ.",
+          "3": "'where' chỉ nơi chốn."
+        }
+      },
+      {
+        "id": "tg2b-02",
+        "type": "multiple_choice",
+        "question": "I admire people ______ viewpoints are different from mine but who still listen to me.",
+        "options": ["who", "which", "that", "whose"],
+        "answerIndex": 3,
+        "sentenceCompleted": "I admire people whose viewpoints are different from mine but who still listen to me.",
+        "sentenceVi": "Tôi ngưỡng mộ những người có quan điểm khác tôi nhưng vẫn lắng nghe tôi.",
+        "explanationVi": "Sau chỗ trống là danh từ 'viewpoints' không có mạo từ, nghĩa 'quan điểm CỦA họ' -> 'whose'.",
+        "whyWrong": {
+          "0": "Sau 'who' phải là động từ hoặc mệnh đề, không phải danh từ 'viewpoints are'.",
+          "1": "'which' chỉ vật và không chỉ sở hữu.",
+          "2": "'that' không chỉ sở hữu."
+        }
+      },
+      {
+        "id": "tg2b-03",
+        "type": "multiple_choice",
+        "question": "The health centre ______ my mother works offers free check-ups.",
+        "options": ["where", "which", "who", "whose"],
+        "answerIndex": 0,
+        "sentenceCompleted": "The health centre where my mother works offers free check-ups.",
+        "sentenceVi": "Trung tâm y tế nơi mẹ tôi làm việc khám sức khỏe miễn phí.",
+        "explanationVi": "Nơi chốn + phía sau đủ chủ ngữ và động từ ('my mother works') -> 'where'.",
+        "whyWrong": {
+          "1": "'which' chỉ đúng nếu có giới từ: 'which my mother works at'.",
+          "2": "'who' chỉ người.",
+          "3": "'whose' chỉ sở hữu, nghĩa 'mẹ của trung tâm' là sai."
+        }
+      },
+      {
+        "id": "tg2b-04",
+        "type": "multiple_choice",
+        "question": "My grandmother, ______ is 78, is learning to use a smartphone.",
+        "options": ["that", "which", "who", "whom"],
+        "answerIndex": 2,
+        "sentenceCompleted": "My grandmother, who is 78, is learning to use a smartphone.",
+        "sentenceVi": "Bà tôi, 78 tuổi, đang học dùng điện thoại thông minh.",
+        "explanationVi": "Có dấu phẩy -> mệnh đề không xác định, chỉ người, làm chủ ngữ -> 'who'.",
+        "whyWrong": {
+          "0": "Không dùng 'that' sau dấu phẩy.",
+          "1": "'which' chỉ vật.",
+          "3": "'whom' làm tân ngữ, còn ở đây cần chủ ngữ cho 'is'."
+        }
+      },
+      {
+        "id": "tg2b-05",
+        "type": "multiple_choice",
+        "question": "The museum ______ opened last month attracts many young visitors.",
+        "options": ["where", "which", "who", "whose"],
+        "answerIndex": 1,
+        "sentenceCompleted": "The museum which opened last month attracts many young visitors.",
+        "sentenceVi": "Bảo tàng mở cửa tháng trước thu hút nhiều khách trẻ.",
+        "explanationVi": "Bẫy: 'museum' là nơi chốn, nhưng phía sau là động từ 'opened' đang thiếu chủ ngữ -> 'which'.",
+        "whyWrong": {
+          "0": "Sau 'where' phải là câu đủ chủ ngữ, ở đây lại thiếu chủ ngữ.",
+          "2": "'who' chỉ người.",
+          "3": "Sau 'whose' phải là danh từ."
+        }
+      }
+    ]
+  },
+  "examPractice": {
+    "leafletCloze": {
+      "title": "Dạng 2: Đọc điền Tờ rơi (6 câu - Mức 6.5 - 7.0đ)",
+      "passage": "HEALTHY TOGETHER: A GUIDE FOR TEENS AND GRANDPARENTS\nWhy not get fit with the people (1) ______ love you most?\n- Eat well: a balanced diet gives you the energy and (2) ______ you need every day.\n- Move more: (3) ______ out together for 30 minutes a day, such as walking or cycling in the park.\n- Talk more: turn off your phones at dinner and share your stories. This simple habit can (4) ______ the generation gap.\n- Rest well: teenagers (5) ______ sleep fewer than seven hours often find it hard to concentrate.\nInterested in (6) ______ our Family Fitness Club? Call 0123 456 789 today!",
+      "questions": [
+        {
+          "number": 1,
+          "options": ["which", "who", "whose", "where"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Why not get fit with the people who love you most?",
+          "sentenceVi": "Sao không rèn luyện sức khỏe cùng những người yêu thương bạn nhất?",
+          "explanationVi": "'people' là người, phía sau là động từ 'love' -> 'who' làm chủ ngữ.",
+          "whyWrong": {
+            "0": "'which' chỉ dùng cho vật.",
+            "2": "Sau 'whose' phải là danh từ.",
+            "3": "'where' chỉ nơi chốn."
+          }
+        },
+        {
+          "number": 2,
+          "options": ["nutrients", "nutritious", "nutritiously", "nutrient"],
+          "answerIndex": 0,
+          "sentenceCompleted": "A balanced diet gives you the energy and nutrients you need every day.",
+          "sentenceVi": "Chế độ ăn cân bằng cung cấp năng lượng và chất dinh dưỡng bạn cần mỗi ngày.",
+          "explanationVi": "Song song với danh từ 'energy' -> cần danh từ; 'chất dinh dưỡng' đếm được, nói chung nên dùng số nhiều.",
+          "whyWrong": {
+            "1": "'nutritious' là tính từ.",
+            "2": "'nutritiously' là trạng từ.",
+            "3": "Danh từ đếm được số ít cần mạo từ, và nghĩa ở đây là nhiều chất."
+          }
+        },
+        {
+          "number": 3,
+          "options": ["look", "give", "work", "find"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Work out together for 30 minutes a day, such as walking or cycling in the park.",
+          "sentenceVi": "Hãy tập thể dục cùng nhau 30 phút mỗi ngày, ví dụ đi bộ hoặc đạp xe trong công viên.",
+          "explanationVi": "'work out' = tập thể dục; dấu hiệu 'walking or cycling'.",
+          "whyWrong": {
+            "0": "'look out' = coi chừng, cẩn thận.",
+            "1": "'give out' = phân phát.",
+            "3": "'find out' = tìm ra, phát hiện."
+          }
+        },
+        {
+          "number": 4,
+          "options": ["build", "bridge", "widen", "cross"],
+          "answerIndex": 1,
+          "sentenceCompleted": "This simple habit can bridge the generation gap.",
+          "sentenceVi": "Thói quen đơn giản này có thể thu hẹp khoảng cách thế hệ.",
+          "explanationVi": "Cụm cố định: 'bridge the gap' = thu hẹp, xóa nhòa khoảng cách.",
+          "whyWrong": {
+            "0": "'build' không kết hợp với 'gap'.",
+            "2": "'widen the gap' = nới rộng khoảng cách, ngược nghĩa.",
+            "3": "'cross' không phải kết hợp từ đúng với nghĩa 'thu hẹp'."
+          }
+        },
+        {
+          "number": 5,
+          "options": ["whose", "which", "whom", "who"],
+          "answerIndex": 3,
+          "sentenceCompleted": "Teenagers who sleep fewer than seven hours often find it hard to concentrate.",
+          "sentenceVi": "Những thiếu niên ngủ ít hơn bảy tiếng thường khó tập trung.",
+          "explanationVi": "'teenagers' là người, cần chủ ngữ cho động từ 'sleep' -> 'who'.",
+          "whyWrong": {
+            "0": "Sau 'whose' phải là danh từ.",
+            "1": "'which' chỉ vật.",
+            "2": "'whom' làm tân ngữ, không làm chủ ngữ."
+          }
+        },
+        {
+          "number": 6,
+          "options": ["join", "to join", "joining", "joined"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Interested in joining our Family Fitness Club?",
+          "sentenceVi": "Bạn quan tâm đến việc tham gia Câu lạc bộ Thể dục Gia đình của chúng tôi?",
+          "explanationVi": "Sau giới từ 'in' dùng V-ing: 'interested in joining'.",
+          "whyWrong": {
+            "0": "Sau giới từ không dùng V nguyên mẫu.",
+            "1": "Sau giới từ 'in' không dùng to-V.",
+            "3": "Sau giới từ không dùng V2/ed."
+          }
+        }
+      ]
+    },
+    "arrangement": {
+      "title": "Dạng 3: Sắp xếp đoạn văn (Mức 7.0đ)",
+      "items": [
+        {
+          "id": "arr2b-01",
+          "instruction": "Sắp xếp các câu sau thành một đoạn văn hoàn chỉnh về khoảng cách thế hệ:",
+          "sentences": {
+            "a": "For example, many parents worry that their children spend too much time online.",
+            "b": "In conclusion, listening and respect are the best ways to bring family members closer.",
+            "c": "The generation gap exists in many families and often comes from different viewpoints.",
+            "d": "To solve this problem, both sides should talk openly and agree on some clear rules.",
+            "e": "Their children, however, see the Internet as a place to learn and meet friends."
+          },
+          "options": ["c - a - e - d - b", "c - e - a - d - b", "a - c - e - d - b", "c - a - d - e - b"],
+          "answerIndex": 0,
+          "explanationVi": "Câu chủ đề (c) -> ví dụ 'For example' về lo lắng của bố mẹ (a) -> quan điểm ngược lại của con 'however' (e) -> giải pháp 'To solve this problem' (d) -> kết luận 'In conclusion' (b)."
+        }
+      ]
+    },
+    "readingShort": {
+      "title": "Dạng 5: Đọc hiểu ngắn (Mức 6.5 - 7.5đ, có đối chiếu dẫn chứng)",
+      "passage": "Many people believe that staying healthy requires expensive gyms and special food. However, doctors say that small daily habits matter more. Walking for thirty minutes a day, for instance, can strengthen the heart and improve sleep. It is also free, and people of all ages can do it.\n\nFood is equally important. A balanced diet does not mean giving up everything you enjoy. Instead, it means eating a wide variety of food in reasonable amounts. Nutrition experts suggest filling half of your plate with vegetables and fruit, and cutting down on sugary drinks.\n\nFinally, health is not only about the body. Teenagers who spend time with family and friends often cope better with stress than those who are always online. A short conversation at dinner may be as good for you as an hour at the gym.",
+      "questions": [
+        {
+          "number": 1,
+          "skill": "Main Idea (Ý chính)",
+          "question": "What is the passage mainly about?",
+          "options": [
+            "Why gyms are too expensive for teenagers",
+            "How simple habits can keep people healthy",
+            "The dangers of sugary drinks",
+            "How to make friends online"
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "However, doctors say that small daily habits matter more.",
+          "explanationVi": "Cả ba đoạn nói về ba thói quen đơn giản: đi bộ, ăn cân bằng, trò chuyện cùng người thân -> đáp án B bao quát cả bài.",
+          "whyWrong": {
+            "0": "Phòng gym đắt chỉ là một chi tiết ở câu mở đầu.",
+            "2": "Đồ uống có đường chỉ được nhắc trong một câu ở đoạn 2.",
+            "3": "Bài không hướng dẫn kết bạn trên mạng."
+          }
+        },
+        {
+          "number": 2,
+          "skill": "Detail (Thông tin chi tiết)",
+          "question": "According to paragraph 1, what is an advantage of walking?",
+          "options": [
+            "It burns more energy than other sports.",
+            "It should be done in a gym.",
+            "It costs nothing.",
+            "It is only suitable for young people."
+          ],
+          "answerIndex": 2,
+          "evidenceQuote": "It is also free, and people of all ages can do it.",
+          "explanationVi": "'It is also free' (miễn phí) = 'It costs nothing'.",
+          "whyWrong": {
+            "0": "Bài không so sánh đi bộ với các môn khác.",
+            "1": "Trái với bài: đi bộ không cần phòng gym.",
+            "3": "Trái với bài: 'people of all ages can do it'."
+          }
+        },
+        {
+          "number": 3,
+          "skill": "Vocabulary in Context (Từ đồng nghĩa ngữ cảnh)",
+          "question": "The phrase 'cutting down on' in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": ["reducing", "buying", "enjoying", "increasing"],
+          "answerIndex": 0,
+          "evidenceQuote": "Nutrition experts suggest filling half of your plate with vegetables and fruit, and cutting down on sugary drinks.",
+          "explanationVi": "'cut down on' = giảm bớt = 'reduce'.",
+          "whyWrong": {
+            "1": "'buying' = mua, không đúng nghĩa.",
+            "2": "'enjoying' = thưởng thức, không đúng nghĩa.",
+            "3": "'increasing' = tăng, trái nghĩa."
+          }
+        },
+        {
+          "number": 4,
+          "skill": "Reference (Quy chiếu đại từ)",
+          "question": "The word 'those' in paragraph 3 refers to ______.",
+          "options": ["friends", "family members", "teenagers", "conversations"],
+          "answerIndex": 2,
+          "evidenceQuote": "Teenagers who spend time with family and friends often cope better with stress than those who are always online.",
+          "explanationVi": "So sánh hai nhóm thiếu niên: nhóm dành thời gian cho người thân và 'those' (những thiếu niên) luôn online.",
+          "whyWrong": {
+            "0": "'friends' là người mà thiếu niên dành thời gian cùng, không phải đối tượng so sánh.",
+            "1": "'family members' không phải đối tượng so sánh.",
+            "3": "'conversations' là vật, không đi với 'who'."
+          }
+        },
+        {
+          "number": 5,
+          "skill": "Inference (Suy luận)",
+          "question": "What can be inferred from the last paragraph?",
+          "options": [
+            "Teenagers should stop using the Internet completely.",
+            "Talking with family can be good for mental health.",
+            "Exercise is not necessary for teenagers.",
+            "Dinner is the most important meal of the day."
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "A short conversation at dinner may be as good for you as an hour at the gym.",
+          "explanationVi": "Trò chuyện với gia đình giúp đối phó với căng thẳng -> tốt cho sức khỏe tinh thần.",
+          "whyWrong": {
+            "0": "Bài chỉ nói về người 'always online', không khuyên bỏ hẳn Internet.",
+            "2": "Bài không nói tập thể dục là không cần thiết.",
+            "3": "Bữa tối chỉ là thời điểm trò chuyện, bài không xếp hạng các bữa ăn."
+          }
+        }
+      ]
+    }
+  }
+}

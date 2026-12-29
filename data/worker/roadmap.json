@@ -1,6 +1,6 @@
 {
   "track": "worker_fast_track",
-  "title": "Tiếng Anh Cấp Tốc Cho Người Đi Làm (3 - 5 Tháng)",
+  "title": "Tiếng Anh Cấp Tốc Cho Người Đi Làm (5 - 6 Tháng)",
   "targetAudience": "Người mất gốc cần nghe - nói - đọc hiểu cơ bản để dùng ngay trong công việc",
   "targetLevel": "A1 -> B1 (thực dụng công sở)",
   "dailyStudyMinutes": 20,
@@ -14,7 +14,8 @@
           "id": "worker-u01",
           "title": "Giới thiệu bản thân & Công việc hàng ngày",
           "level": "A1",
-          "vocabCount": 12,
+          "vocabCount": 20,
+          "supportCount": 102,
           "grammar": "Hiện tại đơn vs Hiện tại tiếp diễn (công sở)",
           "speakingFocus": "Tự giới thiệu, báo tiến độ ngắn & nhờ hỗ trợ",
           "dataFile": "data/worker/unit-01-daily-work.json"
@@ -23,7 +24,8 @@
           "id": "worker-u02",
           "title": "Giờ giấc, Lịch họp & Đặt hẹn",
           "level": "A1",
-          "vocabCount": 12,
+          "vocabCount": 20,
+          "supportCount": 32,
           "grammar": "Giới từ thời gian (at/on/in) & Câu hỏi Wh-",
           "speakingFocus": "Đặt lịch họp và xin dời hẹn",
           "dataFile": "data/worker/unit-02-schedule-meetings.json"
@@ -39,7 +41,8 @@
           "id": "worker-u03",
           "title": "Báo cáo việc đã làm hôm qua",
           "level": "A2",
-          "vocabCount": 10,
+          "vocabCount": 20,
+          "supportCount": 45,
           "grammar": "Quá khứ đơn (V2/ed, was/were) & Bẫy 'didn't + V2'",
           "speakingFocus": "Kể lại sự cố hoặc công việc đã xử lý",
           "dataFile": "data/worker/unit-03-past-report.json"
@@ -48,7 +51,8 @@
           "id": "worker-u04",
           "title": "Kế hoạch tuần tới & Đề xuất nhanh",
           "level": "A2",
-          "vocabCount": 10,
+          "vocabCount": 20,
+          "supportCount": 43,
           "grammar": "Will vs Be going to (kế hoạch có sẵn vs quyết định ngay)",
           "speakingFocus": "Hứa xử lý việc và đặt lịch tiếp theo",
           "dataFile": "data/worker/unit-04-future-plans.json"
@@ -57,7 +61,8 @@
           "id": "worker-u05",
           "title": "Việc đã xong chưa? (Báo cáo kết quả)",
           "level": "A2",
-          "vocabCount": 10,
+          "vocabCount": 20,
+          "supportCount": 21,
           "grammar": "Hiện tại hoàn thành (already, yet, just) vs Quá khứ đơn",
           "speakingFocus": "Xác nhận đã gửi file, hoàn thành task",
           "dataFile": "data/worker/unit-05-present-perfect.json"
@@ -73,7 +78,8 @@
           "id": "worker-u06",
           "title": "Nhờ hỗ trợ & Xin phép lịch sự",
           "level": "A2+",
-          "vocabCount": 10,
+          "vocabCount": 20,
+          "supportCount": 22,
           "grammar": "Nhờ vả & xin phép lịch sự (Could, Would you mind, May I) & Have to / Must",
           "speakingFocus": "Nhờ đồng nghiệp check file, xin nghỉ phép",
           "dataFile": "data/worker/unit-06-requests-leave.json"
@@ -82,7 +88,8 @@
           "id": "worker-u07",
           "title": "Họp nhóm & Xử lý vấn đề (Troubleshooting)",
           "level": "B1",
-          "vocabCount": 10,
+          "vocabCount": 20,
+          "supportCount": 31,
           "grammar": "Câu điều kiện loại 1 & Câu bị động cơ bản trong quy trình",
           "speakingFocus": "Nêu vấn đề, đề xuất giải pháp ngắn",
           "dataFile": "data/worker/unit-07-meetings-troubleshooting.json"
@@ -91,17 +98,85 @@
     },
     {
       "stage": 4,
-      "name": "Chặng 4: Phản Xạ & Phỏng Vấn (Tuần 15 - 20)",
-      "goal": "Nói liền mạch 1-2 phút có từ nối, trả lời câu hỏi phỏng vấn và trao đổi tự nhiên.",
+      "name": "Chặng 4: Phỏng Vấn, Email & Gọi Điện (Tuần 15 - 20)",
+      "goal": "Nói liền mạch 1-2 phút có từ nối, trả lời phỏng vấn, viết email chuyên nghiệp và xử lý cuộc gọi hoặc buổi họp online.",
       "units": [
         {
           "id": "worker-u08",
           "title": "Trình bày ý kiến & Trả lời phỏng vấn cơ bản",
           "level": "B1",
-          "vocabCount": 10,
+          "vocabCount": 20,
+          "supportCount": 65,
           "grammar": "Liên từ nối ý (because, so, however, although) & Mệnh đề quan hệ",
           "speakingFocus": "Giới thiệu kinh nghiệm, điểm mạnh & nêu ý kiến có lý do",
           "dataFile": "data/worker/unit-08-opinions-interview.json"
+        },
+        {
+          "id": "worker-u09",
+          "title": "Viết email & Nhắn tin công việc",
+          "level": "B1",
+          "vocabCount": 20,
+          "supportCount": 13,
+          "grammar": "Động từ đi với To-V hay V-ing (would like to, look forward to)",
+          "speakingFocus": "Hỏi lại và làm rõ nội dung một email",
+          "dataFile": "data/worker/unit-09-email-chat.json"
+        },
+        {
+          "id": "worker-u10",
+          "title": "Gọi điện & Họp online",
+          "level": "B1",
+          "vocabCount": 20,
+          "supportCount": 17,
+          "grammar": "Câu hỏi gián tiếp (Could you tell me where / if ...)",
+          "speakingFocus": "Nghe máy, để lại lời nhắn & xử lý sự cố khi họp online",
+          "dataFile": "data/worker/unit-10-phone-online-meetings.json"
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "Chặng 5: Khách Hàng, Số Liệu & Hợp Đồng (Tuần 21 - 26)",
+      "goal": "Tự tin làm việc với khách hàng và đối tác: xử lý phàn nàn, đi công tác, trình bày số liệu và thương lượng hợp đồng.",
+      "units": [
+        {
+          "id": "worker-u11",
+          "title": "Chăm sóc khách hàng & Xử lý phàn nàn",
+          "level": "B1",
+          "vocabCount": 20,
+          "supportCount": 14,
+          "grammar": "Câu tường thuật (said, told, asked)",
+          "speakingFocus": "Xin lỗi khách, đưa ra hướng xử lý & báo lại cho quản lý",
+          "dataFile": "data/worker/unit-11-customer-service.json"
+        },
+        {
+          "id": "worker-u12",
+          "title": "Đi công tác: Sân bay, Khách sạn & Gặp đối tác",
+          "level": "B1",
+          "vocabCount": 20,
+          "supportCount": 31,
+          "grammar": "Giới từ nơi chốn & di chuyển (at / in / on / to)",
+          "speakingFocus": "Nhận phòng khách sạn, hỏi đường & đón đối tác",
+          "dataFile": "data/worker/unit-12-business-trip.json"
+        },
+        {
+          "id": "worker-u13",
+          "title": "Trình bày số liệu & Báo cáo",
+          "level": "B1",
+          "vocabCount": 20,
+          "supportCount": 21,
+          "grammar": "So sánh hơn, so sánh nhất & as ... as",
+          "speakingFocus": "Mô tả biểu đồ và trả lời câu hỏi về số liệu",
+          "dataFile": "data/worker/unit-13-data-presentation.json"
+        },
+        {
+          "id": "worker-u14",
+          "title": "Thương lượng & Chốt hợp đồng",
+          "level": "B1+",
+          "vocabCount": 20,
+          "supportCount": 10,
+          "grammar": "Câu điều kiện loại 2 (If we ordered..., would you...?)",
+          "speakingFocus": "Thương lượng giá, thời hạn & chốt lại thỏa thuận",
+          "dataFile": "data/worker/unit-14-negotiation-contract.json"
         }
       ]
     }

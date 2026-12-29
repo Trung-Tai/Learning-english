@@ -4,8 +4,8 @@
   "stage": 2,
   "level": "A2",
   "title": "Kế hoạch tuần tới & Đề xuất nhanh (Will vs Be going to)",
-  "estimatedMinutes": 20,
-  "learningGoal": "Nắm 10 từ vựng lập kế hoạch công việc, phân biệt khi nào dùng 'will' (quyết định tức thì/lời hứa) vs 'be going to' (kế hoạch đã định sẵn), thực hành hội thoại nhận việc & chốt kế hoạch tuần tới.",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng lập kế hoạch công việc, phân biệt khi nào dùng 'will' (quyết định tức thì/lời hứa) vs 'be going to' (kế hoạch đã định sẵn), thực hành hội thoại nhận việc & chốt kế hoạch tuần tới.",
   "vocabulary": [
     {
       "id": "w4-plan",
@@ -126,7 +126,172 @@
       "exampleEn": "Let me arrange a quick demo for the client.",
       "exampleVi": "Để tôi sắp xếp một buổi demo nhanh cho khách hàng.",
       "audioFile": "audio/worker/u04/arrange.mp3"
+    },
+    {
+      "id": "w4-goal",
+      "word": "goal",
+      "ipa": "/ɡoʊl/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "mục tiêu (muốn đạt được)",
+      "collocations": ["set a goal", "reach a goal"],
+      "exampleEn": "Our goal is to finish the app by June.",
+      "exampleVi": "Mục tiêu của chúng tôi là hoàn thành ứng dụng trước tháng Sáu.",
+      "audioFile": "audio/worker/u04/goal.mp3"
+    },
+    {
+      "id": "w4-budget",
+      "word": "budget",
+      "ipa": "/ˈbʌdʒ.ɪt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "ngân sách",
+      "collocations": ["within budget", "a limited budget"],
+      "exampleEn": "We are going to discuss the budget tomorrow.",
+      "exampleVi": "Ngày mai chúng tôi sẽ bàn về ngân sách.",
+      "audioFile": "audio/worker/u04/budget.mp3"
+    },
+    {
+      "id": "w4-estimate",
+      "word": "estimate",
+      "ipa": "/ˈes.tə.meɪt/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "ước tính",
+      "collocations": ["estimate the cost", "estimate the time"],
+      "exampleEn": "Can you estimate how long this will take?",
+      "exampleVi": "Bạn ước tính giúp việc này mất bao lâu được không?",
+      "audioFile": "audio/worker/u04/estimate.mp3"
+    },
+    {
+      "id": "w4-expect",
+      "word": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "dự kiến, mong đợi",
+      "collocations": ["expect a delay", "expect good results"],
+      "exampleEn": "We expect to finish by Friday.",
+      "exampleVi": "Chúng tôi dự kiến xong trước thứ Sáu.",
+      "audioFile": "audio/worker/u04/expect.mp3"
+    },
+    {
+      "id": "w4-set-up",
+      "word": "set up",
+      "ipa": "/set ʌp/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "thiết lập, sắp xếp",
+      "collocations": ["set up a meeting", "set up a new account"],
+      "exampleEn": "I will set up a call with the client.",
+      "exampleVi": "Tôi sẽ sắp xếp một cuộc gọi với khách hàng.",
+      "audioFile": "audio/worker/u04/set-up.mp3"
+    },
+    {
+      "id": "w4-milestone",
+      "word": "milestone",
+      "ipa": "/ˈmaɪl.stoʊn/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "cột mốc (quan trọng của dự án)",
+      "collocations": ["reach a milestone", "the next milestone"],
+      "exampleEn": "The first milestone is on May 10.",
+      "exampleVi": "Cột mốc đầu tiên là ngày 10 tháng 5.",
+      "audioFile": "audio/worker/u04/milestone.mp3"
+    },
+    {
+      "id": "w4-propose",
+      "word": "propose",
+      "ipa": "/prəˈpoʊz/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "đề xuất (trang trọng)",
+      "collocations": ["propose a plan", "propose a new date"],
+      "exampleEn": "I am going to propose a new plan next week.",
+      "exampleVi": "Tuần tới tôi sẽ đề xuất một kế hoạch mới.",
+      "audioFile": "audio/worker/u04/propose.mp3"
+    },
+    {
+      "id": "w4-hire",
+      "word": "hire",
+      "ipa": "/ˈhaɪ.ər/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "tuyển, thuê (người)",
+      "collocations": ["hire new staff", "hire a designer"],
+      "exampleEn": "The company is going to hire two designers.",
+      "exampleVi": "Công ty sẽ tuyển hai nhà thiết kế.",
+      "audioFile": "audio/worker/u04/hire.mp3"
+    },
+    {
+      "id": "w4-training-session",
+      "word": "training session",
+      "ipa": "/ˈtreɪ.nɪŋ ˈseʃ.ən/",
+      "pos": "noun phrase",
+      "level": "A2",
+      "meaningVi": "buổi đào tạo",
+      "collocations": ["join a training session", "hold a training session"],
+      "exampleEn": "There will be a training session next Tuesday.",
+      "exampleVi": "Thứ Ba tuần tới sẽ có một buổi đào tạo.",
+      "audioFile": "audio/worker/u04/training-session.mp3"
+    },
+    {
+      "id": "w4-take-care-of",
+      "word": "take care of",
+      "ipa": "/teɪk ker əv/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "lo liệu, phụ trách xử lý",
+      "collocations": ["take care of a problem", "take care of the paperwork"],
+      "exampleEn": "Don't worry, I'll take care of it.",
+      "exampleVi": "Đừng lo, tôi sẽ lo việc đó.",
+      "audioFile": "audio/worker/u04/take-care-of.mp3"
     }
+  ],
+  "supportVocabulary": [
+    {"word":"action","ipa":"/ˈæk.ʃən/","partOfSpeech":"n","meaningVi":"hành động","section":"vocabulary","exampleEn":"action plan"},
+    {"word":"according to","ipa":"/əˈkɔːr.dɪŋ tuː/","partOfSpeech":"prep","meaningVi":"theo (như)","section":"vocabulary","exampleEn":"According to our roadmap, the team ______ the new feature next month.","exampleVi":"Theo lộ trình của chúng ta, nhóm sẽ ra mắt tính năng mới vào tháng tới."},
+    {"word":"campaign","ipa":"/kæmˈpeɪn/","partOfSpeech":"n","meaningVi":"chiến dịch","section":"vocabulary","exampleEn":"The marketing team is going to launch the campaign next week.","exampleVi":"Đội marketing dự định khởi chạy chiến dịch vào tuần tới."},
+    {"word":"leader","ipa":"/ˈliː.dər/","partOfSpeech":"n","meaningVi":"trưởng nhóm, người lãnh đạo","section":"vocabulary","exampleEn":"Our leader will assign the new tasks tomorrow morning.","exampleVi":"Trưởng nhóm sẽ phân công các đầu việc mới vào sáng mai."},
+    {"word":"complaint","ipa":"/kəmˈpleɪnt/","partOfSpeech":"n","meaningVi":"lời phàn nàn, khiếu nại","section":"vocabulary","exampleEn":"Don't worry, I will handle this customer complaint.","exampleVi":"Đừng lo, tôi sẽ xử lý phản ánh của khách hàng này."},
+    {"word":"hit","ipa":"/hɪt/","partOfSpeech":"v","meaningVi":"đạt được (mục tiêu)","pastForm":"hit","section":"vocabulary","exampleEn":"We are going to hit our sales target this month.","exampleVi":"Tháng này chúng ta sẽ đạt chỉ tiêu doanh số."},
+    {"word":"set","ipa":"/set/","partOfSpeech":"v","meaningVi":"đặt ra, thiết lập","pastForm":"set","section":"vocabulary","exampleEn":"I will set up a call with the client.","exampleVi":"Tôi sẽ sắp xếp một cuộc gọi với khách hàng."},
+    {"word":"mobile","ipa":"/ˈmoʊ.bəl/","partOfSpeech":"adj","meaningVi":"(thuộc) điện thoại di động","section":"vocabulary","exampleEn":"Next week, we are going to focus on mobile speed.","exampleVi":"Tuần tới chúng tôi dự định tập trung vào tốc độ trên di động."},
+    {"word":"speed","ipa":"/spiːd/","partOfSpeech":"n","meaningVi":"tốc độ","section":"vocabulary","exampleEn":"Next week, we are going to focus on mobile speed.","exampleVi":"Tuần tới chúng tôi dự định tập trung vào tốc độ trên di động."},
+    {"word":"top","ipa":"/tɑːp/","partOfSpeech":"adj","meaningVi":"hàng đầu, cao nhất","section":"vocabulary","exampleEn":"Fixing the payment bug is our top priority today.","exampleVi":"Sửa lỗi thanh toán là ưu tiên hàng đầu của chúng tôi hôm nay."},
+    {"word":"draft","ipa":"/dræft/","partOfSpeech":"n","meaningVi":"bản nháp","section":"vocabulary","exampleEn":"I will review your draft and send comments tonight.","exampleVi":"Tôi sẽ xem lại bản nháp của bạn và gửi nhận xét tối nay."},
+    {"word":"comment","ipa":"/ˈkɑː.ment/","partOfSpeech":"n","meaningVi":"nhận xét, góp ý","section":"vocabulary","exampleEn":"I will review your draft and send comments tonight.","exampleVi":"Tôi sẽ xem lại bản nháp của bạn và gửi nhận xét tối nay."},
+    {"word":"tonight","ipa":"/təˈnaɪt/","partOfSpeech":"adv","meaningVi":"tối nay","section":"vocabulary","exampleEn":"I will review your draft and send comments tonight.","exampleVi":"Tôi sẽ xem lại bản nháp của bạn và gửi nhận xét tối nay."},
+    {"word":"arrangement","ipa":"/əˈreɪndʒ.mənt/","partOfSpeech":"n","meaningVi":"sự sắp xếp","section":"vocabulary","exampleEn":"make arrangements"},
+    {"word":"app","ipa":"/æp/","partOfSpeech":"n","meaningVi":"ứng dụng","section":"vocabulary","exampleEn":"Our goal is to finish the app by June.","exampleVi":"Mục tiêu của chúng tôi là hoàn thành ứng dụng trước tháng Sáu."},
+    {"word":"reach","ipa":"/riːtʃ/","partOfSpeech":"v","meaningVi":"đạt tới, đi đến (reach an agreement = đạt thỏa thuận)","pastForm":"reached","section":"vocabulary","exampleEn":"reach a goal"},
+    {"word":"limited","ipa":"/ˈlɪm.ɪ.tɪd/","partOfSpeech":"adj","meaningVi":"có hạn","section":"vocabulary","exampleEn":"a limited budget"},
+    {"word":"long","ipa":"/lɑːŋ/","partOfSpeech":"adj","meaningVi":"dài; lâu","section":"vocabulary","exampleEn":"Can you estimate how long this will take?","exampleVi":"Bạn ước tính giúp việc này mất bao lâu được không?"},
+    {"word":"cost","ipa":"/kɑːst/","partOfSpeech":"v/n","meaningVi":"có giá; chi phí","pastForm":"cost","section":"vocabulary","exampleEn":"estimate the cost"},
+    {"word":"result","ipa":"/rɪˈzʌlt/","partOfSpeech":"n","meaningVi":"kết quả","section":"vocabulary","exampleEn":"expect good results"},
+    {"word":"account","ipa":"/əˈkaʊnt/","partOfSpeech":"n","meaningVi":"tài khoản","section":"vocabulary","exampleEn":"set up a new account"},
+    {"word":"company","ipa":"/ˈkʌm.pə.ni/","partOfSpeech":"n","meaningVi":"công ty","section":"vocabulary","exampleEn":"The company is going to hire two designers.","exampleVi":"Công ty sẽ tuyển hai nhà thiết kế."},
+    {"word":"designer","ipa":"/dɪˈzaɪ.nər/","partOfSpeech":"n","meaningVi":"nhà thiết kế","section":"vocabulary","exampleEn":"The company is going to hire two designers.","exampleVi":"Công ty sẽ tuyển hai nhà thiết kế."},
+    {"word":"care","ipa":"/ker/","partOfSpeech":"n/v","meaningVi":"sự quan tâm, chăm sóc","section":"vocabulary","exampleEn":"Don't worry, I'll take care of it.","exampleVi":"Đừng lo, tôi sẽ lo việc đó."},
+    {"word":"paperwork","ipa":"/ˈpeɪ.pər.wɜːrk/","partOfSpeech":"n","meaningVi":"giấy tờ, thủ tục","section":"vocabulary","exampleEn":"You look busy. I'll ______ the paperwork for you.","exampleVi":"Trông bạn bận quá. Để tôi lo giấy tờ giúp bạn."},
+    {"word":"security","ipa":"/səˈkjʊr.ə.ti/","partOfSpeech":"n","meaningVi":"bảo mật, an ninh","section":"vocabulary","exampleEn":"Security is very important.","exampleVi":"Bảo mật rất quan trọng."},
+    {"word":"angry","ipa":"/ˈæŋ.ɡri/","partOfSpeech":"adj","meaningVi":"tức giận","section":"vocabulary","exampleEn":"Don't worry about that angry customer—I will ______ it right now.","exampleVi":"Đừng lo về vị khách hàng đang bực tức đó—tôi sẽ xử lý việc này ngay."},
+    {"word":"buy","ipa":"/baɪ/","partOfSpeech":"v","meaningVi":"mua","pastForm":"bought","section":"vocabulary","exampleEn":"Our ______ is only 50 million VND, so we can't buy new laptops.","exampleVi":"Ngân sách của chúng tôi chỉ có 50 triệu đồng nên không mua máy tính mới được."},
+    {"word":"laptop","ipa":"/ˈlæp.tɑːp/","partOfSpeech":"n","meaningVi":"máy tính xách tay","section":"vocabulary","exampleEn":"Our ______ is only 50 million VND, so we can't buy new laptops.","exampleVi":"Ngân sách của chúng tôi chỉ có 50 triệu đồng nên không mua máy tính mới được."},
+    {"word":"link","ipa":"/lɪŋk/","partOfSpeech":"n","meaningVi":"đường dẫn, liên kết","section":"grammar","exampleEn":"Oh, the link is broken? I'll fix it right away.","exampleVi":"Ồ, link bị lỗi hả? Để em sửa ngay lập tức."},
+    {"word":"broken","ipa":"/ˈbroʊ.kən/","partOfSpeech":"adj","meaningVi":"bị hỏng, bị vỡ","section":"grammar","exampleEn":"Oh, the link is broken? I'll fix it right away.","exampleVi":"Ồ, link bị lỗi hả? Để em sửa ngay lập tức."},
+    {"word":"promise","ipa":"/ˈprɑː.mɪs/","partOfSpeech":"v/n","meaningVi":"hứa; lời hứa","pastForm":"promised","section":"grammar","exampleEn":"I promise I will send the quote before 5 PM.","exampleVi":"Tôi hứa sẽ gửi báo giá trước 5 giờ chiều."},
+    {"word":"quote","ipa":"/kwoʊt/","partOfSpeech":"n","meaningVi":"báo giá","section":"grammar","exampleEn":"I promise I will send the quote before 5 PM.","exampleVi":"Tôi hứa sẽ gửi báo giá trước 5 giờ chiều."},
+    {"word":"test","ipa":"/test/","partOfSpeech":"v/n","meaningVi":"kiểm tra, thử; bài kiểm tra","pastForm":"tested","section":"grammar","exampleEn":"Next week, we are going to test the new app with 50 users.","exampleVi":"Tuần tới chúng tôi dự định thử nghiệm app mới với 50 người dùng."},
+    {"word":"user","ipa":"/ˈjuː.zər/","partOfSpeech":"n","meaningVi":"người dùng","section":"grammar","exampleEn":"Next week, we are going to test the new app with 50 users.","exampleVi":"Tuần tới chúng tôi dự định thử nghiệm app mới với 50 người dùng."},
+    {"word":"enough","ipa":"/ɪˈnʌf/","partOfSpeech":"adj/adv","meaningVi":"đủ","section":"grammar","exampleEn":"A: 'We don't have enough copies for the meeting!' — B: 'No problem, I ______ print 10 more right now.'","exampleVi":"Không sao, tôi sẽ in thêm 10 bản ngay bây giờ."},
+    {"word":"copy","ipa":"/ˈkɑː.pi/","partOfSpeech":"n/v","meaningVi":"bản sao; sao chép","pastForm":"copied","section":"grammar","exampleEn":"A: 'We don't have enough copies for the meeting!' — B: 'No problem, I ______ print 10 more right now.'","exampleVi":"Không sao, tôi sẽ in thêm 10 bản ngay bây giờ."},
+    {"word":"roadmap","ipa":"/ˈroʊd.mæp/","partOfSpeech":"n","meaningVi":"lộ trình","section":"grammar","exampleEn":"According to our roadmap, the team ______ the new feature next month.","exampleVi":"Theo lộ trình của chúng ta, nhóm sẽ ra mắt tính năng mới vào tháng tới."},
+    {"word":"feature","ipa":"/ˈfiː.tʃər/","partOfSpeech":"n","meaningVi":"tính năng","section":"grammar","exampleEn":"According to our roadmap, the team ______ the new feature next month.","exampleVi":"Theo lộ trình của chúng ta, nhóm sẽ ra mắt tính năng mới vào tháng tới."},
+    {"word":"already","ipa":"/ɔːlˈred.i/","partOfSpeech":"adv","meaningVi":"rồi, đã","section":"grammar","exampleEn":"A: 'Why did you book Room A?' — B: 'We ______ a training session there on Friday. It is already on the calendar.'","exampleVi":"Thứ Sáu này bọn mình sẽ có buổi đào tạo ở đó. Lịch đã lên sẵn rồi."},
+    {"word":"website","ipa":"/ˈweb.saɪt/","partOfSpeech":"n","meaningVi":"trang web","section":"speaking","exampleEn":"Next week, we are going to focus on the new website launch.","exampleVi":"Tuần tới chúng ta sẽ tập trung vào việc ra mắt website mới."},
+    {"word":"checkout","ipa":"/ˈtʃek.aʊt/","partOfSpeech":"n","meaningVi":"bước thanh toán (khi mua online)","section":"speaking","exampleEn":"Please test the checkout page. Also, a client just asked for a price update.","exampleVi":"Em kiểm tra trang thanh toán nhé. Ngoài ra, một khách hàng vừa hỏi cập nhật bảng giá."},
+    {"word":"ask","ipa":"/æsk/","partOfSpeech":"v","meaningVi":"hỏi; yêu cầu","pastForm":"asked","section":"speaking","exampleEn":"Please test the checkout page. Also, a client just asked for a price update.","exampleVi":"Em kiểm tra trang thanh toán nhé. Ngoài ra, một khách hàng vừa hỏi cập nhật bảng giá."}
   ],
   "vocabularyExercises": [
     {
@@ -181,6 +346,86 @@
         "2": "'review' = xem xét lại, không đi với 'to each member'.",
         "3": "'focus' phải đi với 'on' và không có nghĩa giao việc."
       }
+    },
+    {
+      "id": "wv4-05",
+      "type": "matching",
+      "instruction": "Ghép từ về kế hoạch và nguồn lực với nghĩa:",
+      "pairs": [
+        { "left": "goal", "right": "mục tiêu (muốn đạt được)", "meaningVi": "set a goal", "exampleEn": "Our goal is to finish the app by June." },
+        { "left": "budget", "right": "ngân sách", "meaningVi": "within budget", "exampleEn": "We are going to discuss the budget tomorrow." },
+        { "left": "estimate", "right": "ước tính", "meaningVi": "estimate the cost", "exampleEn": "Can you estimate how long this will take?" },
+        { "left": "propose", "right": "đề xuất (trang trọng)", "meaningVi": "propose a plan", "exampleEn": "I am going to propose a new plan next week." },
+        { "left": "hire", "right": "tuyển, thuê (người)", "meaningVi": "hire new staff", "exampleEn": "The company is going to hire two designers." },
+        { "left": "training session", "right": "buổi đào tạo", "meaningVi": "join a training session", "exampleEn": "There will be a training session next Tuesday." }
+      ]
+    },
+    {
+      "id": "wv4-06",
+      "type": "context_fill",
+      "question": "Our ______ is only 50 million VND, so we can't buy new laptops.",
+      "options": ["budget", "milestone", "goal", "training session"],
+      "answerIndex": 0,
+      "sentenceCompleted": "Our budget is only 50 million VND, so we can't buy new laptops.",
+      "sentenceVi": "Ngân sách của chúng tôi chỉ có 50 triệu đồng nên không mua máy tính mới được.",
+      "explanationVi": "'budget' là số tiền được phép chi. Nói đến số tiền và việc mua sắm thì dùng 'budget'.",
+      "whyWrong": {
+        "1": "'milestone' nghĩa là \"cột mốc (quan trọng của dự án)\", không hợp nghĩa câu này.",
+        "2": "'goal' nghĩa là \"mục tiêu (muốn đạt được)\", không hợp nghĩa câu này.",
+        "3": "'training session' nghĩa là \"buổi đào tạo\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv4-07",
+      "type": "context_fill",
+      "question": "You look busy. I'll ______ the paperwork for you.",
+      "options": ["hire", "take care of", "expect", "propose"],
+      "answerIndex": 1,
+      "sentenceCompleted": "You look busy. I'll take care of the paperwork for you.",
+      "sentenceVi": "Trông bạn bận quá. Để tôi lo giấy tờ giúp bạn.",
+      "explanationVi": "'take care of + việc' = nhận xử lý việc đó. Quyết định ngay lúc nói nên dùng 'I'll'.",
+      "whyWrong": {
+        "0": "'hire' nghĩa là \"tuyển, thuê (người)\", không hợp nghĩa câu này.",
+        "2": "'expect' nghĩa là \"dự kiến, mong đợi\", không hợp nghĩa câu này.",
+        "3": "'propose' nghĩa là \"đề xuất (trang trọng)\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv4-08",
+      "type": "context_fill",
+      "question": "Let's ______ a meeting with the new supplier next week.",
+      "options": ["hire", "estimate", "set up", "expect"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Let's set up a meeting with the new supplier next week.",
+      "sentenceVi": "Tuần tới mình sắp xếp một buổi họp với nhà cung cấp mới nhé.",
+      "explanationVi": "'set up a meeting' = sắp xếp một cuộc họp, đồng nghĩa với 'arrange a meeting'.",
+      "whyWrong": {
+        "0": "'hire' nghĩa là \"tuyển, thuê (người)\", không hợp nghĩa câu này.",
+        "1": "'estimate' nghĩa là \"ước tính\", không hợp nghĩa câu này.",
+        "3": "'expect' nghĩa là \"dự kiến, mong đợi\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv4-09",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'ngân sách'",
+      "hintFirstLetter": "b_____",
+      "answer": "budget",
+      "acceptVariants": ["budget"],
+      "sentenceCompleted": "We are going to discuss the budget tomorrow.",
+      "sentenceVi": "Ngày mai chúng tôi sẽ bàn về ngân sách.",
+      "explanationVi": "budget (/ˈbʌdʒ.ɪt/) = ngân sách."
+    },
+    {
+      "id": "wv4-10",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'đề xuất (trang trọng)'",
+      "hintFirstLetter": "p______",
+      "answer": "propose",
+      "acceptVariants": ["propose"],
+      "sentenceCompleted": "I am going to propose a new plan next week.",
+      "sentenceVi": "Tuần tới tôi sẽ đề xuất một kế hoạch mới.",
+      "explanationVi": "propose (/prəˈpoʊz/) = đề xuất (trang trọng)."
     }
   ],
   "grammar": {

@@ -1,0 +1,611 @@
+{
+  "unitId": "worker-u09",
+  "track": "worker_fast_track",
+  "stage": 4,
+  "level": "B1",
+  "title": "Viết email & Nhắn tin công việc",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng email, viết được email ngắn có mở đầu – nội dung – kết thúc, và dùng đúng động từ đi với V-ing hay To-V (look forward to, would like to...).",
+  "vocabulary": [
+    {
+      "id": "w9-subject-line",
+      "word": "subject line",
+      "ipa": "/ˈsʌb.dʒekt laɪn/",
+      "pos": "noun phrase",
+      "level": "B1",
+      "meaningVi": "dòng tiêu đề email",
+      "collocations": ["a clear subject line", "write a subject line"],
+      "exampleEn": "Please write a clear subject line.",
+      "exampleVi": "Vui lòng viết dòng tiêu đề rõ ràng.",
+      "audioFile": "audio/worker/u09/subject-line.mp3"
+    },
+    {
+      "id": "w9-recipient",
+      "word": "recipient",
+      "ipa": "/rɪˈsɪp.i.ənt/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "người nhận",
+      "collocations": ["add a recipient", "the main recipient"],
+      "exampleEn": "Check the recipient's name before you send the email.",
+      "exampleVi": "Kiểm tra tên người nhận trước khi gửi email.",
+      "audioFile": "audio/worker/u09/recipient.mp3"
+    },
+    {
+      "id": "w9-attachment",
+      "word": "attachment",
+      "ipa": "/əˈtætʃ.mənt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "file đính kèm",
+      "collocations": ["open an attachment", "a large attachment"],
+      "exampleEn": "Please see the attachment for more details.",
+      "exampleVi": "Vui lòng xem file đính kèm để biết thêm chi tiết.",
+      "audioFile": "audio/worker/u09/attachment.mp3"
+    },
+    {
+      "id": "w9-greeting",
+      "word": "greeting",
+      "ipa": "/ˈɡriː.tɪŋ/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "lời chào",
+      "collocations": ["a friendly greeting", "a formal greeting"],
+      "exampleEn": "Start your email with a short greeting.",
+      "exampleVi": "Hãy mở đầu email bằng một lời chào ngắn.",
+      "audioFile": "audio/worker/u09/greeting.mp3"
+    },
+    {
+      "id": "w9-regarding",
+      "word": "regarding",
+      "ipa": "/rɪˈɡɑːr.dɪŋ/",
+      "pos": "preposition",
+      "level": "B2",
+      "meaningVi": "về việc, liên quan đến",
+      "collocations": ["regarding your order", "regarding the meeting"],
+      "exampleEn": "I am writing regarding your order on Monday.",
+      "exampleVi": "Tôi viết thư này về đơn hàng của anh/chị hôm thứ Hai.",
+      "audioFile": "audio/worker/u09/regarding.mp3"
+    },
+    {
+      "id": "w9-request",
+      "word": "request",
+      "ipa": "/rɪˈkwest/",
+      "pos": "noun / verb",
+      "level": "B1",
+      "meaningVi": "yêu cầu, đề nghị",
+      "collocations": ["send a request", "at your request"],
+      "exampleEn": "Thank you for your request.",
+      "exampleVi": "Cảm ơn yêu cầu của anh/chị.",
+      "audioFile": "audio/worker/u09/request.mp3"
+    },
+    {
+      "id": "w9-respond",
+      "word": "respond",
+      "ipa": "/rɪˈspɑːnd/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "phản hồi (trang trọng hơn reply)",
+      "collocations": ["respond to an email", "respond quickly"],
+      "exampleEn": "We usually respond within 24 hours.",
+      "exampleVi": "Chúng tôi thường phản hồi trong vòng 24 giờ.",
+      "audioFile": "audio/worker/u09/respond.mp3"
+    },
+    {
+      "id": "w9-clarify",
+      "word": "clarify",
+      "ipa": "/ˈkler.ə.faɪ/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "làm rõ",
+      "collocations": ["clarify a point", "clarify the details"],
+      "exampleEn": "Could you clarify the second point?",
+      "exampleVi": "Anh/chị làm rõ giúp ý thứ hai được không?",
+      "audioFile": "audio/worker/u09/clarify.mp3"
+    },
+    {
+      "id": "w9-brief",
+      "word": "brief",
+      "ipa": "/briːf/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "ngắn gọn",
+      "collocations": ["a brief message", "keep it brief"],
+      "exampleEn": "Keep your message brief and polite.",
+      "exampleVi": "Hãy viết tin nhắn ngắn gọn và lịch sự.",
+      "audioFile": "audio/worker/u09/brief.mp3"
+    },
+    {
+      "id": "w9-polite",
+      "word": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pos": "adjective",
+      "level": "A2",
+      "meaningVi": "lịch sự",
+      "collocations": ["a polite email", "be polite to customers"],
+      "exampleEn": "A polite email makes a good impression.",
+      "exampleVi": "Một email lịch sự tạo ấn tượng tốt.",
+      "audioFile": "audio/worker/u09/polite.mp3"
+    },
+    {
+      "id": "w9-typo",
+      "word": "typo",
+      "ipa": "/ˈtaɪ.poʊ/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "lỗi gõ nhầm",
+      "collocations": ["find a typo", "fix a typo"],
+      "exampleEn": "Sorry, there was a typo in my last email.",
+      "exampleVi": "Xin lỗi, email trước của tôi có lỗi gõ nhầm.",
+      "audioFile": "audio/worker/u09/typo.mp3"
+    },
+    {
+      "id": "w9-reminder",
+      "word": "reminder",
+      "ipa": "/rɪˈmaɪn.dər/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "lời nhắc",
+      "collocations": ["a friendly reminder", "send a reminder"],
+      "exampleEn": "This is a friendly reminder about tomorrow's meeting.",
+      "exampleVi": "Đây là lời nhắc nhẹ về cuộc họp ngày mai.",
+      "audioFile": "audio/worker/u09/reminder.mp3"
+    },
+    {
+      "id": "w9-copy-someone-in",
+      "word": "copy someone in",
+      "ipa": "/ˈkɑː.pi ˈsʌm.wʌn ɪn/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaningVi": "thêm ai vào mục CC",
+      "collocations": ["copy me in", "copy your manager in"],
+      "exampleEn": "Please copy me in on this email.",
+      "exampleVi": "Vui lòng CC tôi trong email này.",
+      "audioFile": "audio/worker/u09/copy-someone-in.mp3"
+    },
+    {
+      "id": "w9-look-forward-to",
+      "word": "look forward to",
+      "ipa": "/lʊk ˈfɔːr.wərd tuː/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "mong đợi, mong chờ",
+      "collocations": ["look forward to your reply", "look forward to meeting you"],
+      "exampleEn": "I look forward to hearing from you.",
+      "exampleVi": "Tôi mong nhận được phản hồi của anh/chị.",
+      "audioFile": "audio/worker/u09/look-forward-to.mp3"
+    },
+    {
+      "id": "w9-get-back-to",
+      "word": "get back to",
+      "ipa": "/ɡet bæk tuː/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "trả lời lại (ai) sau",
+      "collocations": ["get back to you soon", "get back to the client"],
+      "exampleEn": "I will get back to you by 4 PM.",
+      "exampleVi": "Tôi sẽ trả lời anh/chị trước 4 giờ chiều.",
+      "audioFile": "audio/worker/u09/get-back-to.mp3"
+    },
+    {
+      "id": "w9-feel-free-to",
+      "word": "feel free to",
+      "ipa": "/fiːl friː tuː/",
+      "pos": "phrase",
+      "level": "B1",
+      "meaningVi": "cứ tự nhiên (làm gì)",
+      "collocations": ["feel free to ask", "feel free to call"],
+      "exampleEn": "Feel free to contact me if you have any questions.",
+      "exampleVi": "Cứ liên hệ với tôi nếu anh/chị có câu hỏi.",
+      "audioFile": "audio/worker/u09/feel-free-to.mp3"
+    },
+    {
+      "id": "w9-let-someone-know",
+      "word": "let someone know",
+      "ipa": "/let ˈsʌm.wʌn noʊ/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "báo cho ai biết",
+      "collocations": ["let me know", "let the team know"],
+      "exampleEn": "Let me know if you need any changes.",
+      "exampleVi": "Báo cho tôi biết nếu anh/chị cần thay đổi gì.",
+      "audioFile": "audio/worker/u09/let-someone-know.mp3"
+    },
+    {
+      "id": "w9-find-attached",
+      "word": "find attached",
+      "ipa": "/faɪnd əˈtætʃt/",
+      "pos": "phrase",
+      "level": "B1",
+      "meaningVi": "(mời) xem file đính kèm",
+      "collocations": ["please find attached the report", "please find attached our quote"],
+      "exampleEn": "Please find attached the updated price list.",
+      "exampleVi": "Mời anh/chị xem bảng giá cập nhật đính kèm.",
+      "audioFile": "audio/worker/u09/find-attached.mp3"
+    },
+    {
+      "id": "w9-sincerely",
+      "word": "sincerely",
+      "ipa": "/sɪnˈsɪr.li/",
+      "pos": "adverb",
+      "level": "B1",
+      "meaningVi": "trân trọng (cuối thư trang trọng)",
+      "collocations": ["Sincerely, + tên", "Yours sincerely"],
+      "exampleEn": "End a formal email with 'Sincerely' and your full name.",
+      "exampleVi": "Kết thúc email trang trọng bằng 'Sincerely' và tên đầy đủ của bạn.",
+      "audioFile": "audio/worker/u09/sincerely.mp3"
+    },
+    {
+      "id": "w9-best-regards",
+      "word": "best regards",
+      "ipa": "/best rɪˈɡɑːrdz/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "thân mến, trân trọng (cuối email)",
+      "collocations": ["Best regards, + tên", "Kind regards"],
+      "exampleEn": "'Best regards' is a safe way to end most work emails.",
+      "exampleVi": "'Best regards' là cách kết thúc an toàn cho hầu hết email công việc.",
+      "audioFile": "audio/worker/u09/best-regards.mp3"
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"clear","ipa":"/klɪr/","partOfSpeech":"adj","meaningVi":"rõ ràng","section":"vocabulary","exampleEn":"Please write a clear subject line.","exampleVi":"Vui lòng viết dòng tiêu đề rõ ràng."},
+    {"word":"add","ipa":"/æd/","partOfSpeech":"v","meaningVi":"thêm vào","pastForm":"added","section":"vocabulary","exampleEn":"Oh, I'm sorry! I forgot to add it. I'll send it right now.","exampleVi":"Ôi, xin lỗi! Tôi quên đính kèm. Tôi gửi ngay đây."},
+    {"word":"detail","ipa":"/ˈdiː.teɪl/","partOfSpeech":"n","meaningVi":"chi tiết","section":"vocabulary","exampleEn":"Please see the attachment for more details.","exampleVi":"Vui lòng xem file đính kèm để biết thêm chi tiết."},
+    {"word":"formal","ipa":"/ˈfɔːr.məl/","partOfSpeech":"adj","meaningVi":"trang trọng","section":"vocabulary","exampleEn":"End a formal email with 'Sincerely' and your full name.","exampleVi":"Kết thúc email trang trọng bằng 'Sincerely' và tên đầy đủ của bạn."},
+    {"word":"impression","ipa":"/ɪmˈpreʃ.ən/","partOfSpeech":"n","meaningVi":"ấn tượng","section":"vocabulary","exampleEn":"A polite email makes a good impression.","exampleVi":"Một email lịch sự tạo ấn tượng tốt."},
+    {"word":"hear","ipa":"/hɪr/","partOfSpeech":"v","meaningVi":"nghe thấy","pastForm":"heard","section":"vocabulary","exampleEn":"I look forward to hearing from you.","exampleVi":"Tôi mong nhận được phản hồi của anh/chị."},
+    {"word":"question","ipa":"/ˈkwes.tʃən/","partOfSpeech":"n","meaningVi":"câu hỏi","section":"vocabulary","exampleEn":"Feel free to contact me if you have any questions.","exampleVi":"Cứ liên hệ với tôi nếu anh/chị có câu hỏi."},
+    {"word":"safe","ipa":"/seɪf/","partOfSpeech":"adj","meaningVi":"an toàn","section":"vocabulary","exampleEn":"'Best regards' is a safe way to end most work emails.","exampleVi":"'Best regards' là cách kết thúc an toàn cho hầu hết email công việc."},
+    {"word":"way","ipa":"/weɪ/","partOfSpeech":"n","meaningVi":"cách; đường","section":"vocabulary","exampleEn":"'Best regards' is a safe way to end most work emails.","exampleVi":"'Best regards' là cách kết thúc an toàn cho hầu hết email công việc."},
+    {"word":"kind","ipa":"/kaɪnd/","partOfSpeech":"adj/n","meaningVi":"tử tế, thân ái; loại","section":"vocabulary","exampleEn":"Kind regards"},
+    {"word":"answer","ipa":"/ˈæn.sər/","partOfSpeech":"n/v","meaningVi":"câu trả lời; trả lời","pastForm":"answered","section":"vocabulary","exampleEn":"I don't have the answer now, but I will ______ you tomorrow morning.","exampleVi":"Giờ tôi chưa có câu trả lời, nhưng sáng mai tôi sẽ báo lại anh/chị."},
+    {"word":"instead","ipa":"/ɪnˈsted/","partOfSpeech":"adv","meaningVi":"thay vì vậy (instead of = thay vì)","section":"vocabulary","exampleEn":"There is a ______ in the subject line: it says 'Meting' instead of 'Meeting'.","exampleVi":"Dòng tiêu đề có lỗi gõ nhầm: ghi 'Meting' thay vì 'Meeting'."},
+    {"word":"inform","ipa":"/ɪnˈfɔːrm/","partOfSpeech":"v","meaningVi":"thông báo","pastForm":"informed","section":"grammar","exampleEn":"Please inform the team.","exampleVi":"Vui lòng thông báo cho nhóm."}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv9-01",
+      "type": "matching",
+      "instruction": "Ghép các phần của một email với nghĩa:",
+      "pairs": [
+        { "left": "subject line", "right": "dòng tiêu đề email", "meaningVi": "a clear subject line", "exampleEn": "Please write a clear subject line." },
+        { "left": "recipient", "right": "người nhận", "meaningVi": "add a recipient", "exampleEn": "Check the recipient's name before you send the email." },
+        { "left": "attachment", "right": "file đính kèm", "meaningVi": "open an attachment", "exampleEn": "Please see the attachment for more details." },
+        { "left": "greeting", "right": "lời chào", "meaningVi": "a friendly greeting", "exampleEn": "Start your email with a short greeting." },
+        { "left": "best regards", "right": "thân mến, trân trọng (cuối email)", "meaningVi": "Best regards, + tên", "exampleEn": "'Best regards' is a safe way to end most work emails." }
+      ]
+    },
+    {
+      "id": "wv9-02",
+      "type": "matching",
+      "instruction": "Ghép cụm từ hay dùng trong email với nghĩa:",
+      "pairs": [
+        { "left": "get back to", "right": "trả lời lại (ai) sau", "meaningVi": "get back to you soon", "exampleEn": "I will get back to you by 4 PM." },
+        { "left": "feel free to", "right": "cứ tự nhiên (làm gì)", "meaningVi": "feel free to ask", "exampleEn": "Feel free to contact me if you have any questions." },
+        { "left": "let someone know", "right": "báo cho ai biết", "meaningVi": "let me know", "exampleEn": "Let me know if you need any changes." },
+        { "left": "copy someone in", "right": "thêm ai vào mục CC", "meaningVi": "copy me in", "exampleEn": "Please copy me in on this email." },
+        { "left": "look forward to", "right": "mong đợi, mong chờ", "meaningVi": "look forward to your reply", "exampleEn": "I look forward to hearing from you." }
+      ]
+    },
+    {
+      "id": "wv9-03",
+      "type": "context_fill",
+      "question": "I'm sorry, I don't understand this part. Could you ______ it, please?",
+      "options": ["respond", "clarify", "recipient", "brief"],
+      "answerIndex": 1,
+      "sentenceCompleted": "I'm sorry, I don't understand this part. Could you clarify it, please?",
+      "sentenceVi": "Xin lỗi, tôi chưa hiểu phần này. Anh/chị làm rõ giúp được không?",
+      "explanationVi": "'clarify' = giải thích cho rõ hơn. Đây là cách hỏi lại lịch sự hơn 'What do you mean?'.",
+      "whyWrong": {
+        "0": "'respond' nghĩa là \"phản hồi (trang trọng hơn reply)\", không hợp nghĩa câu này.",
+        "2": "'recipient' nghĩa là \"người nhận\", không hợp nghĩa câu này.",
+        "3": "'brief' nghĩa là \"ngắn gọn\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv9-04",
+      "type": "context_fill",
+      "question": "I don't have the answer now, but I will ______ you tomorrow morning.",
+      "options": ["find attached", "let someone know", "copy someone in", "get back to"],
+      "answerIndex": 3,
+      "sentenceCompleted": "I don't have the answer now, but I will get back to you tomorrow morning.",
+      "sentenceVi": "Giờ tôi chưa có câu trả lời, nhưng sáng mai tôi sẽ báo lại anh/chị.",
+      "explanationVi": "'get back to someone' = trả lời ai sau khi đã kiểm tra. Rất tiện khi bạn cần thêm thời gian.",
+      "whyWrong": {
+        "0": "'find attached' nghĩa là \"(mời) xem file đính kèm\", không hợp nghĩa câu này.",
+        "1": "'let someone know' nghĩa là \"báo cho ai biết\", không hợp nghĩa câu này.",
+        "2": "'copy someone in' nghĩa là \"thêm ai vào mục CC\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv9-05",
+      "type": "context_fill",
+      "question": "I am writing ______ the invoice we received last week.",
+      "options": ["regarding", "sincerely", "polite", "brief"],
+      "answerIndex": 0,
+      "sentenceCompleted": "I am writing regarding the invoice we received last week.",
+      "sentenceVi": "Tôi viết thư này về hóa đơn chúng tôi nhận tuần trước.",
+      "explanationVi": "'I am writing regarding + danh từ' là câu mở email trang trọng, nghĩa như 'about'.",
+      "whyWrong": {
+        "1": "'sincerely' nghĩa là \"trân trọng (cuối thư trang trọng)\", không hợp nghĩa câu này.",
+        "2": "'polite' nghĩa là \"lịch sự\", không hợp nghĩa câu này.",
+        "3": "'brief' nghĩa là \"ngắn gọn\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv9-06",
+      "type": "context_fill",
+      "question": "There is a ______ in the subject line: it says 'Meting' instead of 'Meeting'.",
+      "options": ["reminder", "greeting", "typo", "request"],
+      "answerIndex": 2,
+      "sentenceCompleted": "There is a typo in the subject line: it says 'Meting' instead of 'Meeting'.",
+      "sentenceVi": "Dòng tiêu đề có lỗi gõ nhầm: ghi 'Meting' thay vì 'Meeting'.",
+      "explanationVi": "'typo' = lỗi đánh máy, gõ thiếu hoặc thừa chữ.",
+      "whyWrong": {
+        "0": "'reminder' nghĩa là \"lời nhắc\", không hợp nghĩa câu này.",
+        "1": "'greeting' nghĩa là \"lời chào\", không hợp nghĩa câu này.",
+        "3": "'request' nghĩa là \"yêu cầu, đề nghị\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv9-07",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'file đính kèm'",
+      "hintFirstLetter": "a_________",
+      "answer": "attachment",
+      "acceptVariants": ["attachment"],
+      "sentenceCompleted": "Please see the attachment for more details.",
+      "sentenceVi": "Vui lòng xem file đính kèm để biết thêm chi tiết.",
+      "explanationVi": "attachment (/əˈtætʃ.mənt/) = file đính kèm."
+    },
+    {
+      "id": "wv9-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'lời nhắc'",
+      "hintFirstLetter": "r_______",
+      "answer": "reminder",
+      "acceptVariants": ["reminder"],
+      "sentenceCompleted": "This is a friendly reminder about tomorrow's meeting.",
+      "sentenceVi": "Đây là lời nhắc nhẹ về cuộc họp ngày mai.",
+      "explanationVi": "reminder (/rɪˈmaɪn.dər/) = lời nhắc."
+    }
+  ],
+  "grammar": {
+    "id": "g-to-v-and-v-ing",
+    "title": "Động từ đi với To-V hay V-ing",
+    "summary": "Trong tiếng Anh, động từ đứng trước quyết định dạng của động từ đứng sau. Email công việc chỉ xoay quanh một nhóm nhỏ, học thuộc theo cụm là đủ dùng.",
+    "tenses": [
+      {
+        "name": "Nhóm đi với To-V",
+        "formulas": {
+          "pattern": "would like / want / need / plan / decide / agree + to + V"
+        },
+        "whenToUse": [
+          {
+            "situation": "Nêu mong muốn hoặc kế hoạch một cách lịch sự",
+            "en": "I would like to schedule a call this week.",
+            "vi": "Tôi muốn sắp xếp một cuộc gọi trong tuần này."
+          },
+          {
+            "situation": "Báo quyết định",
+            "en": "We have decided to move the launch to May.",
+            "vi": "Chúng tôi đã quyết định dời ngày ra mắt sang tháng Năm."
+          }
+        ]
+      },
+      {
+        "name": "Nhóm đi với V-ing",
+        "formulas": {
+          "pattern": "enjoy / avoid / suggest / finish / mind + V-ing",
+          "note": "Sau giới từ cũng dùng V-ing: Thank you for sending..., interested in joining..."
+        },
+        "whenToUse": [
+          {
+            "situation": "Cảm ơn trong email",
+            "en": "Thank you for sending the documents so quickly.",
+            "vi": "Cảm ơn anh/chị đã gửi tài liệu nhanh như vậy."
+          },
+          {
+            "situation": "Kết email",
+            "en": "I look forward to working with you.",
+            "vi": "Tôi mong được làm việc cùng anh/chị."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng V nguyên mẫu sau 'look forward to'",
+        "explanation": "Chữ 'to' trong 'look forward to' là giới từ, không phải 'to' của To-V, nên phía sau phải là V-ing hoặc danh từ.",
+        "wrong": "I look forward to hear from you.",
+        "right": "I look forward to hearing from you."
+      },
+      {
+        "rule": "KHÔNG dùng To-V sau 'suggest'",
+        "explanation": "Dùng 'suggest + V-ing' hoặc 'suggest that + S + V'.",
+        "wrong": "I suggest to meet on Friday.",
+        "right": "I suggest meeting on Friday."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg9-01",
+        "type": "multiple_choice",
+        "question": "I look forward to ______ you at the meeting next week.",
+        "options": ["see", "seeing", "saw", "be seen"],
+        "answerIndex": 1,
+        "sentenceCompleted": "I look forward to seeing you at the meeting next week.",
+        "sentenceVi": "Tôi mong được gặp anh/chị tại cuộc họp tuần tới.",
+        "explanationVi": "'look forward to + V-ing'. Chữ 'to' ở đây là giới từ.",
+        "whyWrong": {
+          "0": "Lỗi rất phổ biến: thấy 'to' là dùng nguyên mẫu, nhưng 'to' ở đây là giới từ.",
+          "2": "'saw' là quá khứ, không đứng sau giới từ.",
+          "3": "'be seen' là nguyên mẫu bị động, sai cả dạng lẫn nghĩa."
+        }
+      },
+      {
+        "id": "wg9-02",
+        "type": "multiple_choice",
+        "question": "We would like ______ you to our product demo.",
+        "options": ["inviting", "invite", "to invite", "invited"],
+        "answerIndex": 2,
+        "sentenceCompleted": "We would like to invite you to our product demo.",
+        "sentenceVi": "Chúng tôi muốn mời anh/chị đến buổi giới thiệu sản phẩm.",
+        "explanationVi": "'would like + to V' = muốn làm gì (lịch sự hơn 'want').",
+        "whyWrong": {
+          "0": "'would like' không đi với V-ing.",
+          "1": "Thiếu 'to' sau 'would like'.",
+          "3": "'invited' là quá khứ, không đứng sau 'would like' theo nghĩa này."
+        }
+      },
+      {
+        "id": "wg9-03",
+        "type": "multiple_choice",
+        "question": "Thank you for ______ back to me so quickly.",
+        "options": ["get", "to get", "got", "getting"],
+        "answerIndex": 3,
+        "sentenceCompleted": "Thank you for getting back to me so quickly.",
+        "sentenceVi": "Cảm ơn anh/chị đã phản hồi tôi nhanh như vậy.",
+        "explanationVi": "Sau giới từ 'for' dùng V-ing: 'Thank you for getting back to me'.",
+        "whyWrong": {
+          "0": "Sau giới từ không dùng động từ nguyên mẫu.",
+          "1": "Sau giới từ 'for' không dùng to-V.",
+          "2": "Sau giới từ không dùng động từ quá khứ."
+        }
+      },
+      {
+        "id": "wg9-04",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp:",
+        "options": [
+          "I suggest to send the file today.",
+          "I suggest sending the file today.",
+          "I suggest you to send the file today.",
+          "I suggest send the file today."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "I suggest sending the file today.",
+        "sentenceVi": "Tôi đề xuất gửi file trong hôm nay.",
+        "explanationVi": "'suggest + V-ing' = đề xuất làm gì.",
+        "whyWrong": {
+          "0": "'suggest' không đi với to-V.",
+          "2": "Không có cấu trúc 'suggest someone to do'. Đúng là 'suggest (that) you send'.",
+          "3": "Thiếu đuôi -ing sau 'suggest'."
+        }
+      },
+      {
+        "id": "wg9-05",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu mở đầu email:",
+        "scrambledWords": ["you", "am writing", "I", "the delay.", "to inform", "about"],
+        "answerSentence": "I am writing to inform you about the delay.",
+        "sentenceCompleted": "I am writing to inform you about the delay.",
+        "sentenceVi": "Tôi viết thư này để thông báo với anh/chị về việc chậm trễ.",
+        "explanationVi": "Mẫu mở đầu email: 'I am writing to + V' (để làm gì). 'inform someone about something' = thông báo cho ai về việc gì."
+      },
+      {
+        "id": "wg9-06",
+        "type": "multiple_choice",
+        "question": "We decided ______ the old supplier.",
+        "options": ["keep", "keeping", "to keep", "kept"],
+        "answerIndex": 2,
+        "sentenceCompleted": "We decided to keep the old supplier.",
+        "sentenceVi": "Chúng tôi quyết định giữ nhà cung cấp cũ.",
+        "explanationVi": "'decide + to V' = quyết định làm gì.",
+        "whyWrong": {
+          "0": "Thiếu 'to' sau 'decided'.",
+          "1": "'decide' không đi với V-ing.",
+          "3": "Hai động từ quá khứ không đứng liền nhau như vậy."
+        }
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk9-01",
+        "title": "Hội thoại 1: Hỏi lại nội dung một email",
+        "context": "Bạn nhận email của khách nhưng thiếu file đính kèm nên gọi lại để hỏi.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "Hi Anna, this is Minh. I'm calling regarding your email this morning.",
+            "vi": "Chào Anna, tôi là Minh. Tôi gọi về email sáng nay của chị.",
+            "pronunciationTip": "Nối âm 'calling_regarding'; nhấn 're-GAR-ding'."
+          },
+          {
+            "speaker": "Anna",
+            "en": "Hi Minh. Is there a problem?",
+            "vi": "Chào Minh. Có vấn đề gì à?",
+            "pronunciationTip": "Lên giọng ở cuối câu hỏi Yes/No."
+          },
+          {
+            "speaker": "You",
+            "en": "There was no attachment. Could you send it again, please?",
+            "vi": "Email không có file đính kèm. Chị gửi lại giúp tôi được không?",
+            "pronunciationTip": "Nhấn 'NO at-TACH-ment'."
+          },
+          {
+            "speaker": "Anna",
+            "en": "Oh, I'm sorry! I forgot to add it. I'll send it right now.",
+            "vi": "Ôi, xin lỗi! Tôi quên đính kèm. Tôi gửi ngay đây.",
+            "pronunciationTip": "Nói liền 'forgot to add it'."
+          },
+          {
+            "speaker": "You",
+            "en": "Thank you. I'll check it and get back to you this afternoon.",
+            "vi": "Cảm ơn chị. Tôi sẽ kiểm tra và báo lại chị chiều nay.",
+            "pronunciationTip": "Nối âm 'check_it' và 'get back to you'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Bạn nhận được email nhưng không mở được file đính kèm. Gọi lại, nói lý do và hẹn thời gian phản hồi.",
+          "suggestedPattern": "I'm calling regarding... I can't open... Could you...? I'll get back to you..."
+        }
+      },
+      {
+        "id": "spk9-02",
+        "title": "Hội thoại 2: Nhờ đồng nghiệp xem lại email",
+        "context": "Bạn nhờ đồng nghiệp đọc email trước khi gửi cho khách.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "Do you have a minute? I'd like to check this email before I send it.",
+            "vi": "Bạn rảnh một chút không? Tôi muốn kiểm tra email này trước khi gửi.",
+            "pronunciationTip": "'I'd like to' đọc lướt, nhấn 'CHECK'."
+          },
+          {
+            "speaker": "Mai",
+            "en": "Sure. It looks good, but the subject line isn't clear.",
+            "vi": "Được chứ. Ổn rồi, nhưng dòng tiêu đề chưa rõ.",
+            "pronunciationTip": "Nhấn 'SUB-ject line' và 'CLEAR'."
+          },
+          {
+            "speaker": "You",
+            "en": "How about 'New delivery date for order 205'?",
+            "vi": "Hay là 'Ngày giao mới cho đơn 205'?",
+            "pronunciationTip": "'How about' lên giọng nhẹ ở cuối."
+          },
+          {
+            "speaker": "Mai",
+            "en": "Much better. And I suggest copying our manager in.",
+            "vi": "Hay hơn nhiều. Và tôi đề xuất CC cả quản lý nữa.",
+            "pronunciationTip": "'suggest COP-y-ing' (suggest + V-ing)."
+          },
+          {
+            "speaker": "You",
+            "en": "Good idea. Thanks for helping me!",
+            "vi": "Ý hay đấy. Cảm ơn bạn đã giúp!",
+            "pronunciationTip": "Nối âm 'Thanks for helping'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Đọc to một email ngắn 3 câu: lý do viết, nội dung chính, câu kết.",
+          "suggestedPattern": "I am writing regarding... Please find attached... I look forward to..."
+        }
+      }
+    ]
+  }
+}

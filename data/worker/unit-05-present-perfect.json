@@ -4,8 +4,8 @@
   "stage": 2,
   "level": "A2",
   "title": "Việc đã xong chưa? (Hiện tại hoàn thành)",
-  "estimatedMinutes": 20,
-  "learningGoal": "Nắm 10 từ vựng báo cáo kết quả công việc, dùng đúng Hiện tại hoàn thành với 'already / yet / just' để xác nhận đã làm xong hay chưa, phân biệt với Quá khứ đơn.",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng báo cáo kết quả công việc, dùng đúng Hiện tại hoàn thành với 'already / yet / just' để xác nhận đã làm xong hay chưa, phân biệt với Quá khứ đơn.",
   "vocabulary": [
     {
       "id": "w5-complete",
@@ -133,7 +133,150 @@
       "exampleEn": "Have you double-checked the delivery address?",
       "exampleVi": "Bạn đã kiểm tra kỹ lại địa chỉ giao hàng chưa?",
       "audioFile": "audio/worker/u05/double-check.mp3"
+    },
+    {
+      "id": "w5-so-far",
+      "word": "so far",
+      "ipa": "/soʊ fɑːr/",
+      "pos": "phrase",
+      "level": "B1",
+      "meaningVi": "cho đến giờ",
+      "collocations": ["so far this month", "no problems so far"],
+      "exampleEn": "We have finished three tasks so far.",
+      "exampleVi": "Cho đến giờ chúng tôi đã xong ba đầu việc.",
+      "audioFile": "audio/worker/u05/so-far.mp3"
+    },
+    {
+      "id": "w5-recently",
+      "word": "recently",
+      "ipa": "/ˈriː.sənt.li/",
+      "pos": "adverb",
+      "level": "A2",
+      "meaningVi": "gần đây",
+      "collocations": ["recently updated", "have recently changed"],
+      "exampleEn": "I have recently joined this team.",
+      "exampleVi": "Gần đây tôi mới vào nhóm này.",
+      "audioFile": "audio/worker/u05/recently.mp3"
+    },
+    {
+      "id": "w5-finalize",
+      "word": "finalize",
+      "ipa": "/ˈfaɪ.nəl.aɪz/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "chốt (bản cuối)",
+      "collocations": ["finalize the plan", "finalize the contract"],
+      "exampleEn": "We haven't finalized the price list yet.",
+      "exampleVi": "Chúng tôi vẫn chưa chốt bảng giá.",
+      "audioFile": "audio/worker/u05/finalize.mp3"
+    },
+    {
+      "id": "w5-revise",
+      "word": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "chỉnh sửa lại (văn bản)",
+      "collocations": ["revise a document", "a revised version"],
+      "exampleEn": "I have already revised the proposal.",
+      "exampleVi": "Tôi đã chỉnh sửa lại bản đề xuất rồi.",
+      "audioFile": "audio/worker/u05/revise.mp3"
+    },
+    {
+      "id": "w5-draft",
+      "word": "draft",
+      "ipa": "/dræft/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "bản nháp",
+      "collocations": ["the first draft", "write a draft"],
+      "exampleEn": "She has just sent me the first draft.",
+      "exampleVi": "Cô ấy vừa gửi tôi bản nháp đầu tiên.",
+      "audioFile": "audio/worker/u05/draft.mp3"
+    },
+    {
+      "id": "w5-version",
+      "word": "version",
+      "ipa": "/ˈvɜːr.ʒən/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "phiên bản",
+      "collocations": ["the latest version", "the final version"],
+      "exampleEn": "Have you seen the latest version?",
+      "exampleVi": "Bạn đã xem phiên bản mới nhất chưa?",
+      "audioFile": "audio/worker/u05/version.mp3"
+    },
+    {
+      "id": "w5-payment",
+      "word": "payment",
+      "ipa": "/ˈpeɪ.mənt/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "khoản thanh toán",
+      "collocations": ["make a payment", "a late payment"],
+      "exampleEn": "We haven't received the payment yet.",
+      "exampleVi": "Chúng tôi vẫn chưa nhận được khoản thanh toán.",
+      "audioFile": "audio/worker/u05/payment.mp3"
+    },
+    {
+      "id": "w5-summary",
+      "word": "summary",
+      "ipa": "/ˈsʌm.ər.i/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "bản tóm tắt",
+      "collocations": ["a short summary", "write a summary"],
+      "exampleEn": "I have written a short summary of the meeting.",
+      "exampleVi": "Tôi đã viết một bản tóm tắt ngắn về cuộc họp.",
+      "audioFile": "audio/worker/u05/summary.mp3"
+    },
+    {
+      "id": "w5-up-to-date",
+      "word": "up to date",
+      "ipa": "/ʌp tə deɪt/",
+      "pos": "adjective phrase",
+      "level": "B1",
+      "meaningVi": "cập nhật, mới nhất",
+      "collocations": ["keep the file up to date", "fully up to date"],
+      "exampleEn": "The customer list is up to date now.",
+      "exampleVi": "Danh sách khách hàng giờ đã được cập nhật.",
+      "audioFile": "audio/worker/u05/up-to-date.mp3"
+    },
+    {
+      "id": "w5-run-out-of",
+      "word": "run out of",
+      "ipa": "/rʌn aʊt əv/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "hết, dùng hết",
+      "collocations": ["run out of time", "run out of paper"],
+      "exampleEn": "We have run out of printing paper.",
+      "exampleVi": "Chúng tôi đã hết giấy in.",
+      "audioFile": "audio/worker/u05/run-out-of.mp3"
     }
+  ],
+  "supportVocabulary": [
+    {"word":"form","ipa":"/fɔːrm/","partOfSpeech":"n","meaningVi":"mẫu đơn, biểu mẫu","section":"vocabulary","exampleEn":"complete a form"},
+    {"word":"PDF","ipa":"/ˌpiː.diːˈef/","partOfSpeech":"n","meaningVi":"file PDF","section":"vocabulary","exampleEn":"I have attached the PDF invoice to this email.","exampleVi":"Tôi đã đính kèm hóa đơn PDF vào email này."},
+    {"word":"find","ipa":"/faɪnd/","partOfSpeech":"v","meaningVi":"tìm thấy","pastForm":"found","section":"vocabulary","exampleEn":"Please find the invoice ______ to this email.","exampleVi":"Vui lòng xem hóa đơn được đính kèm trong email này."},
+    {"word":"timesheet","ipa":"/ˈtaɪm.ʃiːt/","partOfSpeech":"n","meaningVi":"bảng chấm công","section":"vocabulary","exampleEn":"Have you submitted your timesheet yet?","exampleVi":"Bạn đã nộp bảng chấm công chưa?"},
+    {"word":"photo","ipa":"/ˈfoʊ.toʊ/","partOfSpeech":"n","meaningVi":"ảnh","section":"vocabulary","exampleEn":"I have just uploaded the photos to the shared folder.","exampleVi":"Tôi vừa mới tải ảnh lên thư mục chung xong."},
+    {"word":"folder","ipa":"/ˈfoʊl.dər/","partOfSpeech":"n","meaningVi":"thư mục","section":"vocabulary","exampleEn":"I have just uploaded the photos to the shared folder.","exampleVi":"Tôi vừa mới tải ảnh lên thư mục chung xong."},
+    {"word":"figure","ipa":"/ˈfɪɡ.jər/","partOfSpeech":"n","meaningVi":"con số, số liệu","section":"vocabulary","exampleEn":"I haven't checked the final figures yet.","exampleVi":"Tôi vẫn chưa kiểm tra số liệu cuối cùng."},
+    {"word":"confirmation","ipa":"/ˌkɑːn.fərˈmeɪ.ʃən/","partOfSpeech":"n","meaningVi":"sự xác nhận","section":"vocabulary","exampleEn":"We have just received confirmation from the bank.","exampleVi":"Chúng tôi vừa mới nhận được xác nhận từ ngân hàng."},
+    {"word":"bank","ipa":"/bæŋk/","partOfSpeech":"n","meaningVi":"ngân hàng","section":"vocabulary","exampleEn":"We have just received confirmation from the bank.","exampleVi":"Chúng tôi vừa mới nhận được xác nhận từ ngân hàng."},
+    {"word":"tech","ipa":"/tek/","partOfSpeech":"n","meaningVi":"công nghệ, kỹ thuật (viết tắt)","section":"vocabulary","exampleEn":"I've forwarded the client's request to the tech team.","exampleVi":"Tôi đã chuyển tiếp yêu cầu của khách sang đội kỹ thuật rồi."},
+    {"word":"address","ipa":"/ˈæd.res/","partOfSpeech":"n","meaningVi":"địa chỉ","section":"vocabulary","exampleEn":"Have you double-checked the delivery address?","exampleVi":"Bạn đã kiểm tra kỹ lại địa chỉ giao hàng chưa?"},
+    {"word":"write","ipa":"/raɪt/","partOfSpeech":"v","meaningVi":"viết","pastForm":"wrote","section":"vocabulary","exampleEn":"I have written a short summary of the meeting.","exampleVi":"Tôi đã viết một bản tóm tắt ngắn về cuộc họp."},
+    {"word":"short","ipa":"/ʃɔːrt/","partOfSpeech":"adj","meaningVi":"ngắn","section":"vocabulary","exampleEn":"I have written a short summary of the meeting.","exampleVi":"Tôi đã viết một bản tóm tắt ngắn về cuộc họp."},
+    {"word":"keep","ipa":"/kiːp/","partOfSpeech":"v","meaningVi":"giữ","pastForm":"kept","section":"vocabulary","exampleEn":"keep the file up to date"},
+    {"word":"fully","ipa":"/ˈfʊl.i/","partOfSpeech":"adv","meaningVi":"hoàn toàn, đầy đủ","section":"vocabulary","exampleEn":"fully up to date"},
+    {"word":"printing","ipa":"/ˈprɪn.tɪŋ/","partOfSpeech":"n","meaningVi":"việc in ấn","section":"vocabulary","exampleEn":"We have run out of printing paper.","exampleVi":"Chúng tôi đã hết giấy in."},
+    {"word":"paper","ipa":"/ˈpeɪ.pər/","partOfSpeech":"n","meaningVi":"giấy","section":"vocabulary","exampleEn":"We have run out of printing paper.","exampleVi":"Chúng tôi đã hết giấy in."},
+    {"word":"side","ipa":"/saɪd/","partOfSpeech":"n","meaningVi":"bên, phía","section":"vocabulary","exampleEn":"Print on one side of the paper.","exampleVi":"Hãy in trên một mặt giấy."},
+    {"word":"download","ipa":"/ˌdaʊnˈloʊd/","partOfSpeech":"v","meaningVi":"tải về","pastForm":"downloaded","section":"vocabulary","exampleEn":"I have ______ the updated file to Google Drive; you can download it now.","exampleVi":"Tôi đã tải file cập nhật lên Google Drive rồi; bạn có thể tải về ngay bây giờ."},
+    {"word":"deposit","ipa":"/dɪˈpɑː.zɪt/","partOfSpeech":"n","meaningVi":"tiền đặt cọc","section":"grammar","exampleEn":"We ______ the contract last Monday, and the client has already paid the deposit.","exampleVi":"Chúng tôi đã ký hợp đồng thứ Hai tuần trước, và khách hàng đã thanh toán tiền đặt cọc rồi."},
+    {"word":"hey","ipa":"/heɪ/","partOfSpeech":"exclamation","meaningVi":"này, chào (thân mật)","section":"speaking","exampleEn":"Hey, have you sent the contract to the client yet?","exampleVi":"Này, bạn đã gửi hợp đồng cho khách hàng chưa?"}
   ],
   "vocabularyExercises": [
     {
@@ -188,6 +331,86 @@
         "2": "'signed' = đã ký, không hợp nghĩa gửi kèm file.",
         "3": "'uploaded' dùng khi tải lên hệ thống/Drive (upload to Drive), không dùng cho file gửi kèm email."
       }
+    },
+    {
+      "id": "wv5-05",
+      "type": "matching",
+      "instruction": "Ghép từ về tài liệu và tiến độ với nghĩa:",
+      "pairs": [
+        { "left": "so far", "right": "cho đến giờ", "meaningVi": "so far this month", "exampleEn": "We have finished three tasks so far." },
+        { "left": "recently", "right": "gần đây", "meaningVi": "recently updated", "exampleEn": "I have recently joined this team." },
+        { "left": "draft", "right": "bản nháp", "meaningVi": "the first draft", "exampleEn": "She has just sent me the first draft." },
+        { "left": "version", "right": "phiên bản", "meaningVi": "the latest version", "exampleEn": "Have you seen the latest version?" },
+        { "left": "payment", "right": "khoản thanh toán", "meaningVi": "make a payment", "exampleEn": "We haven't received the payment yet." },
+        { "left": "summary", "right": "bản tóm tắt", "meaningVi": "a short summary", "exampleEn": "I have written a short summary of the meeting." }
+      ]
+    },
+    {
+      "id": "wv5-06",
+      "type": "context_fill",
+      "question": "This is only a ______. Please don't send it to the client yet.",
+      "options": ["payment", "recently", "so far", "draft"],
+      "answerIndex": 3,
+      "sentenceCompleted": "This is only a draft. Please don't send it to the client yet.",
+      "sentenceVi": "Đây mới chỉ là bản nháp. Vui lòng đừng gửi cho khách hàng vội.",
+      "explanationVi": "'draft' là bản nháp, chưa phải bản chính thức. Bản cuối cùng là 'the final version'.",
+      "whyWrong": {
+        "0": "'payment' nghĩa là \"khoản thanh toán\", không hợp nghĩa câu này.",
+        "1": "'recently' nghĩa là \"gần đây\", không hợp nghĩa câu này.",
+        "2": "'so far' nghĩa là \"cho đến giờ\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv5-07",
+      "type": "context_fill",
+      "question": "We have had no problems ______, but we still need to test the app.",
+      "options": ["run out of", "finalize", "so far", "payment"],
+      "answerIndex": 2,
+      "sentenceCompleted": "We have had no problems so far, but we still need to test the app.",
+      "sentenceVi": "Cho đến giờ chưa có vấn đề gì, nhưng mình vẫn cần kiểm thử ứng dụng.",
+      "explanationVi": "'so far' = tính đến lúc này. Đây là dấu hiệu quen thuộc của thì Hiện tại hoàn thành.",
+      "whyWrong": {
+        "0": "'run out of' nghĩa là \"hết, dùng hết\", không hợp nghĩa câu này.",
+        "1": "'finalize' nghĩa là \"chốt (bản cuối)\", không hợp nghĩa câu này.",
+        "3": "'payment' nghĩa là \"khoản thanh toán\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv5-08",
+      "type": "context_fill",
+      "question": "We need to ______ the contract today, because the client signs it tomorrow.",
+      "options": ["run out of", "summary", "finalize", "recently"],
+      "answerIndex": 2,
+      "sentenceCompleted": "We need to finalize the contract today, because the client signs it tomorrow.",
+      "sentenceVi": "Hôm nay mình phải chốt hợp đồng, vì ngày mai khách ký rồi.",
+      "explanationVi": "'finalize' = hoàn tất, chốt bản cuối cùng trước khi ký hoặc gửi đi.",
+      "whyWrong": {
+        "0": "'run out of' nghĩa là \"hết, dùng hết\", không hợp nghĩa câu này.",
+        "1": "'summary' nghĩa là \"bản tóm tắt\", không hợp nghĩa câu này.",
+        "3": "'recently' nghĩa là \"gần đây\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv5-09",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'phiên bản'",
+      "hintFirstLetter": "v______",
+      "answer": "version",
+      "acceptVariants": ["version"],
+      "sentenceCompleted": "Have you seen the latest version?",
+      "sentenceVi": "Bạn đã xem phiên bản mới nhất chưa?",
+      "explanationVi": "version (/ˈvɜːr.ʒən/) = phiên bản."
+    },
+    {
+      "id": "wv5-10",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'gần đây'",
+      "hintFirstLetter": "r_______",
+      "answer": "recently",
+      "acceptVariants": ["recently"],
+      "sentenceCompleted": "I have recently joined this team.",
+      "sentenceVi": "Gần đây tôi mới vào nhóm này.",
+      "explanationVi": "recently (/ˈriː.sənt.li/) = gần đây."
     }
   ],
   "grammar": {

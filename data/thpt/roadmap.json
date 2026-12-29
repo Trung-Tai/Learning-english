@@ -5,12 +5,36 @@
     "totalQuestions": 40,
     "durationMinutes": 50,
     "sections": [
-      { "type": "notice_cloze", "name": "Đọc điền Thông báo / Quảng cáo", "count": 6 },
-      { "type": "leaflet_cloze", "name": "Đọc điền Tờ rơi (Leaflet)", "count": 6 },
-      { "type": "arrangement", "name": "Sắp xếp hội thoại / lá thư / đoạn văn", "count": 5 },
-      { "type": "cloze_text", "name": "Đọc điền khuyết đoạn văn dài", "count": 5 },
-      { "type": "reading_short", "name": "Bài đọc hiểu ngắn", "count": 8 },
-      { "type": "reading_long", "name": "Bài đọc hiểu dài (có chèn câu & suy luận)", "count": 10 }
+      {
+        "type": "notice_cloze",
+        "name": "Đọc điền Thông báo / Quảng cáo",
+        "count": 6
+      },
+      {
+        "type": "leaflet_cloze",
+        "name": "Đọc điền Tờ rơi (Leaflet)",
+        "count": 6
+      },
+      {
+        "type": "arrangement",
+        "name": "Sắp xếp hội thoại / lá thư / đoạn văn",
+        "count": 5
+      },
+      {
+        "type": "cloze_text",
+        "name": "Đọc điền khuyết đoạn văn dài",
+        "count": 5
+      },
+      {
+        "type": "reading_short",
+        "name": "Bài đọc hiểu ngắn",
+        "count": 8
+      },
+      {
+        "type": "reading_long",
+        "name": "Bài đọc hiểu dài (có chèn câu & suy luận)",
+        "count": 10
+      }
     ]
   },
   "levels": [
@@ -19,9 +43,26 @@
       "name": "Level 1: Lấy Gốc & Chắc Nền (Mục tiêu 5.0 - 6.0 điểm)",
       "cefr": "A2",
       "gradeAlignment": "Global Success Lớp 10 (Chủ đề gia đình, âm nhạc, cộng đồng, môi trường)",
-      "focusGrammar": ["Các thì cơ bản", "Từ loại (N/V/Adj/Adv)", "Giới từ & Mạo từ", "Liên từ cơ bản"],
+      "focusGrammar": ["Từ loại (N/V/Adj/Adv)", "Giới từ & Mạo từ", "Quá khứ đơn & tiếp diễn", "Liên từ cơ bản"],
       "focusExamTypes": ["notice_cloze", "arrangement (hội thoại ngắn)"],
-      "dataFile": "data/thpt/sample-level-1-foundation.json"
+      "units": [
+        {
+          "id": "thpt-lv1-u01",
+          "title": "Gia Đình & Bảo Vệ Môi Trường (Nền tảng Lớp 10)",
+          "vocabCount": 20,
+          "supportCount": 152,
+          "grammar": "Từ loại, giới từ & mạo từ cơ bản",
+          "dataFile": "data/thpt/sample-level-1-foundation.json"
+        },
+        {
+          "id": "thpt-lv1-u02",
+          "title": "Âm Nhạc & Hoạt Động Cộng Đồng (Lớp 10)",
+          "vocabCount": 20,
+          "supportCount": 102,
+          "grammar": "Quá khứ đơn vs Quá khứ tiếp diễn (when / while)",
+          "dataFile": "data/thpt/level-1-unit-02-music-community.json"
+        }
+      ]
     },
     {
       "level": 2,
@@ -30,16 +71,56 @@
       "gradeAlignment": "Global Success Lớp 11 (Sức khỏe, Thế hệ, Đô thị tương lai, Di sản, ASEAN)",
       "focusGrammar": ["Gerund vs To-V", "Thể bị động", "Mệnh đề quan hệ", "Phrasal Verbs thông dụng"],
       "focusExamTypes": ["leaflet_cloze", "arrangement (lá thư/đoạn văn)", "reading_short"],
-      "dataFile": "data/thpt/sample-level-2-intermediate.json"
+      "units": [
+        {
+          "id": "thpt-lv2-u01",
+          "title": "Đô Thị Tương Lai & Bảo Tồn Di Sản (Lớp 11)",
+          "vocabCount": 20,
+          "supportCount": 160,
+          "grammar": "V-ing vs To-V & Câu bị động",
+          "dataFile": "data/thpt/sample-level-2-intermediate.json"
+        },
+        {
+          "id": "thpt-lv2-u02",
+          "title": "Sức Khỏe & Khoảng Cách Thế Hệ (Lớp 11)",
+          "vocabCount": 20,
+          "supportCount": 116,
+          "grammar": "Mệnh đề quan hệ (who / which / that / whose / where)",
+          "dataFile": "data/thpt/level-2-unit-02-health-generations.json"
+        }
+      ]
     },
     {
       "level": 3,
       "name": "Level 3: Vận Dụng Cao Chủ Đề Trọng Tâm (Mục tiêu 8.0 - 8.5 điểm)",
       "cefr": "B1+ - B2",
       "gradeAlignment": "Global Success Lớp 12 (AI, Sống xanh, Đô thị hóa, Thế giới việc làm, Học tập suốt đời)",
-      "focusGrammar": ["Rút gọn mệnh đề quan hệ (V-ing / V3 / to-V)", "Collocations theo chủ điểm", "Cấu trúc phân từ hoàn thành", "Đảo ngữ cơ bản", "Mệnh đề danh ngữ & nhượng bộ"],
-      "focusExamTypes": ["notice_cloze (rút gọn mệnh đề)", "arrangement (đoạn văn)", "reading_short (paraphrasing)"],
-      "dataFile": "data/thpt/sample-level-3-8plus.json"
+      "focusGrammar": [
+        "Rút gọn mệnh đề quan hệ (V-ing / V3 / to-V)",
+        "Collocations theo chủ điểm",
+        "Cấu trúc phân từ hoàn thành",
+        "Đảo ngữ cơ bản",
+        "Mệnh đề danh ngữ & nhượng bộ"
+      ],
+      "focusExamTypes": ["notice_cloze (rút gọn mệnh đề)", "arrangement (đoạn văn)", "reading_short (paraphrasing)", "cloze_text (điền khuyết đoạn văn)"],
+      "units": [
+        {
+          "id": "thpt-lv3-u01",
+          "title": "Sống Xanh & Trí Tuệ Nhân Tạo (Chủ đề trọng tâm Lớp 12)",
+          "vocabCount": 20,
+          "supportCount": 123,
+          "grammar": "Rút gọn mệnh đề quan hệ",
+          "dataFile": "data/thpt/sample-level-3-8plus.json"
+        },
+        {
+          "id": "thpt-lv3-u02",
+          "title": "Thế Giới Việc Làm & Học Tập Suốt Đời (Lớp 12)",
+          "vocabCount": 20,
+          "supportCount": 131,
+          "grammar": "Nhượng bộ (although / despite) & Đảo ngữ cơ bản",
+          "dataFile": "data/thpt/level-3-unit-02-careers-lifelong-learning.json"
+        }
+      ]
     },
     {
       "level": 4,
@@ -48,7 +129,15 @@
       "gradeAlignment": "Đề tổng hợp 40 câu đúng cấu trúc đề Bộ GD&ĐT 2025+ (chủ đề lớp 12)",
       "focusGrammar": ["Bẫy từ vựng cùng trường nghĩa", "Sentence insertion (chèn câu vào đoạn)", "Inference (suy luận)"],
       "focusExamTypes": ["full_mock_exam_40q"],
-      "dataFile": "data/thpt/sample-level-4-mock-9plus.json"
+      "units": [
+        {
+          "id": "thpt-lv4-u01",
+          "title": "Đề Thi Thử Số 1 – Chuẩn cấu trúc 2025+ (40 câu · 50 phút)",
+          "vocabCount": 0,
+          "supportCount": 309,
+          "dataFile": "data/thpt/sample-level-4-mock-9plus.json"
+        }
+      ]
     }
   ]
 }

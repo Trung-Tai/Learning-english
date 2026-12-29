@@ -1,0 +1,633 @@
+{
+  "unitId": "worker-u12",
+  "track": "worker_fast_track",
+  "stage": 5,
+  "level": "B1",
+  "title": "Đi công tác: Sân bay, Khách sạn & Gặp đối tác",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng đi công tác, làm được thủ tục ở sân bay và khách sạn, hỏi đường, và dùng đúng giới từ nơi chốn at / in / on / to.",
+  "vocabulary": [
+    {
+      "id": "w12-business-trip",
+      "word": "business trip",
+      "ipa": "/ˈbɪz.nɪs trɪp/",
+      "pos": "noun phrase",
+      "level": "A2",
+      "meaningVi": "chuyến công tác",
+      "collocations": ["go on a business trip", "a three-day business trip"],
+      "exampleEn": "I am going on a business trip to Da Nang next week.",
+      "exampleVi": "Tuần tới tôi đi công tác Đà Nẵng.",
+      "audioFile": "audio/worker/u12/business-trip.mp3"
+    },
+    {
+      "id": "w12-flight",
+      "word": "flight",
+      "ipa": "/flaɪt/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "chuyến bay",
+      "collocations": ["book a flight", "miss a flight"],
+      "exampleEn": "My flight leaves at 7 AM.",
+      "exampleVi": "Chuyến bay của tôi khởi hành lúc 7 giờ sáng.",
+      "audioFile": "audio/worker/u12/flight.mp3"
+    },
+    {
+      "id": "w12-departure",
+      "word": "departure",
+      "ipa": "/dɪˈpɑːr.tʃər/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "sự khởi hành",
+      "collocations": ["departure time", "the departure gate"],
+      "exampleEn": "Please arrive two hours before departure.",
+      "exampleVi": "Vui lòng đến trước giờ khởi hành hai tiếng.",
+      "audioFile": "audio/worker/u12/departure.mp3"
+    },
+    {
+      "id": "w12-arrival",
+      "word": "arrival",
+      "ipa": "/əˈraɪ.vəl/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "sự đến nơi",
+      "collocations": ["arrival time", "on arrival"],
+      "exampleEn": "Call me on arrival, please.",
+      "exampleVi": "Đến nơi thì gọi cho tôi nhé.",
+      "audioFile": "audio/worker/u12/arrival.mp3"
+    },
+    {
+      "id": "w12-boarding-pass",
+      "word": "boarding pass",
+      "ipa": "/ˈbɔːr.dɪŋ pæs/",
+      "pos": "noun phrase",
+      "level": "B1",
+      "meaningVi": "thẻ lên máy bay",
+      "collocations": ["show your boarding pass", "print a boarding pass"],
+      "exampleEn": "Can I see your boarding pass, please?",
+      "exampleVi": "Cho tôi xem thẻ lên máy bay của anh/chị ạ.",
+      "audioFile": "audio/worker/u12/boarding-pass.mp3"
+    },
+    {
+      "id": "w12-passport",
+      "word": "passport",
+      "ipa": "/ˈpæs.pɔːrt/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "hộ chiếu",
+      "collocations": ["show your passport", "a valid passport"],
+      "exampleEn": "Don't forget to bring your passport.",
+      "exampleVi": "Đừng quên mang hộ chiếu.",
+      "audioFile": "audio/worker/u12/passport.mp3"
+    },
+    {
+      "id": "w12-luggage",
+      "word": "luggage",
+      "ipa": "/ˈlʌɡ.ɪdʒ/",
+      "pos": "noun (uncountable)",
+      "level": "A2",
+      "meaningVi": "hành lý",
+      "collocations": ["hand luggage", "a piece of luggage"],
+      "exampleEn": "I only have one piece of luggage.",
+      "exampleVi": "Tôi chỉ có một kiện hành lý.",
+      "audioFile": "audio/worker/u12/luggage.mp3"
+    },
+    {
+      "id": "w12-itinerary",
+      "word": "itinerary",
+      "ipa": "/aɪˈtɪn.ə.rer.i/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "lịch trình chuyến đi",
+      "collocations": ["a travel itinerary", "change the itinerary"],
+      "exampleEn": "I will email you the full itinerary.",
+      "exampleVi": "Tôi sẽ gửi email cho bạn lịch trình đầy đủ.",
+      "audioFile": "audio/worker/u12/itinerary.mp3"
+    },
+    {
+      "id": "w12-reservation",
+      "word": "reservation",
+      "ipa": "/ˌrez.ərˈveɪ.ʃən/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "việc đặt chỗ, đặt phòng",
+      "collocations": ["make a reservation", "confirm a reservation"],
+      "exampleEn": "I have a reservation under the name Tran Minh.",
+      "exampleVi": "Tôi có đặt phòng với tên Trần Minh.",
+      "audioFile": "audio/worker/u12/reservation.mp3"
+    },
+    {
+      "id": "w12-check-in",
+      "word": "check in",
+      "ipa": "/tʃek ɪn/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "làm thủ tục nhận phòng / lên máy bay",
+      "collocations": ["check in at the hotel", "check in online"],
+      "exampleEn": "We can check in after 2 PM.",
+      "exampleVi": "Chúng ta có thể nhận phòng sau 2 giờ chiều.",
+      "audioFile": "audio/worker/u12/check-in.mp3"
+    },
+    {
+      "id": "w12-check-out",
+      "word": "check out",
+      "ipa": "/tʃek aʊt/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "trả phòng",
+      "collocations": ["check out of the hotel", "late check-out"],
+      "exampleEn": "What time do we have to check out?",
+      "exampleVi": "Mấy giờ chúng ta phải trả phòng?",
+      "audioFile": "audio/worker/u12/check-out.mp3"
+    },
+    {
+      "id": "w12-front-desk",
+      "word": "front desk",
+      "ipa": "/frʌnt desk/",
+      "pos": "noun phrase",
+      "level": "A2",
+      "meaningVi": "quầy lễ tân",
+      "collocations": ["call the front desk", "at the front desk"],
+      "exampleEn": "Please leave the key at the front desk.",
+      "exampleVi": "Vui lòng để chìa khóa ở quầy lễ tân.",
+      "audioFile": "audio/worker/u12/front-desk.mp3"
+    },
+    {
+      "id": "w12-lobby",
+      "word": "lobby",
+      "ipa": "/ˈlɑː.bi/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "sảnh (khách sạn, tòa nhà)",
+      "collocations": ["the hotel lobby", "meet in the lobby"],
+      "exampleEn": "Let's meet in the lobby at 8.",
+      "exampleVi": "Mình gặp nhau ở sảnh lúc 8 giờ nhé.",
+      "audioFile": "audio/worker/u12/lobby.mp3"
+    },
+    {
+      "id": "w12-pick-up",
+      "word": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "đón (ai), lấy (đồ)",
+      "collocations": ["pick up a guest", "pick you up at the airport"],
+      "exampleEn": "I will pick you up at the airport.",
+      "exampleVi": "Tôi sẽ đón anh/chị ở sân bay.",
+      "audioFile": "audio/worker/u12/pick-up.mp3"
+    },
+    {
+      "id": "w12-drop-off",
+      "word": "drop off",
+      "ipa": "/drɑːp ɔːf/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "cho (ai) xuống, đưa đến nơi",
+      "collocations": ["drop me off", "drop off the luggage"],
+      "exampleEn": "Please drop me off at the main entrance.",
+      "exampleVi": "Vui lòng cho tôi xuống ở cổng chính.",
+      "audioFile": "audio/worker/u12/drop-off.mp3"
+    },
+    {
+      "id": "w12-nearby",
+      "word": "nearby",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "pos": "adjective / adverb",
+      "level": "A2",
+      "meaningVi": "gần đây, lân cận",
+      "collocations": ["a nearby restaurant", "live nearby"],
+      "exampleEn": "Is there a bank nearby?",
+      "exampleVi": "Gần đây có ngân hàng nào không?",
+      "audioFile": "audio/worker/u12/nearby.mp3"
+    },
+    {
+      "id": "w12-partner",
+      "word": "partner",
+      "ipa": "/ˈpɑːrt.nər/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "đối tác",
+      "collocations": ["a business partner", "meet our partners"],
+      "exampleEn": "We are meeting our partners from Japan.",
+      "exampleVi": "Chúng tôi sẽ gặp các đối tác đến từ Nhật Bản.",
+      "audioFile": "audio/worker/u12/partner.mp3"
+    },
+    {
+      "id": "w12-business-card",
+      "word": "business card",
+      "ipa": "/ˈbɪz.nɪs kɑːrd/",
+      "pos": "noun phrase",
+      "level": "A2",
+      "meaningVi": "danh thiếp",
+      "collocations": ["exchange business cards", "give someone a business card"],
+      "exampleEn": "Here is my business card.",
+      "exampleVi": "Đây là danh thiếp của tôi.",
+      "audioFile": "audio/worker/u12/business-card.mp3"
+    },
+    {
+      "id": "w12-expense",
+      "word": "expense",
+      "ipa": "/ɪkˈspens/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "chi phí",
+      "collocations": ["travel expenses", "an expense report"],
+      "exampleEn": "Keep all receipts for your travel expenses.",
+      "exampleVi": "Giữ lại mọi biên lai cho chi phí đi lại.",
+      "audioFile": "audio/worker/u12/expense.mp3"
+    },
+    {
+      "id": "w12-reimburse",
+      "word": "reimburse",
+      "ipa": "/ˌriː.ɪmˈbɜːrs/",
+      "pos": "verb",
+      "level": "C1",
+      "meaningVi": "hoàn trả (chi phí đã ứng)",
+      "collocations": ["reimburse an employee", "get reimbursed"],
+      "exampleEn": "The company will reimburse you for the taxi.",
+      "exampleVi": "Công ty sẽ hoàn lại tiền taxi cho bạn.",
+      "audioFile": "audio/worker/u12/reimburse.mp3"
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"trip","ipa":"/trɪp/","partOfSpeech":"n","meaningVi":"chuyến đi","section":"vocabulary","exampleEn":"I am going on a business trip to Da Nang next week.","exampleVi":"Tuần tới tôi đi công tác Đà Nẵng."},
+    {"word":"gate","ipa":"/ɡeɪt/","partOfSpeech":"n","meaningVi":"cổng","section":"vocabulary","exampleEn":"the departure gate"},
+    {"word":"bring","ipa":"/brɪŋ/","partOfSpeech":"v","meaningVi":"mang theo, mang đến","pastForm":"brought","section":"vocabulary","exampleEn":"Don't forget to bring your passport.","exampleVi":"Đừng quên mang hộ chiếu."},
+    {"word":"valid","ipa":"/ˈvæl.ɪd/","partOfSpeech":"adj","meaningVi":"còn hiệu lực","section":"vocabulary","exampleEn":"a valid passport"},
+    {"word":"piece","ipa":"/piːs/","partOfSpeech":"n","meaningVi":"kiện, mảnh, cái (a piece of luggage)","section":"vocabulary","exampleEn":"I only have one piece of luggage.","exampleVi":"Tôi chỉ có một kiện hành lý."},
+    {"word":"hotel","ipa":"/hoʊˈtel/","partOfSpeech":"n","meaningVi":"khách sạn","section":"vocabulary","exampleEn":"Good evening. Welcome to River Hotel. Do you have a reservation?","exampleVi":"Chào buổi tối. Chào mừng đến River Hotel. Anh có đặt phòng trước không ạ?"},
+    {"word":"key","ipa":"/kiː/","partOfSpeech":"n","meaningVi":"chìa khóa","section":"vocabulary","exampleEn":"Please leave the key at the front desk.","exampleVi":"Vui lòng để chìa khóa ở quầy lễ tân."},
+    {"word":"pick","ipa":"/pɪk/","partOfSpeech":"v","meaningVi":"chọn; (pick up) đón","pastForm":"picked","section":"vocabulary","exampleEn":"I will pick you up at the airport.","exampleVi":"Tôi sẽ đón anh/chị ở sân bay."},
+    {"word":"airport","ipa":"/ˈer.pɔːrt/","partOfSpeech":"n","meaningVi":"sân bay","section":"vocabulary","exampleEn":"I will pick you up at the airport.","exampleVi":"Tôi sẽ đón anh/chị ở sân bay."},
+    {"word":"guest","ipa":"/ɡest/","partOfSpeech":"n","meaningVi":"khách","section":"vocabulary","exampleEn":"Our partners land at 10 AM, so the driver will ______ the guests at the airport.","exampleVi":"Các đối tác hạ cánh lúc 10 giờ sáng, nên tài xế sẽ đón khách ở sân bay."},
+    {"word":"entrance","ipa":"/ˈen.trəns/","partOfSpeech":"n","meaningVi":"lối vào, cổng vào","section":"vocabulary","exampleEn":"Please drop me off at the main entrance.","exampleVi":"Vui lòng cho tôi xuống ở cổng chính."},
+    {"word":"restaurant","ipa":"/ˈres.tə.rɑːnt/","partOfSpeech":"n","meaningVi":"nhà hàng","section":"vocabulary","exampleEn":"a nearby restaurant"},
+    {"word":"taxi","ipa":"/ˈtæk.si/","partOfSpeech":"n","meaningVi":"xe taxi","section":"vocabulary","exampleEn":"The company will reimburse you for the taxi.","exampleVi":"Công ty sẽ hoàn lại tiền taxi cho bạn."},
+    {"word":"employee","ipa":"/ɪmˈplɔɪ.iː/","partOfSpeech":"n","meaningVi":"nhân viên","section":"vocabulary","exampleEn":"reimburse an employee"},
+    {"word":"welcome","ipa":"/ˈwel.kəm/","partOfSpeech":"v/adj","meaningVi":"chào mừng; được chào đón","pastForm":"welcomed","section":"vocabulary","exampleEn":"Good evening. Welcome to River Hotel. Do you have a reservation?","exampleVi":"Chào buổi tối. Chào mừng đến River Hotel. Anh có đặt phòng trước không ạ?"},
+    {"word":"land","ipa":"/lænd/","partOfSpeech":"v","meaningVi":"hạ cánh","pastForm":"landed","section":"vocabulary","exampleEn":"Our partners land at 10 AM, so the driver will ______ the guests at the airport.","exampleVi":"Các đối tác hạ cánh lúc 10 giờ sáng, nên tài xế sẽ đón khách ở sân bay."},
+    {"word":"extra","ipa":"/ˈek.strə/","partOfSpeech":"adj","meaningVi":"thêm, phụ","section":"vocabulary","exampleEn":"Could you call the ______ and ask for an extra towel?","exampleVi":"Bạn gọi quầy lễ tân xin thêm một chiếc khăn được không?"},
+    {"word":"towel","ipa":"/ˈtaʊ.əl/","partOfSpeech":"n","meaningVi":"khăn tắm","section":"vocabulary","exampleEn":"Could you call the ______ and ask for an extra towel?","exampleVi":"Bạn gọi quầy lễ tân xin thêm một chiếc khăn được không?"},
+    {"word":"fifth","ipa":"/fɪfθ/","partOfSpeech":"adj","meaningVi":"thứ năm (số thứ tự)","section":"grammar","exampleEn":"The meeting room is on the fifth floor.","exampleVi":"Phòng họp ở tầng năm."},
+    {"word":"fly","ipa":"/flaɪ/","partOfSpeech":"v","meaningVi":"bay, đi máy bay","pastForm":"flew","section":"grammar","exampleEn":"I am flying from Ha Noi to Singapore tomorrow.","exampleVi":"Ngày mai tôi bay từ Hà Nội đi Singapore."},
+    {"word":"noon","ipa":"/nuːn/","partOfSpeech":"n","meaningVi":"buổi trưa, 12 giờ trưa","section":"grammar","exampleEn":"We arrived in Singapore at noon."},
+    {"word":"city","ipa":"/ˈsɪt.i/","partOfSpeech":"n","meaningVi":"thành phố","section":"grammar","exampleEn":"I live in a big city.","exampleVi":"Tôi sống ở một thành phố lớn."},
+    {"word":"river","ipa":"/ˈrɪv.ər/","partOfSpeech":"n","meaningVi":"dòng sông","section":"speaking","exampleEn":"Good evening. Welcome to River Hotel. Do you have a reservation?","exampleVi":"Chào buổi tối. Chào mừng đến River Hotel. Anh có đặt phòng trước không ạ?"},
+    {"word":"ID","ipa":"/ˌaɪˈdiː/","partOfSpeech":"n","meaningVi":"giấy tờ tùy thân (ID card = căn cước)","section":"speaking","exampleEn":"Thank you. May I see your passport or ID card?","exampleVi":"Cảm ơn anh. Cho tôi xem hộ chiếu hoặc căn cước ạ."},
+    {"word":"breakfast","ipa":"/ˈbrek.fəst/","partOfSpeech":"n","meaningVi":"bữa sáng","section":"speaking","exampleEn":"Here you are. What time is breakfast?","exampleVi":"Đây ạ. Mấy giờ có bữa sáng vậy?"},
+    {"word":"eighth","ipa":"/eɪtθ/","partOfSpeech":"adj","meaningVi":"thứ tám","section":"speaking","exampleEn":"From 6:30 to 9:30, on the first floor. Your room is on the eighth floor.","exampleVi":"Từ 6 giờ 30 đến 9 giờ 30, ở tầng một. Phòng anh ở tầng tám."},
+    {"word":"excuse","ipa":"/ɪkˈskjuːz/","partOfSpeech":"v","meaningVi":"thứ lỗi (Excuse me = Xin lỗi, cho hỏi)","pastForm":"excused","section":"speaking","exampleEn":"Excuse me, are you Ms. Tanaka? I'm Linh from Green Tech.","exampleVi":"Xin lỗi, chị có phải là chị Tanaka không ạ? Tôi là Linh ở Green Tech."},
+    {"word":"green","ipa":"/ɡriːn/","partOfSpeech":"adj","meaningVi":"màu xanh lá","section":"speaking","exampleEn":"Excuse me, are you Ms. Tanaka? I'm Linh from Green Tech.","exampleVi":"Xin lỗi, chị có phải là chị Tanaka không ạ? Tôi là Linh ở Green Tech."},
+    {"word":"fine","ipa":"/faɪn/","partOfSpeech":"adj","meaningVi":"ổn, khỏe","section":"speaking","exampleEn":"It was fine, thank you. A little tiring.","exampleVi":"Ổn, cảm ơn bạn. Hơi mệt một chút."},
+    {"word":"tiring","ipa":"/ˈtaɪ.rɪŋ/","partOfSpeech":"adj","meaningVi":"gây mệt mỏi","section":"speaking","exampleEn":"It was fine, thank you. A little tiring.","exampleVi":"Ổn, cảm ơn bạn. Hơi mệt một chút."},
+    {"word":"car","ipa":"/kɑːr/","partOfSpeech":"n","meaningVi":"xe hơi","section":"speaking","exampleEn":"Let me help you with your luggage. The car is waiting at the main entrance.","exampleVi":"Để tôi giúp chị xách hành lý. Xe đang đợi ở cổng chính."}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv12-01",
+      "type": "matching",
+      "instruction": "Ghép từ ở sân bay với nghĩa:",
+      "pairs": [
+        { "left": "flight", "right": "chuyến bay", "meaningVi": "book a flight", "exampleEn": "My flight leaves at 7 AM." },
+        { "left": "departure", "right": "sự khởi hành", "meaningVi": "departure time", "exampleEn": "Please arrive two hours before departure." },
+        { "left": "arrival", "right": "sự đến nơi", "meaningVi": "arrival time", "exampleEn": "Call me on arrival, please." },
+        { "left": "boarding pass", "right": "thẻ lên máy bay", "meaningVi": "show your boarding pass", "exampleEn": "Can I see your boarding pass, please?" },
+        { "left": "passport", "right": "hộ chiếu", "meaningVi": "show your passport", "exampleEn": "Don't forget to bring your passport." },
+        { "left": "luggage", "right": "hành lý", "meaningVi": "hand luggage", "exampleEn": "I only have one piece of luggage." }
+      ]
+    },
+    {
+      "id": "wv12-02",
+      "type": "matching",
+      "instruction": "Ghép từ ở khách sạn và khi gặp đối tác với nghĩa:",
+      "pairs": [
+        { "left": "reservation", "right": "việc đặt chỗ, đặt phòng", "meaningVi": "make a reservation", "exampleEn": "I have a reservation under the name Tran Minh." },
+        { "left": "check out", "right": "trả phòng", "meaningVi": "check out of the hotel", "exampleEn": "What time do we have to check out?" },
+        { "left": "front desk", "right": "quầy lễ tân", "meaningVi": "call the front desk", "exampleEn": "Please leave the key at the front desk." },
+        { "left": "lobby", "right": "sảnh (khách sạn, tòa nhà)", "meaningVi": "the hotel lobby", "exampleEn": "Let's meet in the lobby at 8." },
+        { "left": "business card", "right": "danh thiếp", "meaningVi": "exchange business cards", "exampleEn": "Here is my business card." },
+        { "left": "partner", "right": "đối tác", "meaningVi": "a business partner", "exampleEn": "We are meeting our partners from Japan." }
+      ]
+    },
+    {
+      "id": "wv12-03",
+      "type": "context_fill",
+      "question": "Welcome to the hotel. Do you have a ______ with us?",
+      "options": ["departure", "luggage", "partner", "reservation"],
+      "answerIndex": 3,
+      "sentenceCompleted": "Welcome to the hotel. Do you have a reservation with us?",
+      "sentenceVi": "Chào mừng đến khách sạn. Anh/chị đã đặt phòng chưa ạ?",
+      "explanationVi": "'have a reservation' = đã đặt chỗ, đặt phòng trước. Đây là câu lễ tân luôn hỏi đầu tiên.",
+      "whyWrong": {
+        "0": "'departure' nghĩa là \"sự khởi hành\", không hợp nghĩa câu này.",
+        "1": "'luggage' nghĩa là \"hành lý\", không hợp nghĩa câu này.",
+        "2": "'partner' nghĩa là \"đối tác\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv12-04",
+      "type": "context_fill",
+      "question": "Our partners land at 10 AM, so the driver will ______ the guests at the airport.",
+      "options": ["check in", "check out", "drop off", "pick up"],
+      "answerIndex": 3,
+      "sentenceCompleted": "Our partners land at 10 AM, so the driver will pick up the guests at the airport.",
+      "sentenceVi": "Các đối tác hạ cánh lúc 10 giờ sáng, nên tài xế sẽ đón khách ở sân bay.",
+      "explanationVi": "'pick up' = đón ai. 'drop off' thì ngược lại: chở ai đến nơi rồi cho xuống.",
+      "whyWrong": {
+        "0": "'check in' nghĩa là \"làm thủ tục nhận phòng / lên máy bay\", không hợp nghĩa câu này.",
+        "1": "'check out' nghĩa là \"trả phòng\", không hợp nghĩa câu này.",
+        "2": "'drop off' nghĩa là \"cho (ai) xuống, đưa đến nơi\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv12-05",
+      "type": "context_fill",
+      "question": "Keep your receipts, and the company will ______ you after the trip.",
+      "options": ["check in", "reimburse", "drop off", "pick up"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Keep your receipts, and the company will reimburse you after the trip.",
+      "sentenceVi": "Hãy giữ biên lai, công ty sẽ hoàn tiền cho bạn sau chuyến đi.",
+      "explanationVi": "'reimburse someone' = trả lại tiền mà người đó đã ứng trước cho công việc.",
+      "whyWrong": {
+        "0": "'check in' nghĩa là \"làm thủ tục nhận phòng / lên máy bay\", không hợp nghĩa câu này.",
+        "2": "'drop off' nghĩa là \"cho (ai) xuống, đưa đến nơi\", không hợp nghĩa câu này.",
+        "3": "'pick up' nghĩa là \"đón (ai), lấy (đồ)\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv12-06",
+      "type": "context_fill",
+      "question": "Could you call the ______ and ask for an extra towel?",
+      "options": ["boarding pass", "itinerary", "front desk", "business card"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Could you call the front desk and ask for an extra towel?",
+      "sentenceVi": "Bạn gọi quầy lễ tân xin thêm một chiếc khăn được không?",
+      "explanationVi": "'front desk' (cũng gọi là 'reception') là quầy lễ tân của khách sạn.",
+      "whyWrong": {
+        "0": "'boarding pass' nghĩa là \"thẻ lên máy bay\", không hợp nghĩa câu này.",
+        "1": "'itinerary' nghĩa là \"lịch trình chuyến đi\", không hợp nghĩa câu này.",
+        "3": "'business card' nghĩa là \"danh thiếp\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv12-07",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'chuyến bay'",
+      "hintFirstLetter": "f_____",
+      "answer": "flight",
+      "acceptVariants": ["flight"],
+      "sentenceCompleted": "My flight leaves at 7 AM.",
+      "sentenceVi": "Chuyến bay của tôi khởi hành lúc 7 giờ sáng.",
+      "explanationVi": "flight (/flaɪt/) = chuyến bay."
+    },
+    {
+      "id": "wv12-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'chi phí'",
+      "hintFirstLetter": "e______",
+      "answer": "expense",
+      "acceptVariants": ["expense"],
+      "sentenceCompleted": "Keep all receipts for your travel expenses.",
+      "sentenceVi": "Giữ lại mọi biên lai cho chi phí đi lại.",
+      "explanationVi": "expense (/ɪkˈspens/) = chi phí."
+    }
+  ],
+  "grammar": {
+    "id": "g-prepositions-of-place",
+    "title": "Giới từ nơi chốn và di chuyển: at / in / on / to",
+    "summary": "Mẹo nhớ: 'at' là một ĐIỂM, 'in' là BÊN TRONG một không gian, 'on' là trên BỀ MẶT hoặc trên tầng, còn 'to' dùng khi DI CHUYỂN đến đâu.",
+    "tenses": [
+      {
+        "name": "Ở đâu: at / in / on",
+        "formulas": {
+          "at": "at + điểm cụ thể: at the airport, at the front desk, at the office",
+          "in": "in + không gian, thành phố, quốc gia: in the lobby, in Ha Noi, in Japan",
+          "on": "on + bề mặt, tầng, phương tiện công cộng: on the desk, on the 3rd floor, on the plane"
+        },
+        "whenToUse": [
+          {
+            "situation": "Hẹn gặp",
+            "en": "Let's meet in the lobby, not at the front desk.",
+            "vi": "Mình gặp ở sảnh nhé, không phải ở quầy lễ tân."
+          },
+          {
+            "situation": "Chỉ vị trí phòng",
+            "en": "The meeting room is on the fifth floor.",
+            "vi": "Phòng họp ở tầng năm."
+          }
+        ]
+      },
+      {
+        "name": "Di chuyển: to / from / into",
+        "formulas": {
+          "pattern": "go / fly / travel + to + nơi đến   |   from + nơi đi"
+        },
+        "whenToUse": [
+          {
+            "situation": "Nói về chuyến đi",
+            "en": "I am flying from Ha Noi to Singapore tomorrow.",
+            "vi": "Ngày mai tôi bay từ Hà Nội đi Singapore."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng 'to' sau 'arrive'",
+        "explanation": "'arrive in' + thành phố/quốc gia, 'arrive at' + địa điểm cụ thể (sân bay, khách sạn, văn phòng).",
+        "wrong": "We arrived to Singapore at noon.",
+        "right": "We arrived in Singapore at noon. / We arrived at the hotel at noon."
+      },
+      {
+        "rule": "KHÔNG dùng 'to' trước 'home', 'here', 'there'",
+        "explanation": "Ba từ này đã mang sẵn nghĩa 'đến đó'.",
+        "wrong": "I want to go to home.",
+        "right": "I want to go home."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg12-01",
+        "type": "preposition_mcq",
+        "question": "The conference room is ______ the second floor.",
+        "options": ["in", "at", "on", "to"],
+        "answerIndex": 2,
+        "sentenceCompleted": "The conference room is on the second floor.",
+        "sentenceVi": "Phòng hội nghị ở tầng hai.",
+        "explanationVi": "Nói về tầng nhà luôn dùng 'on': on the second floor.",
+        "whyWrong": {
+          "0": "'in' dùng cho không gian bao quanh (in the room), không dùng với tầng.",
+          "1": "'at' dùng cho một điểm cụ thể, không dùng với tầng.",
+          "3": "'to' chỉ sự di chuyển, còn câu này nói vị trí."
+        }
+      },
+      {
+        "id": "wg12-02",
+        "type": "preposition_mcq",
+        "question": "We arrived ______ the airport at 6 AM.",
+        "options": ["at", "to", "on", "into"],
+        "answerIndex": 0,
+        "sentenceCompleted": "We arrived at the airport at 6 AM.",
+        "sentenceVi": "Chúng tôi đến sân bay lúc 6 giờ sáng.",
+        "explanationVi": "'arrive at' + địa điểm cụ thể (sân bay, khách sạn, nhà ga).",
+        "whyWrong": {
+          "1": "Lỗi rất phổ biến: 'arrive' không đi với 'to'.",
+          "2": "'on' dùng cho bề mặt hoặc phương tiện.",
+          "3": "'into' không đi với 'arrive' trong câu này."
+        }
+      },
+      {
+        "id": "wg12-03",
+        "type": "preposition_mcq",
+        "question": "My boss is flying ______ Tokyo tonight.",
+        "options": ["at", "in", "on", "to"],
+        "answerIndex": 3,
+        "sentenceCompleted": "My boss is flying to Tokyo tonight.",
+        "sentenceVi": "Tối nay sếp tôi bay đi Tokyo.",
+        "explanationVi": "'fly to + nơi đến': có sự di chuyển -> 'to'.",
+        "whyWrong": {
+          "0": "'at' chỉ vị trí, không chỉ hướng di chuyển.",
+          "1": "'in' chỉ vị trí bên trong, không chỉ hướng di chuyển.",
+          "2": "'on' không đi với tên thành phố."
+        }
+      },
+      {
+        "id": "wg12-04",
+        "type": "preposition_mcq",
+        "question": "Our partner is waiting for us ______ the hotel lobby.",
+        "options": ["on", "in", "to", "from"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Our partner is waiting for us in the hotel lobby.",
+        "sentenceVi": "Đối tác đang đợi chúng ta ở sảnh khách sạn.",
+        "explanationVi": "'the lobby' là một không gian bao quanh -> 'in the lobby'.",
+        "whyWrong": {
+          "0": "'on' dùng cho bề mặt.",
+          "2": "'to' chỉ sự di chuyển, trong khi 'waiting' là đứng yên.",
+          "3": "'from' chỉ nơi xuất phát."
+        }
+      },
+      {
+        "id": "wg12-05",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp:",
+        "options": [
+          "I arrived to Ha Noi last night.",
+          "I arrived in Ha Noi last night.",
+          "I arrived at Ha Noi city last night.",
+          "I arrived Ha Noi last night."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "I arrived in Ha Noi last night.",
+        "sentenceVi": "Tối qua tôi đã đến Hà Nội.",
+        "explanationVi": "'arrive in' + thành phố hoặc quốc gia.",
+        "whyWrong": {
+          "0": "'arrive' không đi với 'to'.",
+          "2": "Với thành phố dùng 'in', không dùng 'at'.",
+          "3": "Thiếu giới từ sau 'arrived'."
+        }
+      },
+      {
+        "id": "wg12-06",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu nói khi nhận phòng:",
+        "scrambledWords": ["under", "have", "a reservation", "I", "the name", "Tran Minh."],
+        "answerSentence": "I have a reservation under the name Tran Minh.",
+        "sentenceCompleted": "I have a reservation under the name Tran Minh.",
+        "sentenceVi": "Tôi có đặt phòng với tên Trần Minh.",
+        "explanationVi": "'a reservation under the name + tên' = đặt chỗ dưới tên ai."
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk12-01",
+        "title": "Hội thoại 1: Nhận phòng khách sạn",
+        "context": "Bạn vừa đến khách sạn trong chuyến công tác.",
+        "turns": [
+          {
+            "speaker": "Receptionist",
+            "en": "Good evening. Welcome to River Hotel. Do you have a reservation?",
+            "vi": "Chào buổi tối. Chào mừng đến River Hotel. Anh có đặt phòng trước không ạ?",
+            "pronunciationTip": "Lên giọng ở 'reser-VA-tion'."
+          },
+          {
+            "speaker": "You",
+            "en": "Yes, I have a reservation under the name Tran Minh, for two nights.",
+            "vi": "Có, tôi đặt phòng với tên Trần Minh, hai đêm.",
+            "pronunciationTip": "Đọc chậm tên riêng, sẵn sàng đánh vần."
+          },
+          {
+            "speaker": "Receptionist",
+            "en": "Thank you. May I see your passport or ID card?",
+            "vi": "Cảm ơn anh. Cho tôi xem hộ chiếu hoặc căn cước ạ.",
+            "pronunciationTip": "'ID' đọc từng chữ: /ˌaɪ ˈdiː/."
+          },
+          {
+            "speaker": "You",
+            "en": "Here you are. What time is breakfast?",
+            "vi": "Đây ạ. Mấy giờ có bữa sáng vậy?",
+            "pronunciationTip": "'Here you ARE' là câu nói khi đưa đồ."
+          },
+          {
+            "speaker": "Receptionist",
+            "en": "From 6:30 to 9:30, on the first floor. Your room is on the eighth floor.",
+            "vi": "Từ 6 giờ 30 đến 9 giờ 30, ở tầng một. Phòng anh ở tầng tám.",
+            "pronunciationTip": "Nhấn 'EIGHTH' /eɪtθ/."
+          },
+          {
+            "speaker": "You",
+            "en": "Great. Could you also book a taxi for 8 AM tomorrow?",
+            "vi": "Tuyệt. Chị đặt giúp tôi một taxi lúc 8 giờ sáng mai nhé?",
+            "pronunciationTip": "Nối âm 'book_a taxi'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Bạn đến khách sạn nhưng phòng chưa sẵn sàng. Hỏi giờ nhận phòng và nhờ giữ hành lý.",
+          "suggestedPattern": "I have a reservation under... What time can I check in? Could I leave my luggage...?"
+        }
+      },
+      {
+        "id": "spk12-02",
+        "title": "Hội thoại 2: Đón đối tác ở sân bay",
+        "context": "Bạn ra sân bay đón đối tác nước ngoài.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "Excuse me, are you Ms. Tanaka? I'm Linh from Green Tech.",
+            "vi": "Xin lỗi, chị có phải là chị Tanaka không ạ? Tôi là Linh ở Green Tech.",
+            "pronunciationTip": "Lên giọng ở 'Ta-NA-ka?'."
+          },
+          {
+            "speaker": "Ms. Tanaka",
+            "en": "Yes, I am. Nice to meet you, Linh.",
+            "vi": "Vâng, đúng rồi. Rất vui được gặp bạn, Linh.",
+            "pronunciationTip": "Nối âm 'meet_you' thành /ˈmiː.tʃuː/."
+          },
+          {
+            "speaker": "You",
+            "en": "Nice to meet you too. How was your flight?",
+            "vi": "Tôi cũng rất vui được gặp chị. Chuyến bay của chị thế nào ạ?",
+            "pronunciationTip": "Nhấn 'FLIGHT', xuống giọng."
+          },
+          {
+            "speaker": "Ms. Tanaka",
+            "en": "It was fine, thank you. A little tiring.",
+            "vi": "Ổn, cảm ơn bạn. Hơi mệt một chút.",
+            "pronunciationTip": "'TIR-ing' đọc /ˈtaɪ.rɪŋ/."
+          },
+          {
+            "speaker": "You",
+            "en": "Let me help you with your luggage. The car is waiting at the main entrance.",
+            "vi": "Để tôi giúp chị xách hành lý. Xe đang đợi ở cổng chính.",
+            "pronunciationTip": "Nhấn 'LUG-gage' và 'MAIN entrance'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Đón một đối tác: chào hỏi, hỏi về chuyến bay và giới thiệu lịch trình trong ngày.",
+          "suggestedPattern": "Welcome to... How was your flight? First, we will go to..., and then..."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "unitId": "worker-u10",
+  "track": "worker_fast_track",
+  "stage": 4,
+  "level": "B1",
+  "title": "Gọi điện & Họp online",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng gọi điện và họp trực tuyến, xử lý được lỗi đường truyền, để lại lời nhắn, và hỏi lịch sự bằng câu hỏi gián tiếp.",
+  "vocabulary": [
+    {
+      "id": "w10-hold-on",
+      "word": "hold on",
+      "ipa": "/hoʊld ɑːn/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "chờ máy, đợi một chút",
+      "collocations": ["hold on a second", "hold on, please"],
+      "exampleEn": "Hold on a second, I'll check for you.",
+      "exampleVi": "Chờ một chút, tôi kiểm tra cho bạn.",
+      "audioFile": "audio/worker/u10/hold-on.mp3"
+    },
+    {
+      "id": "w10-hang-up",
+      "word": "hang up",
+      "ipa": "/hæŋ ʌp/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "cúp máy",
+      "collocations": ["hang up the phone", "don't hang up"],
+      "exampleEn": "Please don't hang up. I'm still here.",
+      "exampleVi": "Đừng cúp máy. Tôi vẫn đây.",
+      "audioFile": "audio/worker/u10/hang-up.mp3"
+    },
+    {
+      "id": "w10-call-back",
+      "word": "call back",
+      "ipa": "/kɔːl bæk/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "gọi lại",
+      "collocations": ["call you back", "call back later"],
+      "exampleEn": "Can I call you back in ten minutes?",
+      "exampleVi": "Tôi gọi lại cho bạn sau mười phút nhé?",
+      "audioFile": "audio/worker/u10/call-back.mp3"
+    },
+    {
+      "id": "w10-leave-a-message",
+      "word": "leave a message",
+      "ipa": "/liːv ə ˈmes.ɪdʒ/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "để lại lời nhắn",
+      "collocations": ["leave a message for someone", "leave a short message"],
+      "exampleEn": "Would you like to leave a message?",
+      "exampleVi": "Anh/chị có muốn để lại lời nhắn không?",
+      "audioFile": "audio/worker/u10/leave-a-message.mp3"
+    },
+    {
+      "id": "w10-take-a-message",
+      "word": "take a message",
+      "ipa": "/teɪk ə ˈmes.ɪdʒ/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "ghi lại lời nhắn (giúp ai)",
+      "collocations": ["take a message for you", "can I take a message"],
+      "exampleEn": "He is out. Can I take a message?",
+      "exampleVi": "Anh ấy ra ngoài rồi. Tôi ghi lại lời nhắn nhé?",
+      "audioFile": "audio/worker/u10/take-a-message.mp3"
+    },
+    {
+      "id": "w10-put-through",
+      "word": "put through",
+      "ipa": "/pʊt θruː/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaningVi": "nối máy",
+      "collocations": ["put you through to", "put a call through"],
+      "exampleEn": "I'll put you through to the sales team.",
+      "exampleVi": "Tôi sẽ nối máy cho anh/chị tới nhóm kinh doanh.",
+      "audioFile": "audio/worker/u10/put-through.mp3"
+    },
+    {
+      "id": "w10-extension",
+      "word": "extension",
+      "ipa": "/ɪkˈsten.ʃən/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "số máy lẻ, số nội bộ",
+      "collocations": ["extension number", "dial extension 12"],
+      "exampleEn": "My extension is 204.",
+      "exampleVi": "Số máy lẻ của tôi là 204.",
+      "audioFile": "audio/worker/u10/extension.mp3"
+    },
+    {
+      "id": "w10-voicemail",
+      "word": "voicemail",
+      "ipa": "/ˈvɔɪs.meɪl/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "hộp thư thoại",
+      "collocations": ["check your voicemail", "leave a voicemail"],
+      "exampleEn": "I left you a voicemail this morning.",
+      "exampleVi": "Sáng nay tôi đã để lại tin nhắn thoại cho bạn.",
+      "audioFile": "audio/worker/u10/voicemail.mp3"
+    },
+    {
+      "id": "w10-speak-up",
+      "word": "speak up",
+      "ipa": "/spiːk ʌp/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "nói to lên",
+      "collocations": ["speak up a little", "could you speak up"],
+      "exampleEn": "Could you speak up, please? I can't hear you well.",
+      "exampleVi": "Anh/chị nói to lên giúp được không? Tôi nghe không rõ.",
+      "audioFile": "audio/worker/u10/speak-up.mp3"
+    },
+    {
+      "id": "w10-connection",
+      "word": "connection",
+      "ipa": "/kəˈnek.ʃən/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "đường truyền, kết nối",
+      "collocations": ["a bad connection", "lose the connection"],
+      "exampleEn": "Sorry, my connection is slow today.",
+      "exampleVi": "Xin lỗi, hôm nay đường truyền của tôi chậm.",
+      "audioFile": "audio/worker/u10/connection.mp3"
+    },
+    {
+      "id": "w10-break-up",
+      "word": "break up",
+      "ipa": "/breɪk ʌp/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaningVi": "(tiếng) bị ngắt quãng, chập chờn",
+      "collocations": ["you're breaking up", "the sound breaks up"],
+      "exampleEn": "You're breaking up. Can you say that again?",
+      "exampleVi": "Tiếng của bạn bị ngắt quãng. Bạn nói lại được không?",
+      "audioFile": "audio/worker/u10/break-up.mp3"
+    },
+    {
+      "id": "w10-mute",
+      "word": "mute",
+      "ipa": "/mjuːt/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "tắt tiếng (micro)",
+      "collocations": ["mute your microphone", "on mute"],
+      "exampleEn": "Please mute your microphone when you are not speaking.",
+      "exampleVi": "Vui lòng tắt micro khi bạn không nói.",
+      "audioFile": "audio/worker/u10/mute.mp3"
+    },
+    {
+      "id": "w10-share-your-screen",
+      "word": "share your screen",
+      "ipa": "/ʃer jʊr skriːn/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "chia sẻ màn hình",
+      "collocations": ["share your screen with us", "stop sharing your screen"],
+      "exampleEn": "Can you share your screen with us?",
+      "exampleVi": "Bạn chia sẻ màn hình cho mọi người xem được không?",
+      "audioFile": "audio/worker/u10/share-your-screen.mp3"
+    },
+    {
+      "id": "w10-microphone",
+      "word": "microphone",
+      "ipa": "/ˈmaɪ.krə.foʊn/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "micro",
+      "collocations": ["turn on your microphone", "test the microphone"],
+      "exampleEn": "My microphone isn't working.",
+      "exampleVi": "Micro của tôi không hoạt động.",
+      "audioFile": "audio/worker/u10/microphone.mp3"
+    },
+    {
+      "id": "w10-headset",
+      "word": "headset",
+      "ipa": "/ˈhed.set/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "tai nghe có micro",
+      "collocations": ["wear a headset", "a wireless headset"],
+      "exampleEn": "I use a headset for online meetings.",
+      "exampleVi": "Tôi dùng tai nghe có micro khi họp online.",
+      "audioFile": "audio/worker/u10/headset.mp3"
+    },
+    {
+      "id": "w10-log-in",
+      "word": "log in",
+      "ipa": "/lɔːɡ ɪn/",
+      "pos": "phrasal verb",
+      "level": "A2",
+      "meaningVi": "đăng nhập",
+      "collocations": ["log in to the system", "log in with your email"],
+      "exampleEn": "I can't log in to the meeting.",
+      "exampleVi": "Tôi không đăng nhập được vào cuộc họp.",
+      "audioFile": "audio/worker/u10/log-in.mp3"
+    },
+    {
+      "id": "w10-technical-issue",
+      "word": "technical issue",
+      "ipa": "/ˈtek.nɪ.kəl ˈɪʃ.uː/",
+      "pos": "noun phrase",
+      "level": "B1",
+      "meaningVi": "sự cố kỹ thuật",
+      "collocations": ["have a technical issue", "fix a technical issue"],
+      "exampleEn": "We have a small technical issue. Please wait.",
+      "exampleVi": "Chúng tôi gặp chút sự cố kỹ thuật. Vui lòng đợi.",
+      "audioFile": "audio/worker/u10/technical-issue.mp3"
+    },
+    {
+      "id": "w10-recording",
+      "word": "recording",
+      "ipa": "/rɪˈkɔːr.dɪŋ/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "bản ghi (âm, hình)",
+      "collocations": ["watch the recording", "send the recording"],
+      "exampleEn": "I will send everyone the recording after the meeting.",
+      "exampleVi": "Tôi sẽ gửi mọi người bản ghi hình sau cuộc họp.",
+      "audioFile": "audio/worker/u10/recording.mp3"
+    },
+    {
+      "id": "w10-minutes",
+      "word": "minutes",
+      "ipa": "/ˈmɪn.ɪts/",
+      "pos": "noun (plural)",
+      "level": "B2",
+      "meaningVi": "biên bản cuộc họp",
+      "collocations": ["take the minutes", "the meeting minutes"],
+      "exampleEn": "Who is taking the minutes today?",
+      "exampleVi": "Hôm nay ai ghi biên bản họp?",
+      "audioFile": "audio/worker/u10/minutes.mp3"
+    },
+    {
+      "id": "w10-wrap-up",
+      "word": "wrap up",
+      "ipa": "/ræp ʌp/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaningVi": "kết thúc, chốt lại",
+      "collocations": ["wrap up the meeting", "let's wrap up"],
+      "exampleEn": "Let's wrap up. We have five minutes left.",
+      "exampleVi": "Mình chốt lại nhé. Còn năm phút nữa thôi.",
+      "audioFile": "audio/worker/u10/wrap-up.mp3"
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"later","ipa":"/ˈleɪ.tər/","partOfSpeech":"adv","meaningVi":"sau, sau đó","section":"vocabulary","exampleEn":"call back later"},
+    {"word":"dial","ipa":"/ˈdaɪ.əl/","partOfSpeech":"v","meaningVi":"quay số, bấm số","pastForm":"dialed","section":"vocabulary","exampleEn":"dial extension 12"},
+    {"word":"slow","ipa":"/sloʊ/","partOfSpeech":"adj","meaningVi":"chậm","section":"vocabulary","exampleEn":"Sorry, my connection is slow today.","exampleVi":"Xin lỗi, hôm nay đường truyền của tôi chậm."},
+    {"word":"bad","ipa":"/bæd/","partOfSpeech":"adj","meaningVi":"tệ, kém","section":"vocabulary","exampleEn":"Sorry about that. My connection is bad. Can you hear me now?","exampleVi":"Xin lỗi mọi người. Mạng tôi kém quá. Giờ nghe được chưa ạ?"},
+    {"word":"break","ipa":"/breɪk/","partOfSpeech":"v","meaningVi":"làm vỡ, làm hỏng","pastForm":"broke","section":"vocabulary","exampleEn":"You're breaking up. Can you say that again?","exampleVi":"Tiếng của bạn bị ngắt quãng. Bạn nói lại được không?"},
+    {"word":"sound","ipa":"/saʊnd/","partOfSpeech":"v/n","meaningVi":"nghe có vẻ; âm thanh","pastForm":"sounded","section":"vocabulary","exampleEn":"the sound breaks up"},
+    {"word":"screen","ipa":"/skriːn/","partOfSpeech":"n","meaningVi":"màn hình","section":"vocabulary","exampleEn":"Can you share your screen with us?","exampleVi":"Bạn chia sẻ màn hình cho mọi người xem được không?"},
+    {"word":"stop","ipa":"/stɑːp/","partOfSpeech":"v","meaningVi":"dừng lại","pastForm":"stopped","section":"vocabulary","exampleEn":"stop sharing your screen"},
+    {"word":"use","ipa":"/juːz/","partOfSpeech":"v","meaningVi":"dùng, sử dụng","pastForm":"used","section":"vocabulary","exampleEn":"I use a headset for online meetings.","exampleVi":"Tôi dùng tai nghe có micro khi họp online."},
+    {"word":"wear","ipa":"/wer/","partOfSpeech":"v","meaningVi":"mặc, đeo","pastForm":"wore","section":"vocabulary","exampleEn":"wear a headset"},
+    {"word":"wireless","ipa":"/ˈwaɪr.ləs/","partOfSpeech":"adj","meaningVi":"không dây","section":"vocabulary","exampleEn":"a wireless headset"},
+    {"word":"watch","ipa":"/wɑːtʃ/","partOfSpeech":"v","meaningVi":"xem","pastForm":"watched","section":"vocabulary","exampleEn":"watch the recording"},
+    {"word":"noise","ipa":"/nɔɪz/","partOfSpeech":"n","meaningVi":"tiếng ồn","section":"vocabulary","exampleEn":"There is a lot of noise behind you. Could you ______ your microphone, please?","exampleVi":"Phía sau bạn ồn quá. Bạn tắt micro giúp được không?"},
+    {"word":"wonder","ipa":"/ˈwʌn.dər/","partOfSpeech":"v","meaningVi":"tự hỏi (I was wondering if = không biết liệu)","pastForm":"wondered","section":"grammar","exampleEn":"I was wondering if you could call me back.","exampleVi":"Không biết anh/chị có thể gọi lại cho tôi không ạ."},
+    {"word":"travel","ipa":"/ˈtræv.əl/","partOfSpeech":"n/v","meaningVi":"việc đi lại; đi du lịch","pastForm":"traveled","section":"speaking","exampleEn":"Good morning. This is Hoa from Sun Travel. Could I speak to Mr. Brown, please?","exampleVi":"Chào chị. Tôi là Hoa ở Sun Travel. Tôi nói chuyện với ông Brown được không ạ?"},
+    {"word":"afraid","ipa":"/əˈfreɪd/","partOfSpeech":"adj","meaningVi":"e rằng (I'm afraid); sợ","section":"speaking","exampleEn":"I'm afraid he is in a meeting. Would you like to leave a message?","exampleVi":"Tôi e là ông ấy đang họp. Chị có muốn để lại lời nhắn không?"},
+    {"word":"ahead","ipa":"/əˈhed/","partOfSpeech":"adv","meaningVi":"phía trước (go ahead = cứ tiếp tục)","section":"speaking","exampleEn":"Yes, we can. Please go ahead.","exampleVi":"Thấy rồi. Mời bạn tiếp tục."}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv10-01",
+      "type": "matching",
+      "instruction": "Ghép cụm từ khi gọi điện với nghĩa:",
+      "pairs": [
+        { "left": "hold on", "right": "chờ máy, đợi một chút", "meaningVi": "hold on a second", "exampleEn": "Hold on a second, I'll check for you." },
+        { "left": "hang up", "right": "cúp máy", "meaningVi": "hang up the phone", "exampleEn": "Please don't hang up. I'm still here." },
+        { "left": "call back", "right": "gọi lại", "meaningVi": "call you back", "exampleEn": "Can I call you back in ten minutes?" },
+        { "left": "put through", "right": "nối máy", "meaningVi": "put you through to", "exampleEn": "I'll put you through to the sales team." },
+        { "left": "leave a message", "right": "để lại lời nhắn", "meaningVi": "leave a message for someone", "exampleEn": "Would you like to leave a message?" },
+        { "left": "extension", "right": "số máy lẻ, số nội bộ", "meaningVi": "extension number", "exampleEn": "My extension is 204." }
+      ]
+    },
+    {
+      "id": "wv10-02",
+      "type": "matching",
+      "instruction": "Ghép từ khi họp online với nghĩa:",
+      "pairs": [
+        { "left": "mute", "right": "tắt tiếng (micro)", "meaningVi": "mute your microphone", "exampleEn": "Please mute your microphone when you are not speaking." },
+        { "left": "share your screen", "right": "chia sẻ màn hình", "meaningVi": "share your screen with us", "exampleEn": "Can you share your screen with us?" },
+        { "left": "connection", "right": "đường truyền, kết nối", "meaningVi": "a bad connection", "exampleEn": "Sorry, my connection is slow today." },
+        { "left": "recording", "right": "bản ghi (âm, hình)", "meaningVi": "watch the recording", "exampleEn": "I will send everyone the recording after the meeting." },
+        { "left": "minutes", "right": "biên bản cuộc họp", "meaningVi": "take the minutes", "exampleEn": "Who is taking the minutes today?" },
+        { "left": "wrap up", "right": "kết thúc, chốt lại", "meaningVi": "wrap up the meeting", "exampleEn": "Let's wrap up. We have five minutes left." }
+      ]
+    },
+    {
+      "id": "wv10-03",
+      "type": "context_fill",
+      "question": "There is a lot of noise behind you. Could you ______ your microphone, please?",
+      "options": ["hang up", "mute", "wrap up", "break up"],
+      "answerIndex": 1,
+      "sentenceCompleted": "There is a lot of noise behind you. Could you mute your microphone, please?",
+      "sentenceVi": "Phía sau bạn ồn quá. Bạn tắt micro giúp được không?",
+      "explanationVi": "'mute your microphone' = tắt tiếng micro. Còn 'hang up' là cúp máy hẳn.",
+      "whyWrong": {
+        "0": "'hang up' nghĩa là \"cúp máy\", không hợp nghĩa câu này.",
+        "2": "'wrap up' nghĩa là \"kết thúc, chốt lại\", không hợp nghĩa câu này.",
+        "3": "'break up' nghĩa là \"(tiếng) bị ngắt quãng, chập chờn\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv10-04",
+      "type": "context_fill",
+      "question": "I can't hear you well. Could you ______ a little?",
+      "options": ["speak up", "log in", "hang up", "call back"],
+      "answerIndex": 0,
+      "sentenceCompleted": "I can't hear you well. Could you speak up a little?",
+      "sentenceVi": "Tôi nghe không rõ. Bạn nói to lên một chút được không?",
+      "explanationVi": "'speak up' = nói to hơn. Lịch sự hơn nhiều so với 'Speak louder!'.",
+      "whyWrong": {
+        "1": "'log in' nghĩa là \"đăng nhập\", không hợp nghĩa câu này.",
+        "2": "'hang up' nghĩa là \"cúp máy\", không hợp nghĩa câu này.",
+        "3": "'call back' nghĩa là \"gọi lại\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv10-05",
+      "type": "context_fill",
+      "question": "She's in a meeting right now. Would you like to ______?",
+      "options": ["take a message", "leave a message", "put through", "share your screen"],
+      "answerIndex": 1,
+      "sentenceCompleted": "She's in a meeting right now. Would you like to leave a message?",
+      "sentenceVi": "Chị ấy đang họp. Anh/chị có muốn để lại lời nhắn không?",
+      "explanationVi": "Người GỌI thì 'leave a message' (để lại), người NGHE máy thì 'take a message' (ghi lại).",
+      "whyWrong": {
+        "0": "'take a message' nghĩa là \"ghi lại lời nhắn (giúp ai)\", không hợp nghĩa câu này.",
+        "2": "'put through' nghĩa là \"nối máy\", không hợp nghĩa câu này.",
+        "3": "'share your screen' nghĩa là \"chia sẻ màn hình\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv10-06",
+      "type": "context_fill",
+      "question": "Sorry, I missed the meeting. Can you send me the ______?",
+      "options": ["headset", "recording", "extension", "connection"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Sorry, I missed the meeting. Can you send me the recording?",
+      "sentenceVi": "Xin lỗi, tôi lỡ cuộc họp. Bạn gửi tôi bản ghi được không?",
+      "explanationVi": "'the recording' = bản ghi hình hoặc ghi âm cuộc họp để xem lại.",
+      "whyWrong": {
+        "0": "'headset' nghĩa là \"tai nghe có micro\", không hợp nghĩa câu này.",
+        "2": "'extension' nghĩa là \"số máy lẻ, số nội bộ\", không hợp nghĩa câu này.",
+        "3": "'connection' nghĩa là \"đường truyền, kết nối\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv10-07",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'đường truyền, kết nối'",
+      "hintFirstLetter": "c_________",
+      "answer": "connection",
+      "acceptVariants": ["connection"],
+      "sentenceCompleted": "Sorry, my connection is slow today.",
+      "sentenceVi": "Xin lỗi, hôm nay đường truyền của tôi chậm.",
+      "explanationVi": "connection (/kəˈnek.ʃən/) = đường truyền, kết nối."
+    },
+    {
+      "id": "wv10-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'đăng nhập'",
+      "hintFirstLetter": "l__ i_",
+      "answer": "log in",
+      "acceptVariants": ["log in"],
+      "sentenceCompleted": "I can't log in to the meeting.",
+      "sentenceVi": "Tôi không đăng nhập được vào cuộc họp.",
+      "explanationVi": "log in (/lɔːɡ ɪn/) = đăng nhập."
+    }
+  ],
+  "grammar": {
+    "id": "g-indirect-questions",
+    "title": "Câu hỏi gián tiếp: hỏi mà nghe lịch sự",
+    "summary": "Khi nói với khách hoặc cấp trên, hỏi thẳng 'Where is he?' nghe hơi cộc. Thêm 'Could you tell me...' ở đầu và đưa câu về trật tự câu kể (chủ ngữ trước, động từ sau).",
+    "tenses": [
+      {
+        "name": "Có từ để hỏi (what, where, when, how...)",
+        "formulas": {
+          "pattern": "Could you tell me / Do you know + từ để hỏi + S + V?"
+        },
+        "whenToUse": [
+          {
+            "situation": "Hỏi thông tin qua điện thoại",
+            "en": "Could you tell me when Mr. Brown is available?",
+            "vi": "Anh/chị cho tôi biết khi nào ông Brown rảnh được không?"
+          },
+          {
+            "situation": "Hỏi đường hoặc cách làm",
+            "en": "Do you know how I can join the meeting?",
+            "vi": "Bạn có biết làm sao để tôi vào cuộc họp không?"
+          }
+        ]
+      },
+      {
+        "name": "Câu hỏi Yes/No: dùng if / whether",
+        "formulas": {
+          "pattern": "Do you know / I was wondering + if + S + V"
+        },
+        "whenToUse": [
+          {
+            "situation": "Hỏi xem điều gì có đúng không",
+            "en": "Do you know if she is in the office today?",
+            "vi": "Bạn có biết hôm nay chị ấy có ở văn phòng không?"
+          },
+          {
+            "situation": "Nhờ vả rất lịch sự",
+            "en": "I was wondering if you could call me back.",
+            "vi": "Không biết anh/chị có thể gọi lại cho tôi không ạ."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG đảo ngữ và KHÔNG dùng do/does/did ở vế sau",
+        "explanation": "Phần mở đầu 'Could you tell me' đã là câu hỏi rồi, nên vế sau giữ trật tự câu kể.",
+        "wrong": "Could you tell me where is the meeting room? / Do you know what time does it start?",
+        "right": "Could you tell me where the meeting room is? / Do you know what time it starts?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg10-01",
+        "type": "multiple_choice",
+        "question": "Could you tell me where ______?",
+        "options": ["is the meeting room", "the meeting room is", "does the meeting room", "the meeting room"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Could you tell me where the meeting room is?",
+        "sentenceVi": "Anh/chị cho tôi biết phòng họp ở đâu được không?",
+        "explanationVi": "Vế sau của câu hỏi gián tiếp theo trật tự câu kể: S + V -> 'the meeting room is'.",
+        "whyWrong": {
+          "0": "Đảo ngữ 'is the meeting room' chỉ dùng trong câu hỏi trực tiếp.",
+          "2": "Không dùng trợ động từ 'does' trong vế sau.",
+          "3": "Thiếu động từ 'is'."
+        }
+      },
+      {
+        "id": "wg10-02",
+        "type": "multiple_choice",
+        "question": "Do you know ______ Ms. Lan is in the office today?",
+        "options": ["that", "what", "if", "does"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Do you know if Ms. Lan is in the office today?",
+        "sentenceVi": "Bạn có biết hôm nay chị Lan có ở văn phòng không?",
+        "explanationVi": "Câu hỏi có/không chuyển sang gián tiếp thì dùng 'if' (hoặc 'whether').",
+        "whyWrong": {
+          "0": "'that' dùng cho câu khẳng định, không diễn tả ý 'có hay không'.",
+          "1": "'what' cần thiếu một thành phần trong câu, ở đây câu đã đủ ý.",
+          "3": "Không dùng trợ động từ để nối hai vế."
+        }
+      },
+      {
+        "id": "wg10-03",
+        "type": "multiple_choice",
+        "question": "Do you know what time the call ______?",
+        "options": ["does start", "start", "starts", "starting"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Do you know what time the call starts?",
+        "sentenceVi": "Bạn có biết cuộc gọi bắt đầu lúc mấy giờ không?",
+        "explanationVi": "Bỏ trợ động từ 'does' thì động từ chia theo chủ ngữ số ít: 'the call starts'.",
+        "whyWrong": {
+          "0": "Không giữ 'does' trong vế sau của câu hỏi gián tiếp.",
+          "1": "Chủ ngữ 'the call' số ít nên động từ cần thêm 's'.",
+          "3": "'starting' thiếu 'to be' nên không làm động từ chính."
+        }
+      },
+      {
+        "id": "wg10-04",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp:",
+        "options": [
+          "Could you tell me how much does it cost?",
+          "Could you tell me how much it costs?",
+          "Could you tell me how much is it cost?",
+          "Could you tell me it costs how much?"
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "Could you tell me how much it costs?",
+        "sentenceVi": "Anh/chị cho tôi biết giá bao nhiêu được không?",
+        "explanationVi": "Từ để hỏi 'how much' + S 'it' + V 'costs'.",
+        "whyWrong": {
+          "0": "Thừa trợ động từ 'does'.",
+          "2": "Thừa 'is' và sai trật tự.",
+          "3": "Từ để hỏi phải đứng đầu vế sau."
+        }
+      },
+      {
+        "id": "wg10-05",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu nhờ vả lịch sự:",
+        "scrambledWords": ["could", "I", "call me", "was wondering", "you", "if", "back."],
+        "answerSentence": "I was wondering if you could call me back.",
+        "sentenceCompleted": "I was wondering if you could call me back.",
+        "sentenceVi": "Không biết anh/chị có thể gọi lại cho tôi không ạ.",
+        "explanationVi": "'I was wondering if you could + V' là cách nhờ rất lịch sự. Dùng quá khứ để nghe nhẹ nhàng hơn, không phải nói về quá khứ."
+      },
+      {
+        "id": "wg10-06",
+        "type": "multiple_choice",
+        "question": "Can you tell me who ______ the minutes today?",
+        "options": ["is taking", "does take", "take", "taking"],
+        "answerIndex": 0,
+        "sentenceCompleted": "Can you tell me who is taking the minutes today?",
+        "sentenceVi": "Bạn cho tôi biết hôm nay ai ghi biên bản họp được không?",
+        "explanationVi": "'who' là chủ ngữ của vế sau, đi thẳng với động từ đã chia: 'who is taking'.",
+        "whyWrong": {
+          "1": "Không dùng trợ động từ 'does' khi 'who' là chủ ngữ.",
+          "2": "'who' được coi là số ít, không đi với 'take'.",
+          "3": "Thiếu 'is' trước V-ing."
+        }
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk10-01",
+        "title": "Hội thoại 1: Gọi điện và để lại lời nhắn",
+        "context": "Bạn gọi cho đối tác nhưng người cần gặp đang họp.",
+        "turns": [
+          {
+            "speaker": "Receptionist",
+            "en": "Good morning, ABC Company. How can I help you?",
+            "vi": "Chào buổi sáng, công ty ABC xin nghe. Tôi có thể giúp gì ạ?",
+            "pronunciationTip": "Nói liền 'How can I HELP you'."
+          },
+          {
+            "speaker": "You",
+            "en": "Good morning. This is Hoa from Sun Travel. Could I speak to Mr. Brown, please?",
+            "vi": "Chào chị. Tôi là Hoa ở Sun Travel. Tôi nói chuyện với ông Brown được không ạ?",
+            "pronunciationTip": "Qua điện thoại nói 'This is Hoa', không nói 'I am Hoa'."
+          },
+          {
+            "speaker": "Receptionist",
+            "en": "I'm afraid he is in a meeting. Would you like to leave a message?",
+            "vi": "Tôi e là ông ấy đang họp. Chị có muốn để lại lời nhắn không?",
+            "pronunciationTip": "'I'm a-FRAID' đọc nhẹ, xuống giọng."
+          },
+          {
+            "speaker": "You",
+            "en": "Yes, please. Could you ask him to call me back this afternoon?",
+            "vi": "Vâng ạ. Chị nhắn ông ấy gọi lại cho tôi chiều nay được không?",
+            "pronunciationTip": "Nối âm 'ask_him' và 'call me BACK'."
+          },
+          {
+            "speaker": "Receptionist",
+            "en": "Of course. Could you tell me what your number is?",
+            "vi": "Dĩ nhiên rồi. Chị cho tôi xin số điện thoại nhé?",
+            "pronunciationTip": "Vế sau theo trật tự câu kể: 'what your number IS'."
+          },
+          {
+            "speaker": "You",
+            "en": "It's 0901 234 567. Thank you very much.",
+            "vi": "Số tôi là 0901 234 567. Cảm ơn chị rất nhiều.",
+            "pronunciationTip": "Đọc từng số, ngắt theo nhóm; số 0 đọc là 'oh' hoặc 'zero'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Gọi đến một công ty, người cần gặp đi vắng. Giới thiệu bản thân, để lại lời nhắn và số điện thoại.",
+          "suggestedPattern": "This is... from... Could I speak to...? Could you ask him/her to...?"
+        }
+      },
+      {
+        "id": "spk10-02",
+        "title": "Hội thoại 2: Lỗi đường truyền khi họp online",
+        "context": "Bạn đang trình bày thì mọi người không nghe rõ.",
+        "turns": [
+          {
+            "speaker": "Tom",
+            "en": "Sorry, you're breaking up. We can't hear you well.",
+            "vi": "Xin lỗi, tiếng bạn bị ngắt quãng. Bọn tôi nghe không rõ.",
+            "pronunciationTip": "Nhấn 'BREAK-ing UP'."
+          },
+          {
+            "speaker": "You",
+            "en": "Sorry about that. My connection is bad. Can you hear me now?",
+            "vi": "Xin lỗi mọi người. Mạng tôi kém quá. Giờ nghe được chưa ạ?",
+            "pronunciationTip": "Nhấn 'NOW' và lên giọng."
+          },
+          {
+            "speaker": "Tom",
+            "en": "Yes, that's better. Could you share your screen?",
+            "vi": "Được rồi, tốt hơn rồi. Bạn chia sẻ màn hình được không?",
+            "pronunciationTip": "Nối âm 'share your SCREEN'."
+          },
+          {
+            "speaker": "You",
+            "en": "Sure. Do you know if everyone can see it?",
+            "vi": "Được ạ. Anh có biết mọi người đã thấy chưa ạ?",
+            "pronunciationTip": "Đọc 'if everyone' nối liền."
+          },
+          {
+            "speaker": "Tom",
+            "en": "Yes, we can. Please go ahead.",
+            "vi": "Thấy rồi. Mời bạn tiếp tục.",
+            "pronunciationTip": "'go a-HEAD' nhấn âm cuối."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Bạn vào họp muộn vì sự cố kỹ thuật. Xin lỗi, nói lý do và hỏi mọi người đang bàn đến đâu.",
+          "suggestedPattern": "Sorry I'm late. I had a technical issue. Could you tell me what...?"
+        }
+      }
+    ]
+  }
+}

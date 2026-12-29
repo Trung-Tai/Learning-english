@@ -4,8 +4,8 @@
   "stage": 1,
   "level": "A1",
   "title": "Giờ giấc, Lịch họp & Đặt hẹn",
-  "estimatedMinutes": 20,
-  "learningGoal": "Nắm 12 từ vựng về thời gian và lịch họp, dùng đúng giới từ at/on/in và câu hỏi Wh-, thực hành 2 hội thoại đặt lịch & dời hẹn.",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng về thời gian và lịch họp, dùng đúng giới từ at/on/in và câu hỏi Wh-, thực hành 2 hội thoại đặt lịch & dời hẹn.",
   "vocabulary": [
     {
       "id": "w-appointment",
@@ -150,7 +150,137 @@
       "exampleEn": "Sorry, I am running 5 minutes late.",
       "exampleVi": "Xin lỗi, tôi đang bị trễ mất 5 phút.",
       "audioFile": "audio/worker/u02/late.mp3"
+    },
+    {
+      "id": "w-attend",
+      "word": "attend",
+      "ipa": "/əˈtend/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "tham dự",
+      "collocations": ["attend a meeting", "attend a workshop"],
+      "exampleEn": "Ten people will attend the meeting.",
+      "exampleVi": "Mười người sẽ tham dự cuộc họp.",
+      "audioFile": "audio/worker/u02/attend.mp3"
+    },
+    {
+      "id": "w-join",
+      "word": "join",
+      "ipa": "/dʒɔɪn/",
+      "pos": "verb",
+      "level": "A1",
+      "meaningVi": "tham gia, vào (cuộc họp, nhóm)",
+      "collocations": ["join the meeting", "join the team"],
+      "exampleEn": "You can join the meeting from home.",
+      "exampleVi": "Bạn có thể vào họp từ nhà.",
+      "audioFile": "audio/worker/u02/join.mp3"
+    },
+    {
+      "id": "w-time-slot",
+      "word": "time slot",
+      "ipa": "/taɪm slɑːt/",
+      "pos": "noun phrase",
+      "level": "B1",
+      "meaningVi": "khung giờ",
+      "collocations": ["book a time slot", "an available time slot"],
+      "exampleEn": "The 3 PM time slot is still open.",
+      "exampleVi": "Khung 3 giờ chiều vẫn còn trống.",
+      "audioFile": "audio/worker/u02/time-slot.mp3"
+    },
+    {
+      "id": "w-agenda",
+      "word": "agenda",
+      "ipa": "/əˈdʒen.də/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "chương trình họp, nội dung họp",
+      "collocations": ["the meeting agenda", "on the agenda"],
+      "exampleEn": "I will send the agenda before the meeting.",
+      "exampleVi": "Tôi sẽ gửi nội dung họp trước buổi họp.",
+      "audioFile": "audio/worker/u02/agenda.mp3"
+    },
+    {
+      "id": "w-in-advance",
+      "word": "in advance",
+      "ipa": "/ɪn ədˈvæns/",
+      "pos": "phrase",
+      "level": "B1",
+      "meaningVi": "trước (một khoảng thời gian)",
+      "collocations": ["book in advance", "two days in advance"],
+      "exampleEn": "Please book the room two days in advance.",
+      "exampleVi": "Vui lòng đặt phòng trước hai ngày.",
+      "audioFile": "audio/worker/u02/in-advance.mp3"
+    },
+    {
+      "id": "w-conference-room",
+      "word": "conference room",
+      "ipa": "/ˈkɑːn.fər.əns ruːm/",
+      "pos": "noun phrase",
+      "level": "A2",
+      "meaningVi": "phòng họp",
+      "collocations": ["book the conference room", "the main conference room"],
+      "exampleEn": "The conference room is on the second floor.",
+      "exampleVi": "Phòng họp ở tầng hai.",
+      "audioFile": "audio/worker/u02/conference-room.mp3"
+    },
+    {
+      "id": "w-run-late",
+      "word": "run late",
+      "ipa": "/rʌn leɪt/",
+      "pos": "verb phrase",
+      "level": "B1",
+      "meaningVi": "bị trễ (so với lịch)",
+      "collocations": ["be running late", "run ten minutes late"],
+      "exampleEn": "Sorry, I am running late because of traffic.",
+      "exampleVi": "Xin lỗi, tôi đang bị trễ vì kẹt xe.",
+      "audioFile": "audio/worker/u02/run-late.mp3"
+    },
+    {
+      "id": "w-as-soon-as-possible",
+      "word": "as soon as possible",
+      "ipa": "/əz suːn əz ˈpɑː.sə.bəl/",
+      "pos": "phrase",
+      "level": "A2",
+      "meaningVi": "càng sớm càng tốt (viết tắt: ASAP)",
+      "collocations": ["reply as soon as possible", "finish as soon as possible"],
+      "exampleEn": "Please call me back as soon as possible.",
+      "exampleVi": "Vui lòng gọi lại cho tôi càng sớm càng tốt.",
+      "audioFile": "audio/worker/u02/as-soon-as-possible.mp3"
     }
+  ],
+  "supportVocabulary": [
+    {"word":"make","ipa":"/meɪk/","partOfSpeech":"v","meaningVi":"làm, tạo ra","pastForm":"made","section":"vocabulary","exampleEn":"make an appointment"},
+    {"word":"soon","ipa":"/suːn/","partOfSpeech":"adv","meaningVi":"sớm, chẳng bao lâu","section":"vocabulary","exampleEn":"I will send you a calendar invite soon.","exampleVi":"Tôi sẽ gửi cho bạn thư mời họp trên lịch sớm nhé."},
+    {"word":"someone","ipa":"/ˈsʌm.wʌn/","partOfSpeech":"pron","meaningVi":"ai đó","section":"vocabulary","exampleEn":"invite someone to"},
+    {"word":"online","ipa":"/ˌɑːnˈlaɪn/","partOfSpeech":"adj/adv","meaningVi":"trực tuyến, trên mạng","section":"vocabulary","exampleEn":"Please join the online call on time.","exampleVi":"Vui lòng tham gia cuộc gọi trực tuyến đúng giờ."},
+    {"word":"arrive","ipa":"/əˈraɪv/","partOfSpeech":"v","meaningVi":"đến nơi","pastForm":"arrived","section":"vocabulary","exampleEn":"arrive on time"},
+    {"word":"start","ipa":"/stɑːrt/","partOfSpeech":"v/n","meaningVi":"bắt đầu; sự bắt đầu","pastForm":"started","section":"vocabulary","exampleEn":"Let's start the meeting 10 minutes early.","exampleVi":"Hãy bắt đầu cuộc họp sớm hơn 10 phút nhé."},
+    {"word":"training","ipa":"/ˈtreɪ.nɪŋ/","partOfSpeech":"n","meaningVi":"việc đào tạo","section":"vocabulary","exampleEn":"We have to postpone the training until Monday.","exampleVi":"Chúng tôi phải hoãn buổi đào tạo sang thứ Hai."},
+    {"word":"until","ipa":"/ənˈtɪl/","partOfSpeech":"prep","meaningVi":"cho đến khi","section":"vocabulary","exampleEn":"We have to postpone the training until Monday.","exampleVi":"Chúng tôi phải hoãn buổi đào tạo sang thứ Hai."},
+    {"word":"book","ipa":"/bʊk/","partOfSpeech":"v/n","meaningVi":"đặt chỗ trước; quyển sách","pastForm":"booked","section":"vocabulary","exampleEn":"Please book the room two days in advance.","exampleVi":"Vui lòng đặt phòng trước hai ngày."},
+    {"word":"run","ipa":"/rʌn/","partOfSpeech":"v","meaningVi":"chạy; vận hành","pastForm":"ran","section":"vocabulary","exampleEn":"Sorry, I am running 5 minutes late.","exampleVi":"Xin lỗi, tôi đang bị trễ mất 5 phút."},
+    {"word":"workshop","ipa":"/ˈwɜːrk.ʃɑːp/","partOfSpeech":"n","meaningVi":"hội thảo thực hành","section":"vocabulary","exampleEn":"attend a workshop"},
+    {"word":"home","ipa":"/hoʊm/","partOfSpeech":"n/adv","meaningVi":"nhà; về nhà","section":"vocabulary","exampleEn":"You can join the meeting from home.","exampleVi":"Bạn có thể vào họp từ nhà."},
+    {"word":"room","ipa":"/ruːm/","partOfSpeech":"n","meaningVi":"phòng","section":"vocabulary","exampleEn":"Please book the room two days in advance.","exampleVi":"Vui lòng đặt phòng trước hai ngày."},
+    {"word":"floor","ipa":"/flɔːr/","partOfSpeech":"n","meaningVi":"tầng; sàn nhà","section":"vocabulary","exampleEn":"The conference room is on the second floor.","exampleVi":"Phòng họp ở tầng hai."},
+    {"word":"traffic","ipa":"/ˈtræf.ɪk/","partOfSpeech":"n","meaningVi":"giao thông, xe cộ","section":"vocabulary","exampleEn":"Sorry, I am running late because of traffic.","exampleVi":"Xin lỗi, tôi đang bị trễ vì kẹt xe."},
+    {"word":"back","ipa":"/bæk/","partOfSpeech":"adv","meaningVi":"trở lại; (gọi, gửi) lại","section":"vocabulary","exampleEn":"Please call me back as soon as possible.","exampleVi":"Vui lòng gọi lại cho tôi càng sớm càng tốt."},
+    {"word":"possible","ipa":"/ˈpɑː.sə.bəl/","partOfSpeech":"adj","meaningVi":"có thể (làm được, xảy ra)","section":"vocabulary","exampleEn":"Please call me back as soon as possible.","exampleVi":"Vui lòng gọi lại cho tôi càng sớm càng tốt."},
+    {"word":"urgent","ipa":"/ˈɜːr.dʒənt/","partOfSpeech":"adj","meaningVi":"khẩn cấp","section":"vocabulary","exampleEn":"Sorry, something urgent came up. Can we reschedule our meeting to 3 PM?","exampleVi":"Xin lỗi, mình có việc gấp phát sinh. Chúng ta dời cuộc họp sang 3 giờ chiều được không?"},
+    {"word":"come","ipa":"/kʌm/","partOfSpeech":"v","meaningVi":"đến","pastForm":"came","section":"vocabulary","exampleEn":"Sorry, something urgent came up. Can we reschedule our meeting to 3 PM?","exampleVi":"Xin lỗi, mình có việc gấp phát sinh. Chúng ta dời cuộc họp sang 3 giờ chiều được không?"},
+    {"word":"look","ipa":"/lʊk/","partOfSpeech":"v","meaningVi":"nhìn, xem; trông có vẻ","pastForm":"looked","section":"vocabulary","exampleEn":"Let's look at the ______ to see what we need to discuss today.","exampleVi":"Mình xem nội dung họp để biết hôm nay cần bàn gì nhé."},
+    {"word":"see","ipa":"/siː/","partOfSpeech":"v","meaningVi":"thấy, nhìn; gặp","pastForm":"saw","section":"vocabulary","exampleEn":"Let's look at the ______ to see what we need to discuss today.","exampleVi":"Mình xem nội dung họp để biết hôm nay cần bàn gì nhé."},
+    {"word":"discuss","ipa":"/dɪˈskʌs/","partOfSpeech":"v","meaningVi":"thảo luận","pastForm":"discussed","section":"vocabulary","exampleEn":"Let's look at the ______ to see what we need to discuss today.","exampleVi":"Mình xem nội dung họp để biết hôm nay cần bàn gì nhé."},
+    {"word":"review","ipa":"/rɪˈvjuː/","partOfSpeech":"n/v","meaningVi":"buổi đánh giá; xem lại","pastForm":"reviewed","section":"grammar","exampleEn":"Our weekly review starts ______ 9:00 AM sharp.","exampleVi":"Buổi tổng kết hàng tuần của chúng ta bắt đầu lúc 9 giờ sáng đúng."},
+    {"word":"sharp","ipa":"/ʃɑːrp/","partOfSpeech":"adv","meaningVi":"đúng giờ (at 9 sharp = đúng 9 giờ)","section":"grammar","exampleEn":"Our weekly review starts ______ 9:00 AM sharp.","exampleVi":"Buổi tổng kết hàng tuần của chúng ta bắt đầu lúc 9 giờ sáng đúng."},
+    {"word":"move","ipa":"/muːv/","partOfSpeech":"v","meaningVi":"dời, chuyển","pastForm":"moved","section":"grammar","exampleEn":"Can we move the client call to ______?","exampleVi":"Chúng ta có thể dời cuộc gọi khách hàng sang thứ Năm được không?"},
+    {"word":"budget","ipa":"/ˈbʌdʒ.ɪt/","partOfSpeech":"n","meaningVi":"ngân sách","section":"grammar","exampleEn":"Let's meet ______ Wednesday morning to check the budget.","exampleVi":"Hãy gặp nhau vào sáng thứ Tư để kiểm tra ngân sách nhé."},
+    {"word":"free","ipa":"/friː/","partOfSpeech":"adj","meaningVi":"rảnh; miễn phí","section":"grammar","exampleEn":"Let me check my calendar. I am free at 10 AM.","exampleVi":"Để anh xem lịch đã. Anh rảnh lúc 10 giờ sáng."},
+    {"word":"since","ipa":"/sɪns/","partOfSpeech":"conj/prep","meaningVi":"kể từ khi; vì","section":"grammar","exampleEn":"I have worked here since May.","exampleVi":"Tôi đã làm việc ở đây từ tháng Năm."},
+    {"word":"take","ipa":"/teɪk/","partOfSpeech":"v","meaningVi":"lấy, nhận; mất (thời gian)","pastForm":"took","section":"grammar","exampleEn":"Please take a seat.","exampleVi":"Mời ngồi."},
+    {"word":"place","ipa":"/pleɪs/","partOfSpeech":"n","meaningVi":"nơi, địa điểm (take place = diễn ra)","section":"grammar","exampleEn":"This is a good place to work.","exampleVi":"Đây là một nơi làm việc tốt."},
+    {"word":"problem","ipa":"/ˈprɑː.bləm/","partOfSpeech":"n","meaningVi":"vấn đề, rắc rối","section":"speaking","exampleEn":"No problem. Let's meet at 3 PM in Room B.","exampleVi":"Không sao đâu. Gặp nhau lúc 3 giờ chiều ở phòng B nhé."},
+    {"word":"thank","ipa":"/θæŋk/","partOfSpeech":"v","meaningVi":"cảm ơn","pastForm":"thanked","section":"speaking","exampleEn":"Thank you. I will update the calendar invite right now.","exampleVi":"Cảm ơn bạn. Mình sẽ cập nhật lời mời trên lịch ngay bây giờ."}
   ],
   "vocabularyExercises": [
     {
@@ -231,6 +361,70 @@
       "sentenceCompleted": "Are you available tomorrow morning?",
       "sentenceVi": "Sáng mai bạn có rảnh không?",
       "explanationVi": "available (/əˈveɪ.lə.bəl/) = rảnh, sẵn sàng. Nghe chuyên nghiệp hơn 'free' khi hẹn lịch công việc."
+    },
+    {
+      "id": "wv2-07",
+      "type": "matching",
+      "instruction": "Ghép từ về lịch họp với nghĩa:",
+      "pairs": [
+        { "left": "attend", "right": "tham dự", "meaningVi": "attend a meeting", "exampleEn": "Ten people will attend the meeting." },
+        { "left": "time slot", "right": "khung giờ", "meaningVi": "book a time slot", "exampleEn": "The 3 PM time slot is still open." },
+        { "left": "agenda", "right": "chương trình họp, nội dung họp", "meaningVi": "the meeting agenda", "exampleEn": "I will send the agenda before the meeting." },
+        { "left": "in advance", "right": "trước (một khoảng thời gian)", "meaningVi": "book in advance", "exampleEn": "Please book the room two days in advance." },
+        { "left": "conference room", "right": "phòng họp", "meaningVi": "book the conference room", "exampleEn": "The conference room is on the second floor." }
+      ]
+    },
+    {
+      "id": "wv2-08",
+      "type": "context_fill",
+      "question": "Let's look at the ______ to see what we need to discuss today.",
+      "options": ["time slot", "agenda", "conference room", "in advance"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Let's look at the agenda to see what we need to discuss today.",
+      "sentenceVi": "Mình xem nội dung họp để biết hôm nay cần bàn gì nhé.",
+      "explanationVi": "'agenda' là danh sách nội dung sẽ bàn trong cuộc họp. Đừng nhầm với 'schedule' (lịch, thời gian biểu).",
+      "whyWrong": {
+        "0": "'time slot' nghĩa là \"khung giờ\", không hợp nghĩa câu này.",
+        "2": "'conference room' nghĩa là \"phòng họp\", không hợp nghĩa câu này.",
+        "3": "'in advance' nghĩa là \"trước (một khoảng thời gian)\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv2-09",
+      "type": "context_fill",
+      "question": "If you need a big room, please book it one week ______.",
+      "options": ["run late", "in advance", "agenda", "attend"],
+      "answerIndex": 1,
+      "sentenceCompleted": "If you need a big room, please book it one week in advance.",
+      "sentenceVi": "Nếu cần phòng lớn, bạn vui lòng đặt trước một tuần.",
+      "explanationVi": "Khoảng thời gian + 'in advance' = trước bao lâu: one week in advance, two days in advance.",
+      "whyWrong": {
+        "0": "'run late' nghĩa là \"bị trễ (so với lịch)\", không hợp nghĩa câu này.",
+        "2": "'agenda' nghĩa là \"chương trình họp, nội dung họp\", không hợp nghĩa câu này.",
+        "3": "'attend' nghĩa là \"tham dự\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv2-10",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'tham dự'",
+      "hintFirstLetter": "a_____",
+      "answer": "attend",
+      "acceptVariants": ["attend"],
+      "sentenceCompleted": "Ten people will attend the meeting.",
+      "sentenceVi": "Mười người sẽ tham dự cuộc họp.",
+      "explanationVi": "attend (/əˈtend/) = tham dự."
+    },
+    {
+      "id": "wv2-11",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'càng sớm càng tốt (viết tắt: ASAP)'",
+      "hintFirstLetter": "a_ s___ a_ p_______",
+      "answer": "as soon as possible",
+      "acceptVariants": ["as soon as possible"],
+      "sentenceCompleted": "Please call me back as soon as possible.",
+      "sentenceVi": "Vui lòng gọi lại cho tôi càng sớm càng tốt.",
+      "explanationVi": "as soon as possible (/əz suːn əz ˈpɑː.sə.bəl/) = càng sớm càng tốt (viết tắt: ASAP)."
     }
   ],
   "grammar": {

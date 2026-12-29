@@ -1,0 +1,894 @@
+{
+  "unitId": "thpt-lv3-u02",
+  "track": "thpt_8plus",
+  "level": 3,
+  "targetScore": "8.0 - 8.5+",
+  "cefr": "B1+ - B2",
+  "title": "Thế Giới Việc Làm & Học Tập Suốt Đời (Lớp 12)",
+  "learningGoal": "Nắm 20 từ vựng & collocation chủ đề Việc làm & Học tập suốt đời (lớp 12), làm chủ cấu trúc nhượng bộ và đảo ngữ cơ bản, và luyện 4 dạng: Đọc điền Thông báo, Sắp xếp đoạn văn, Điền khuyết đoạn văn, Đọc hiểu.",
+  "vocabulary": [
+    {
+      "id": "thpt3b-workforce",
+      "word": "workforce",
+      "ipa": "/ˈwɜːk.fɔːs/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "lực lượng lao động",
+      "collocations": ["enter the workforce", "a skilled workforce"],
+      "exampleEn": "Many graduates enter the workforce every year.",
+      "exampleVi": "Mỗi năm có nhiều sinh viên tốt nghiệp gia nhập lực lượng lao động."
+    },
+    {
+      "id": "thpt3b-career-path",
+      "word": "career path",
+      "ipa": "/kəˈrɪə pɑːθ/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "con đường sự nghiệp",
+      "collocations": ["choose a career path", "a clear career path"],
+      "exampleEn": "Talk to your teacher before you choose a career path.",
+      "exampleVi": "Hãy trao đổi với giáo viên trước khi chọn con đường sự nghiệp."
+    },
+    {
+      "id": "thpt3b-qualification",
+      "word": "qualification",
+      "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "bằng cấp, trình độ chuyên môn",
+      "wordFamily": ["qualify (v)", "qualified (adj)"],
+      "collocations": ["academic qualifications", "gain a qualification"],
+      "exampleEn": "This job requires no formal qualifications.",
+      "exampleVi": "Công việc này không yêu cầu bằng cấp chính quy."
+    },
+    {
+      "id": "thpt3b-vocational",
+      "word": "vocational",
+      "ipa": "/vəʊˈkeɪ.ʃən.əl/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "(thuộc) dạy nghề, hướng nghiệp",
+      "collocations": ["vocational training", "a vocational school"],
+      "exampleEn": "Vocational schools teach practical skills.",
+      "exampleVi": "Các trường nghề dạy kỹ năng thực hành."
+    },
+    {
+      "id": "thpt3b-apprentice",
+      "word": "apprentice",
+      "ipa": "/əˈpren.tɪs/",
+      "pos": "noun",
+      "level": "C1",
+      "meaningVi": "người học việc",
+      "wordFamily": ["apprenticeship (n)"],
+      "collocations": ["work as an apprentice", "an apprentice chef"],
+      "exampleEn": "He worked as an apprentice in a car repair shop.",
+      "exampleVi": "Anh ấy từng học việc ở một tiệm sửa ô tô."
+    },
+    {
+      "id": "thpt3b-recruit",
+      "word": "recruit",
+      "ipa": "/rɪˈkruːt/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "tuyển dụng",
+      "wordFamily": ["recruitment (n)", "recruiter (n)"],
+      "collocations": ["recruit new staff", "recruit volunteers"],
+      "exampleEn": "The company is recruiting young engineers.",
+      "exampleVi": "Công ty đang tuyển kỹ sư trẻ."
+    },
+    {
+      "id": "thpt3b-soft-skills",
+      "word": "soft skills",
+      "ipa": "/ˌsɒft ˈskɪlz/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "kỹ năng mềm",
+      "collocations": ["develop soft skills", "essential soft skills"],
+      "exampleEn": "Employers value soft skills such as teamwork.",
+      "exampleVi": "Nhà tuyển dụng coi trọng các kỹ năng mềm như làm việc nhóm."
+    },
+    {
+      "id": "thpt3b-demanding",
+      "word": "demanding",
+      "ipa": "/dɪˈmɑːn.dɪŋ/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "đòi hỏi cao, vất vả",
+      "wordFamily": ["demand (n, v)"],
+      "collocations": ["a demanding job", "physically demanding"],
+      "exampleEn": "Nursing is a demanding but meaningful job.",
+      "exampleVi": "Điều dưỡng là công việc vất vả nhưng ý nghĩa."
+    },
+    {
+      "id": "thpt3b-rewarding",
+      "word": "rewarding",
+      "ipa": "/rɪˈwɔː.dɪŋ/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "bổ ích, đáng làm",
+      "wordFamily": ["reward (n, v)"],
+      "collocations": ["a rewarding career", "find something rewarding"],
+      "exampleEn": "Teaching can be a very rewarding career.",
+      "exampleVi": "Dạy học có thể là một nghề rất đáng làm."
+    },
+    {
+      "id": "thpt3b-make-a-living",
+      "word": "make a living",
+      "ipa": "/meɪk ə ˈlɪv.ɪŋ/",
+      "pos": "collocation",
+      "level": "B2",
+      "meaningVi": "kiếm sống",
+      "collocations": ["make a living by doing", "make a living from"],
+      "exampleEn": "She makes a living by selling handmade bags online.",
+      "exampleVi": "Cô ấy kiếm sống bằng việc bán túi thủ công trên mạng."
+    },
+    {
+      "id": "thpt3b-replace",
+      "word": "replace",
+      "ipa": "/rɪˈpleɪs/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "thay thế",
+      "wordFamily": ["replacement (n)"],
+      "collocations": ["be replaced by", "replace human workers"],
+      "exampleEn": "Some simple jobs may be replaced by robots.",
+      "exampleVi": "Một số việc đơn giản có thể bị robot thay thế."
+    },
+    {
+      "id": "thpt3b-lifelong-learning",
+      "word": "lifelong learning",
+      "ipa": "/ˌlaɪf.lɒŋ ˈlɜː.nɪŋ/",
+      "pos": "noun phrase",
+      "level": "B2",
+      "meaningVi": "học tập suốt đời",
+      "collocations": ["the importance of lifelong learning", "promote lifelong learning"],
+      "exampleEn": "Lifelong learning helps people adapt to change.",
+      "exampleVi": "Học tập suốt đời giúp con người thích nghi với thay đổi."
+    },
+    {
+      "id": "thpt3b-acquire",
+      "word": "acquire",
+      "ipa": "/əˈkwaɪə/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "tiếp thu, đạt được",
+      "wordFamily": ["acquisition (n)"],
+      "collocations": ["acquire knowledge", "acquire new skills"],
+      "exampleEn": "You can acquire new skills at any age.",
+      "exampleVi": "Bạn có thể tiếp thu kỹ năng mới ở mọi lứa tuổi."
+    },
+    {
+      "id": "thpt3b-broaden",
+      "word": "broaden",
+      "ipa": "/ˈbrɔː.dən/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "mở rộng",
+      "wordFamily": ["broad (adj)", "breadth (n)"],
+      "collocations": ["broaden your horizons", "broaden your knowledge"],
+      "exampleEn": "Reading widely broadens your knowledge.",
+      "exampleVi": "Đọc nhiều thể loại giúp mở rộng kiến thức."
+    },
+    {
+      "id": "thpt3b-keep-up-with",
+      "word": "keep up with",
+      "ipa": "/kiːp ʌp wɪð/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaningVi": "theo kịp",
+      "collocations": ["keep up with technology", "keep up with the news"],
+      "exampleEn": "Workers must keep up with new technology.",
+      "exampleVi": "Người lao động phải theo kịp công nghệ mới."
+    },
+    {
+      "id": "thpt3b-enrol",
+      "word": "enrol",
+      "ipa": "/ɪnˈrəʊl/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "đăng ký (học)",
+      "wordFamily": ["enrolment (n)"],
+      "collocations": ["enrol on a course", "enrol at a university"],
+      "exampleEn": "My mother enrolled on an online course last month.",
+      "exampleVi": "Mẹ tôi đã đăng ký một khóa học trực tuyến tháng trước."
+    },
+    {
+      "id": "thpt3b-motivation",
+      "word": "motivation",
+      "ipa": "/ˌməʊ.tɪˈveɪ.ʃən/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "động lực",
+      "wordFamily": ["motivate (v)", "motivated (adj)"],
+      "collocations": ["lack motivation", "strong motivation to learn"],
+      "exampleEn": "Setting small goals keeps your motivation high.",
+      "exampleVi": "Đặt mục tiêu nhỏ giúp bạn giữ động lực cao."
+    },
+    {
+      "id": "thpt3b-flexible",
+      "word": "flexible",
+      "ipa": "/ˈflek.sə.bəl/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "linh hoạt",
+      "wordFamily": ["flexibility (n)", "flexibly (adv)"],
+      "collocations": ["flexible working hours", "a flexible schedule"],
+      "exampleEn": "Online courses offer a flexible schedule.",
+      "exampleVi": "Khóa học trực tuyến có lịch học linh hoạt."
+    },
+    {
+      "id": "thpt3b-opportunity",
+      "word": "opportunity",
+      "ipa": "/ˌɒp.əˈtjuː.nə.ti/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "cơ hội",
+      "collocations": ["job opportunities", "an opportunity to do"],
+      "exampleEn": "English opens up better job opportunities.",
+      "exampleVi": "Tiếng Anh mở ra cơ hội việc làm tốt hơn."
+    },
+    {
+      "id": "thpt3b-take-on",
+      "word": "take on",
+      "ipa": "/teɪk ɒn/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaningVi": "đảm nhận (việc, trách nhiệm)",
+      "collocations": ["take on responsibility", "take on a new role"],
+      "exampleEn": "She is ready to take on more responsibility.",
+      "exampleVi": "Cô ấy sẵn sàng đảm nhận nhiều trách nhiệm hơn."
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"graduate","ipa":"/ˈɡrædʒ.u.ət/","partOfSpeech":"n","meaningVi":"người tốt nghiệp","section":"vocabulary","exampleEn":"Many graduates enter the workforce every year.","exampleVi":"Mỗi năm có nhiều sinh viên tốt nghiệp gia nhập lực lượng lao động."},
+    {"word":"skilled","ipa":"/skɪld/","partOfSpeech":"adj","meaningVi":"lành nghề, có tay nghề","section":"vocabulary","exampleEn":"/ Although he is young, he is skilled."},
+    {"word":"career","ipa":"/kəˈrɪə/","partOfSpeech":"n","meaningVi":"sự nghiệp","section":"vocabulary","exampleEn":"Teaching can be a very rewarding career.","exampleVi":"Dạy học có thể là một nghề rất đáng làm."},
+    {"word":"formal","ipa":"/ˈfɔː.məl/","partOfSpeech":"adj","meaningVi":"trang trọng","section":"vocabulary","exampleEn":"This job requires no formal qualifications.","exampleVi":"Công việc này không yêu cầu bằng cấp chính quy."},
+    {"word":"academic","ipa":"/ˌæk.əˈdem.ɪk/","partOfSpeech":"adj","meaningVi":"(thuộc) học thuật","section":"vocabulary","exampleEn":"academic qualifications"},
+    {"word":"gain","ipa":"/ɡeɪn/","partOfSpeech":"v","meaningVi":"đạt được, thu được","pastForm":"gained","section":"vocabulary","exampleEn":"Supporters of vocational training point out that students gain hands-on experience and start earning earlier."},
+    {"word":"practical","ipa":"/ˈpræk.tɪ.kəl/","partOfSpeech":"adj","meaningVi":"thực tế, thực hành","section":"vocabulary","exampleEn":"Vocational schools teach practical skills.","exampleVi":"Các trường nghề dạy kỹ năng thực hành."},
+    {"word":"shop","ipa":"/ʃɒp/","partOfSpeech":"n","meaningVi":"cửa hàng","section":"vocabulary","exampleEn":"He worked as an apprentice in a car repair shop.","exampleVi":"Anh ấy từng học việc ở một tiệm sửa ô tô."},
+    {"word":"chef","ipa":"/ʃef/","partOfSpeech":"n","meaningVi":"đầu bếp","section":"vocabulary","exampleEn":"______ his lack of formal qualifications, he has become a successful chef.","exampleVi":"Dù không có bằng cấp chính quy, anh ấy đã trở thành đầu bếp thành công."},
+    {"word":"engineer","ipa":"/ˌen.dʒɪˈnɪə/","partOfSpeech":"n","meaningVi":"kỹ sư","section":"vocabulary","exampleEn":"The company is recruiting young engineers.","exampleVi":"Công ty đang tuyển kỹ sư trẻ."},
+    {"word":"staff","ipa":"/stɑːf/","partOfSpeech":"n","meaningVi":"nhân viên (nói chung)","section":"vocabulary","exampleEn":"recruit new staff"},
+    {"word":"employer","ipa":"/ɪmˈplɔɪ.ə/","partOfSpeech":"n","meaningVi":"nhà tuyển dụng, chủ lao động","section":"vocabulary","exampleEn":"Employers value soft skills such as teamwork.","exampleVi":"Nhà tuyển dụng coi trọng các kỹ năng mềm như làm việc nhóm."},
+    {"word":"value","ipa":"/ˈvæl.juː/","partOfSpeech":"v/n","meaningVi":"coi trọng; giá trị","pastForm":"valued","section":"vocabulary","exampleEn":"Employers value soft skills such as teamwork.","exampleVi":"Nhà tuyển dụng coi trọng các kỹ năng mềm như làm việc nhóm."},
+    {"word":"nursing","ipa":"/ˈnɜː.sɪŋ/","partOfSpeech":"n","meaningVi":"nghề điều dưỡng","section":"vocabulary","exampleEn":"Nursing is a demanding but meaningful job.","exampleVi":"Điều dưỡng là công việc vất vả nhưng ý nghĩa."},
+    {"word":"physically","ipa":"/ˈfɪz.ɪ.kəl.i/","partOfSpeech":"adv","meaningVi":"về thể chất","section":"vocabulary","exampleEn":"physically demanding"},
+    {"word":"robot","ipa":"/ˈrəʊ.bɒt/","partOfSpeech":"n","meaningVi":"người máy","section":"vocabulary","exampleEn":"Some simple jobs may be replaced by robots.","exampleVi":"Một số việc đơn giản có thể bị robot thay thế."},
+    {"word":"human","ipa":"/ˈhjuː.mən/","partOfSpeech":"adj/n","meaningVi":"(thuộc) con người; con người","section":"vocabulary","exampleEn":"replace human workers"},
+    {"word":"importance","ipa":"/ɪmˈpɔː.təns/","partOfSpeech":"n","meaningVi":"tầm quan trọng","section":"vocabulary","exampleEn":"the importance of lifelong learning"},
+    {"word":"knowledge","ipa":"/ˈnɒl.ɪdʒ/","partOfSpeech":"n","meaningVi":"kiến thức","section":"vocabulary","exampleEn":"Reading widely broadens your knowledge.","exampleVi":"Đọc nhiều thể loại giúp mở rộng kiến thức."},
+    {"word":"read","ipa":"/riːd/","partOfSpeech":"v","meaningVi":"đọc","pastForm":"read","section":"vocabulary","exampleEn":"Reading widely broadens your knowledge.","exampleVi":"Đọc nhiều thể loại giúp mở rộng kiến thức."},
+    {"word":"widely","ipa":"/ˈwaɪd.li/","partOfSpeech":"adv","meaningVi":"một cách rộng rãi","section":"vocabulary","exampleEn":"Reading widely broadens your knowledge.","exampleVi":"Đọc nhiều thể loại giúp mở rộng kiến thức."},
+    {"word":"horizon","ipa":"/həˈraɪ.zən/","partOfSpeech":"n","meaningVi":"chân trời, tầm hiểu biết","section":"vocabulary","exampleEn":"Studying abroad can ______ your horizons and make you more independent.","exampleVi":"Du học có thể mở rộng tầm nhìn và giúp bạn tự lập hơn."},
+    {"word":"university","ipa":"/ˌjuː.nɪˈvɜː.sə.ti/","partOfSpeech":"n","meaningVi":"trường đại học","section":"vocabulary","exampleEn":"For decades, a university degree was considered the only safe route to a good career."},
+    {"word":"goal","ipa":"/ɡəʊl/","partOfSpeech":"n","meaningVi":"mục tiêu","section":"vocabulary","exampleEn":"Setting small goals keeps your motivation high.","exampleVi":"Đặt mục tiêu nhỏ giúp bạn giữ động lực cao."},
+    {"word":"lack","ipa":"/læk/","partOfSpeech":"n/v","meaningVi":"sự thiếu; thiếu","pastForm":"lacked","section":"vocabulary","exampleEn":"Despite his lack of experience, he got the job.","exampleVi":"Dù thiếu kinh nghiệm, anh ấy vẫn được nhận."},
+    {"word":"schedule","ipa":"/ˈʃedʒ.uːl/","partOfSpeech":"n","meaningVi":"lịch trình","section":"vocabulary","exampleEn":"Online courses offer a flexible schedule.","exampleVi":"Khóa học trực tuyến có lịch học linh hoạt."},
+    {"word":"working","ipa":"/ˈwɜː.kɪŋ/","partOfSpeech":"adj","meaningVi":"đang làm việc; (thuộc) làm việc","section":"vocabulary","exampleEn":"flexible working hours"},
+    {"word":"ready","ipa":"/ˈred.i/","partOfSpeech":"adj","meaningVi":"sẵn sàng","section":"vocabulary","exampleEn":"She is ready to take on more responsibility.","exampleVi":"Cô ấy sẵn sàng đảm nhận nhiều trách nhiệm hơn."},
+    {"word":"role","ipa":"/rəʊl/","partOfSpeech":"n","meaningVi":"vai trò, vị trí","section":"vocabulary","exampleEn":"After two years, she was asked to ______ the role of team leader.","exampleVi":"Sau hai năm, cô ấy được đề nghị đảm nhận vai trò trưởng nhóm."},
+    {"word":"struggle","ipa":"/ˈstrʌɡ.əl/","partOfSpeech":"v","meaningVi":"chật vật","pastForm":"struggled","section":"vocabulary","exampleEn":"Technology changes so fast that many workers struggle to ______ it.","exampleVi":"Công nghệ thay đổi nhanh đến mức nhiều người lao động khó theo kịp."},
+    {"word":"abroad","ipa":"/əˈbrɔːd/","partOfSpeech":"adv","meaningVi":"ở nước ngoài","section":"vocabulary","exampleEn":"Studying abroad can ______ your horizons and make you more independent.","exampleVi":"Du học có thể mở rộng tầm nhìn và giúp bạn tự lập hơn."},
+    {"word":"applicant","ipa":"/ˈæp.lɪ.kənt/","partOfSpeech":"n","meaningVi":"người nộp đơn","section":"vocabulary","exampleEn":"Only ______ applicants will be invited to the interview.","exampleVi":"Chỉ những ứng viên đủ trình độ mới được mời phỏng vấn."},
+    {"word":"inflexible","ipa":"/ɪnˈflek.sə.bəl/","partOfSpeech":"adj","meaningVi":"cứng nhắc, không linh hoạt","section":"vocabulary","exampleEn":"The rules are too inflexible.","exampleVi":"Các quy tắc quá cứng nhắc."},
+    {"word":"ask","ipa":"/ɑːsk/","partOfSpeech":"v","meaningVi":"hỏi; yêu cầu","pastForm":"asked","section":"vocabulary","exampleEn":"After two years, she was asked to ______ the role of team leader.","exampleVi":"Sau hai năm, cô ấy được đề nghị đảm nhận vai trò trưởng nhóm."},
+    {"word":"team","ipa":"/tiːm/","partOfSpeech":"n","meaningVi":"nhóm, đội","section":"vocabulary","exampleEn":"After two years, she was asked to ______ the role of team leader.","exampleVi":"Sau hai năm, cô ấy được đề nghị đảm nhận vai trò trưởng nhóm."},
+    {"word":"leader","ipa":"/ˈliː.də/","partOfSpeech":"n","meaningVi":"trưởng nhóm, người lãnh đạo","section":"vocabulary","exampleEn":"After two years, she was asked to ______ the role of team leader.","exampleVi":"Sau hai năm, cô ấy được đề nghị đảm nhận vai trò trưởng nhóm."},
+    {"word":"despite","ipa":"/dɪˈspaɪt/","partOfSpeech":"prep","meaningVi":"bất chấp, mặc dù (+ danh từ)","section":"grammar","exampleEn":"Despite his lack of experience, he got the job.","exampleVi":"Dù thiếu kinh nghiệm, anh ấy vẫn được nhận."},
+    {"word":"full","ipa":"/fʊl/","partOfSpeech":"adj","meaningVi":"đầy đủ; đầy","section":"grammar","exampleEn":"Not only does she work full-time, but she also studies at night.","exampleVi":"Cô ấy không chỉ đi làm toàn thời gian mà còn học buổi tối."},
+    {"word":"practise","ipa":"/ˈpræk.tɪs/","partOfSpeech":"v","meaningVi":"luyện tập","pastForm":"practised","section":"grammar","exampleEn":"Only by practising every day can you improve your skills.","exampleVi":"Chỉ bằng cách luyện tập mỗi ngày bạn mới có thể nâng cao kỹ năng."},
+    {"word":"fail","ipa":"/feɪl/","partOfSpeech":"v","meaningVi":"thất bại; không thực hiện được","pastForm":"failed","section":"grammar","exampleEn":"The test failed again.","exampleVi":"Bài kiểm tra lại không đạt."},
+    {"word":"realise","ipa":"/ˈrɪə.laɪz/","partOfSpeech":"v","meaningVi":"nhận ra","pastForm":"realised","section":"grammar","exampleEn":"Only when he failed did he realise his mistake."},
+    {"word":"mistake","ipa":"/mɪˈsteɪk/","partOfSpeech":"n","meaningVi":"lỗi sai","section":"grammar","exampleEn":"Only when he failed did he realise his mistake."},
+    {"word":"successful","ipa":"/səkˈses.fəl/","partOfSpeech":"adj","meaningVi":"thành công","section":"grammar","exampleEn":"______ his lack of formal qualifications, he has become a successful chef.","exampleVi":"Dù không có bằng cấp chính quy, anh ấy đã trở thành đầu bếp thành công."},
+    {"word":"spite","ipa":"/spaɪt/","partOfSpeech":"n","meaningVi":"(in spite of = mặc dù, bất chấp)","section":"grammar","exampleEn":"In spite of"},
+    {"word":"salary","ipa":"/ˈsæl.ər.i/","partOfSpeech":"n","meaningVi":"tiền lương","section":"grammar","exampleEn":"______ the salary is not high, many people find teaching rewarding.","exampleVi":"Mặc dù lương không cao, nhiều người thấy nghề dạy học rất đáng làm."},
+    {"word":"never","ipa":"/ˈnev.ə/","partOfSpeech":"adv","meaningVi":"không bao giờ","section":"grammar","exampleEn":"Never before ______ so many opportunities to learn online.","exampleVi":"Chưa bao giờ con người có nhiều cơ hội học trực tuyến đến vậy."},
+    {"word":"update","ipa":"/ʌpˈdeɪt/","partOfSpeech":"v","meaningVi":"cập nhật","pastForm":"updated","section":"grammar","exampleEn":"Only by updating their skills ______ their jobs in the future.","exampleVi":"Chỉ bằng cách cập nhật kỹ năng, người lao động mới giữ được việc trong tương lai."},
+    {"word":"speak","ipa":"/spiːk/","partOfSpeech":"v","meaningVi":"nói","pastForm":"spoke","section":"grammar","exampleEn":"She can speak English well.","exampleVi":"Cô ấy nói tiếng Anh tốt."},
+    {"word":"code","ipa":"/kəʊd/","partOfSpeech":"v/n","meaningVi":"lập trình; mã","section":"grammar","exampleEn":"He writes code every day.","exampleVi":"Anh ấy viết mã mỗi ngày."},
+    {"word":"unsure","ipa":"/ʌnˈʃɔː/","partOfSpeech":"adj","meaningVi":"không chắc chắn","section":"exam","exampleEn":"Are you unsure about your career path?"},
+    {"word":"grade","ipa":"/ɡreɪd/","partOfSpeech":"n","meaningVi":"khối lớp; điểm số","section":"exam","exampleEn":"Join our Career Day, an event ______ for Grade 12 students, this Saturday at the main hall.","exampleVi":"Hãy tham gia Ngày hội Hướng nghiệp, sự kiện được thiết kế cho học sinh lớp 12, vào thứ Bảy này tại hội trường chính."},
+    {"word":"chance","ipa":"/tʃɑːns/","partOfSpeech":"n","meaningVi":"cơ hội","section":"exam","exampleEn":"You will have the chance to meet professionals ______ in technology, healthcare and tourism.","exampleVi":"Bạn sẽ có cơ hội gặp những người làm nghề trong lĩnh vực công nghệ, y tế và du lịch."},
+    {"word":"professional","ipa":"/prəˈfeʃ.ən.əl/","partOfSpeech":"n/adj","meaningVi":"chuyên gia; chuyên nghiệp","section":"exam","exampleEn":"You will have the chance to meet professionals ______ in technology, healthcare and tourism.","exampleVi":"Bạn sẽ có cơ hội gặp những người làm nghề trong lĩnh vực công nghệ, y tế và du lịch."},
+    {"word":"CV","ipa":"/ˌsiːˈviː/","partOfSpeech":"n","meaningVi":"hồ sơ xin việc, sơ yếu lý lịch","section":"exam","exampleEn":"In the morning, experts will give advice ______ how to write an impressive CV.","exampleVi":"Buổi sáng, các chuyên gia sẽ tư vấn cách viết một CV ấn tượng."},
+    {"word":"practice","ipa":"/ˈpræk.tɪs/","partOfSpeech":"v/n","meaningVi":"luyện tập; sự luyện tập","pastForm":"practiced","section":"exam","exampleEn":"In the afternoon, you can take ______ in a practice interview and receive feedback immediately.","exampleVi":"Buổi chiều, bạn có thể tham gia phỏng vấn thử và nhận góp ý ngay."},
+    {"word":"immediately","ipa":"/ɪˈmiː.di.ət.li/","partOfSpeech":"adv","meaningVi":"ngay lập tức","section":"exam","exampleEn":"In the afternoon, you can take ______ in a practice interview and receive feedback immediately.","exampleVi":"Buổi chiều, bạn có thể tham gia phỏng vấn thử và nhận góp ý ngay."},
+    {"word":"seat","ipa":"/siːt/","partOfSpeech":"n","meaningVi":"chỗ ngồi","section":"exam","exampleEn":"______ the event is free, seats are limited, so please register early.","exampleVi":"Mặc dù sự kiện miễn phí, số chỗ có hạn, nên hãy đăng ký sớm."},
+    {"word":"early","ipa":"/ˈɜː.li/","partOfSpeech":"adv/adj","meaningVi":"sớm","section":"exam","exampleEn":"______ the event is free, seats are limited, so please register early.","exampleVi":"Mặc dù sự kiện miễn phí, số chỗ có hạn, nên hãy đăng ký sớm."},
+    {"word":"miss","ipa":"/mɪs/","partOfSpeech":"v","meaningVi":"bỏ lỡ","pastForm":"missed","section":"exam","exampleEn":"Do not miss this ______ opportunity to prepare for the workforce!","exampleVi":"Đừng bỏ lỡ cơ hội quý giá này để chuẩn bị bước vào thị trường lao động!"},
+    {"word":"notice","ipa":"/ˈnəʊ.tɪs/","partOfSpeech":"n/v","meaningVi":"thông báo; để ý","pastForm":"noticed","section":"exam","exampleEn":"I read the notice on the wall.","exampleVi":"Tôi đọc thông báo trên tường."},
+    {"word":"valuable","ipa":"/ˈvæl.jə.bəl/","partOfSpeech":"adj","meaningVi":"có giá trị, quý giá","section":"exam","exampleEn":"Communication, teamwork and problem-solving are difficult for robots to copy; ______, they have become more valuable.","exampleVi":"Giao tiếp, làm việc nhóm và giải quyết vấn đề là những thứ robot khó bắt chước; vì vậy chúng trở nên giá trị hơn."},
+    {"word":"valuably","ipa":"/ˈvæl.jə.bli/","partOfSpeech":"adv","meaningVi":"một cách có giá trị","section":"exam","exampleEn":"She helped the team valuably.","exampleVi":"Cô ấy đã giúp nhóm một cách đáng quý."},
+    {"word":"valuation","ipa":"/ˌvæl.juˈeɪ.ʃən/","partOfSpeech":"n","meaningVi":"sự định giá","section":"exam","exampleEn":"The valuation of the house is too high.","exampleVi":"Mức định giá của ngôi nhà quá cao."},
+    {"word":"degree","ipa":"/dɪˈɡriː/","partOfSpeech":"n","meaningVi":"bằng cấp; độ (nhiệt)","section":"exam","exampleEn":"As a result, a degree earned today may not be enough for the jobs of tomorrow."},
+    {"word":"earn","ipa":"/ɜːn/","partOfSpeech":"v","meaningVi":"kiếm được, giành được","pastForm":"earned","section":"exam","exampleEn":"As a result, a degree earned today may not be enough for the jobs of tomorrow."},
+    {"word":"tomorrow","ipa":"/təˈmɒr.əʊ/","partOfSpeech":"adv","meaningVi":"ngày mai","section":"exam","exampleEn":"As a result, a degree earned today may not be enough for the jobs of tomorrow."},
+    {"word":"necessity","ipa":"/nəˈses.ə.ti/","partOfSpeech":"n","meaningVi":"sự cần thiết, nhu cầu thiết yếu","section":"exam","exampleEn":"Lifelong learning has become a necessity rather than a choice."},
+    {"word":"choice","ipa":"/tʃɔɪs/","partOfSpeech":"n","meaningVi":"sự lựa chọn","section":"exam","exampleEn":"Lifelong learning has become a necessity rather than a choice."},
+    {"word":"fortunately","ipa":"/ˈfɔː.tʃən.ət.li/","partOfSpeech":"adv","meaningVi":"may mắn thay","section":"exam","exampleEn":"Fortunately, online courses now allow people to study at their own pace."},
+    {"word":"pace","ipa":"/peɪs/","partOfSpeech":"n","meaningVi":"tốc độ, nhịp độ","section":"exam","exampleEn":"Fortunately, online courses now allow people to study at their own pace."},
+    {"word":"reason","ipa":"/ˈriː.zən/","partOfSpeech":"n","meaningVi":"lý do","section":"exam","exampleEn":"The main reason is that technology is changing the way we work."},
+    {"word":"ever","ipa":"/ˈev.ə/","partOfSpeech":"adv","meaningVi":"từng, bao giờ","section":"exam","exampleEn":"The world of work is changing faster than ever before."},
+    {"word":"machine","ipa":"/məˈʃiːn/","partOfSpeech":"n","meaningVi":"máy móc","section":"exam","exampleEn":"Many routine jobs ______ by machines, while new ones are appearing every year.","exampleVi":"Nhiều công việc lặp đi lặp lại đang bị máy móc thay thế, trong khi những việc mới xuất hiện mỗi năm."},
+    {"word":"designer","ipa":"/dɪˈzaɪ.nə/","partOfSpeech":"n","meaningVi":"nhà thiết kế","section":"exam","exampleEn":"My sister is a designer.","exampleVi":"Chị tôi là nhà thiết kế."},
+    {"word":"appear","ipa":"/əˈpɪə/","partOfSpeech":"v","meaningVi":"xuất hiện","pastForm":"appeared","section":"exam","exampleEn":"Many routine jobs ______ by machines, while new ones are appearing every year.","exampleVi":"Nhiều công việc lặp đi lặp lại đang bị máy móc thay thế, trong khi những việc mới xuất hiện mỗi năm."},
+    {"word":"succeed","ipa":"/səkˈsiːd/","partOfSpeech":"v","meaningVi":"thành công","pastForm":"succeeded","section":"exam","exampleEn":"Young people ______ want to succeed in this environment need more than good exam results.","exampleVi":"Những người trẻ muốn thành công trong môi trường này cần nhiều hơn là điểm thi tốt."},
+    {"word":"candidate","ipa":"/ˈkæn.dɪ.dət/","partOfSpeech":"n","meaningVi":"ứng viên","section":"exam","exampleEn":"Employers today look for candidates with strong soft skills."},
+    {"word":"communication","ipa":"/kəˌmjuː.nɪˈkeɪ.ʃən/","partOfSpeech":"n","meaningVi":"sự giao tiếp","section":"exam","exampleEn":"Communication, teamwork and problem-solving are difficult for robots to copy; ______, they have become more valuable.","exampleVi":"Giao tiếp, làm việc nhóm và giải quyết vấn đề là những thứ robot khó bắt chước; vì vậy chúng trở nên giá trị hơn."},
+    {"word":"difficult","ipa":"/ˈdɪf.ə.kəlt/","partOfSpeech":"adj","meaningVi":"khó khăn","section":"exam","exampleEn":"Communication, teamwork and problem-solving are difficult for robots to copy; ______, they have become more valuable.","exampleVi":"Giao tiếp, làm việc nhóm và giải quyết vấn đề là những thứ robot khó bắt chước; vì vậy chúng trở nên giá trị hơn."},
+    {"word":"copy","ipa":"/ˈkɒp.i/","partOfSpeech":"n/v","meaningVi":"bản sao; sao chép","pastForm":"copied","section":"exam","exampleEn":"Communication, teamwork and problem-solving are difficult for robots to copy; ______, they have become more valuable.","exampleVi":"Giao tiếp, làm việc nhóm và giải quyết vấn đề là những thứ robot khó bắt chước; vì vậy chúng trở nên giá trị hơn."},
+    {"word":"throughout","ipa":"/θruːˈaʊt/","partOfSpeech":"prep","meaningVi":"trong suốt, khắp","section":"exam","exampleEn":"In addition, workers must be willing to ______ up with new technology throughout their careers.","exampleVi":"Ngoài ra, người lao động phải sẵn sàng theo kịp công nghệ mới trong suốt sự nghiệp."},
+    {"word":"employed","ipa":"/ɪmˈplɔɪd/","partOfSpeech":"adj","meaningVi":"có việc làm","section":"exam","exampleEn":"Not only ______ people stay employed, but it also gives them confidence and a sense of purpose.","exampleVi":"Học tập suốt đời không chỉ giúp con người giữ được việc làm mà còn mang lại sự tự tin và mục đích sống."},
+    {"word":"confidence","ipa":"/ˈkɒn.fɪ.dəns/","partOfSpeech":"n","meaningVi":"sự tự tin","section":"exam","exampleEn":"Not only ______ people stay employed, but it also gives them confidence and a sense of purpose.","exampleVi":"Học tập suốt đời không chỉ giúp con người giữ được việc làm mà còn mang lại sự tự tin và mục đích sống."},
+    {"word":"sense","ipa":"/sens/","partOfSpeech":"n","meaningVi":"cảm giác, ý thức","section":"exam","exampleEn":"Not only ______ people stay employed, but it also gives them confidence and a sense of purpose.","exampleVi":"Học tập suốt đời không chỉ giúp con người giữ được việc làm mà còn mang lại sự tự tin và mục đích sống."},
+    {"word":"purpose","ipa":"/ˈpɜː.pəs/","partOfSpeech":"n","meaningVi":"mục đích","section":"exam","exampleEn":"Not only ______ people stay employed, but it also gives them confidence and a sense of purpose.","exampleVi":"Học tập suốt đời không chỉ giúp con người giữ được việc làm mà còn mang lại sự tự tin và mục đích sống."},
+    {"word":"graduation","ipa":"/ˌɡrædʒ.uˈeɪ.ʃən/","partOfSpeech":"n","meaningVi":"sự tốt nghiệp","section":"exam","exampleEn":"In other words, learning should not stop on graduation day."},
+    {"word":"otherwise","ipa":"/ˈʌð.ə.waɪz/","partOfSpeech":"adv","meaningVi":"nếu không thì","section":"exam","exampleEn":"Hurry, otherwise you will be late.","exampleVi":"Nhanh lên, nếu không bạn sẽ muộn."},
+    {"word":"decade","ipa":"/ˈdek.eɪd/","partOfSpeech":"n","meaningVi":"thập kỷ","section":"exam","exampleEn":"For decades, a university degree was considered the only safe route to a good career."},
+    {"word":"route","ipa":"/ruːt/","partOfSpeech":"n","meaningVi":"con đường, lộ trình","section":"exam","exampleEn":"For decades, a university degree was considered the only safe route to a good career."},
+    {"word":"belief","ipa":"/bɪˈliːf/","partOfSpeech":"n","meaningVi":"niềm tin, quan niệm","section":"exam","exampleEn":"This belief is slowly changing."},
+    {"word":"slow","ipa":"/sləʊ/","partOfSpeech":"adj","meaningVi":"chậm","section":"exam","exampleEn":"This belief is slowly changing."},
+    {"word":"country","ipa":"/ˈkʌn.tri/","partOfSpeech":"n","meaningVi":"đất nước","section":"exam","exampleEn":"In many countries, vocational schools report growing numbers of applicants, and some companies have removed degree requirements from their job advertisements."},
+    {"word":"report","ipa":"/rɪˈpɔːt/","partOfSpeech":"n","meaningVi":"báo cáo","section":"exam","exampleEn":"In many countries, vocational schools report growing numbers of applicants, and some companies have removed degree requirements from their job advertisements."},
+    {"word":"grow","ipa":"/ɡrəʊ/","partOfSpeech":"v","meaningVi":"phát triển, lớn lên","pastForm":"grew","section":"exam","exampleEn":"In many countries, vocational schools report growing numbers of applicants, and some companies have removed degree requirements from their job advertisements."},
+    {"word":"number","ipa":"/ˈnʌm.bə/","partOfSpeech":"n","meaningVi":"con số","section":"exam","exampleEn":"In many countries, vocational schools report growing numbers of applicants, and some companies have removed degree requirements from their job advertisements."},
+    {"word":"remove","ipa":"/rɪˈmuːv/","partOfSpeech":"v","meaningVi":"loại bỏ","pastForm":"removed","section":"exam","exampleEn":"In many countries, vocational schools report growing numbers of applicants, and some companies have removed degree requirements from their job advertisements."},
+    {"word":"requirement","ipa":"/rɪˈkwaɪə.mənt/","partOfSpeech":"n","meaningVi":"yêu cầu","section":"exam","exampleEn":"In many countries, vocational schools report growing numbers of applicants, and some companies have removed degree requirements from their job advertisements."},
+    {"word":"advertisement","ipa":"/ədˈvɜː.tɪs.mənt/","partOfSpeech":"n","meaningVi":"quảng cáo","section":"exam","exampleEn":"In many countries, vocational schools report growing numbers of applicants, and some companies have removed degree requirements from their job advertisements."},
+    {"word":"proof","ipa":"/pruːf/","partOfSpeech":"n","meaningVi":"bằng chứng","section":"exam","exampleEn":"What they want instead is proof that a candidate can actually do the work."},
+    {"word":"actually","ipa":"/ˈæk.tʃu.ə.li/","partOfSpeech":"adv","meaningVi":"thật ra, thực sự","section":"exam","exampleEn":"What they want instead is proof that a candidate can actually do the work."},
+    {"word":"supporter","ipa":"/səˈpɔː.tə/","partOfSpeech":"n","meaningVi":"người ủng hộ","section":"exam","exampleEn":"Supporters of vocational training point out that students gain hands-on experience and start earning earlier."},
+    {"word":"pay","ipa":"/peɪ/","partOfSpeech":"v","meaningVi":"trả tiền, thanh toán","pastForm":"paid","section":"exam","exampleEn":"Apprentices, for example, are paid while they learn, so they usually finish their training without heavy debts."},
+    {"word":"without","ipa":"/wɪˈðaʊt/","partOfSpeech":"prep","meaningVi":"không có, mà không","section":"exam","exampleEn":"Apprentices, for example, are paid while they learn, so they usually finish their training without heavy debts."},
+    {"word":"debt","ipa":"/det/","partOfSpeech":"n","meaningVi":"khoản nợ","section":"exam","exampleEn":"Apprentices, for example, are paid while they learn, so they usually finish their training without heavy debts."},
+    {"word":"critic","ipa":"/ˈkrɪt.ɪk/","partOfSpeech":"n","meaningVi":"người chỉ trích","section":"exam","exampleEn":"Nevertheless, critics argue that narrow technical skills can quickly become outdated."},
+    {"word":"argue","ipa":"/ˈɑːɡ.juː/","partOfSpeech":"v","meaningVi":"lập luận, tranh cãi","pastForm":"argued","section":"exam","exampleEn":"Nevertheless, critics argue that narrow technical skills can quickly become outdated."},
+    {"word":"technical","ipa":"/ˈtek.nɪ.kəl/","partOfSpeech":"adj","meaningVi":"(thuộc) kỹ thuật","section":"exam","exampleEn":"Nevertheless, critics argue that narrow technical skills can quickly become outdated."},
+    {"word":"quickly","ipa":"/ˈkwɪk.li/","partOfSpeech":"adv","meaningVi":"một cách nhanh chóng","section":"exam","exampleEn":"She works quickly.","exampleVi":"Cô ấy làm việc nhanh."},
+    {"word":"outdated","ipa":"/ˌaʊtˈdeɪ.tɪd/","partOfSpeech":"adj","meaningVi":"lỗi thời","section":"exam","exampleEn":"Nevertheless, critics argue that narrow technical skills can quickly become outdated."},
+    {"word":"operate","ipa":"/ˈɒp.ər.eɪt/","partOfSpeech":"v","meaningVi":"vận hành","pastForm":"operated","section":"exam","exampleEn":"A worker who is trained to operate one machine may be in trouble when that machine disappears."},
+    {"word":"trouble","ipa":"/ˈtrʌb.əl/","partOfSpeech":"n","meaningVi":"rắc rối, khó khăn","section":"exam","exampleEn":"A worker who is trained to operate one machine may be in trouble when that machine disappears."},
+    {"word":"disappear","ipa":"/ˌdɪs.əˈpɪə/","partOfSpeech":"v","meaningVi":"biến mất","pastForm":"disappeared","section":"exam","exampleEn":"A worker who is trained to operate one machine may be in trouble when that machine disappears."},
+    {"word":"perhaps","ipa":"/pəˈhæps/","partOfSpeech":"adv","meaningVi":"có lẽ","section":"exam","exampleEn":"Perhaps the real question is not which route is better, but whether learning continues afterwards."},
+    {"word":"question","ipa":"/ˈkwes.tʃən/","partOfSpeech":"n","meaningVi":"câu hỏi","section":"exam","exampleEn":"Perhaps the real question is not which route is better, but whether learning continues afterwards."},
+    {"word":"whether","ipa":"/ˈweð.ə/","partOfSpeech":"conj","meaningVi":"liệu (có... hay không)","section":"exam","exampleEn":"Perhaps the real question is not which route is better, but whether learning continues afterwards."},
+    {"word":"continue","ipa":"/kənˈtɪn.juː/","partOfSpeech":"v","meaningVi":"tiếp tục","pastForm":"continued","section":"exam","exampleEn":"Perhaps the real question is not which route is better, but whether learning continues afterwards."},
+    {"word":"afterwards","ipa":"/ˈɑːf.tə.wədz/","partOfSpeech":"adv","meaningVi":"sau đó","section":"exam","exampleEn":"Perhaps the real question is not which route is better, but whether learning continues afterwards."},
+    {"word":"whatever","ipa":"/wɒtˈev.ə/","partOfSpeech":"pron","meaningVi":"bất cứ cái gì","section":"exam","exampleEn":"Whatever path they choose, young people who keep acquiring new skills are far more likely to thrive than those who rely solely on what they learnt at eighteen."},
+    {"word":"thrive","ipa":"/θraɪv/","partOfSpeech":"v","meaningVi":"phát triển mạnh","pastForm":"thrived","section":"exam","exampleEn":"Whatever path they choose, young people who keep acquiring new skills are far more likely to thrive than those who rely solely on what they learnt at eighteen."},
+    {"word":"solely","ipa":"/ˈsəʊl.li/","partOfSpeech":"adv","meaningVi":"chỉ duy nhất","section":"exam","exampleEn":"Whatever path they choose, young people who keep acquiring new skills are far more likely to thrive than those who rely solely on what they learnt at eighteen."},
+    {"word":"eighteen","ipa":"/ˌeɪˈtiːn/","partOfSpeech":"number","meaningVi":"mười tám","section":"exam","exampleEn":"Whatever path they choose, young people who keep acquiring new skills are far more likely to thrive than those who rely solely on what they learnt at eighteen."},
+    {"word":"title","ipa":"/ˈtaɪ.təl/","partOfSpeech":"n","meaningVi":"tiêu đề","section":"exam","exampleEn":"What is the best title for the passage?"},
+    {"word":"disappearance","ipa":"/ˌdɪs.əˈpɪə.rəns/","partOfSpeech":"n","meaningVi":"sự biến mất","section":"exam","exampleEn":"The Disappearance of Old Machines"},
+    {"word":"loan","ipa":"/ləʊn/","partOfSpeech":"n","meaningVi":"khoản vay","section":"exam","exampleEn":"They get loans from companies."},
+    {"word":"opposite","ipa":"/ˈɒp.ə.zɪt/","partOfSpeech":"adj","meaningVi":"trái nghĩa, đối lập","section":"exam","exampleEn":"\"Hot\" is the opposite of \"cold\".","exampleVi":"\"Nóng\" trái nghĩa với \"lạnh\"."},
+    {"word":"old-fashioned","ipa":"/ˌəʊldˈfæʃ.ənd/","partOfSpeech":"adj","meaningVi":"lỗi thời","section":"exam","exampleEn":"old-fashioned"},
+    {"word":"useless","ipa":"/ˈjuːs.ləs/","partOfSpeech":"adj","meaningVi":"vô dụng","section":"exam","exampleEn":"This old phone is useless.","exampleVi":"Chiếc điện thoại cũ này vô dụng."},
+    {"word":"statement","ipa":"/ˈsteɪt.mənt/","partOfSpeech":"n","meaningVi":"phát biểu, câu nói","section":"exam","exampleEn":"With which statement would the author most probably agree?"},
+    {"word":"author","ipa":"/ˈɔː.θə/","partOfSpeech":"n","meaningVi":"tác giả","section":"exam","exampleEn":"With which statement would the author most probably agree?"},
+    {"word":"probably","ipa":"/ˈprɒb.ə.bli/","partOfSpeech":"adv","meaningVi":"có lẽ, có thể","section":"exam","exampleEn":"With which statement would the author most probably agree?"},
+    {"word":"guarantee","ipa":"/ˌɡær.ənˈtiː/","partOfSpeech":"v","meaningVi":"đảm bảo","pastForm":"guaranteed","section":"exam","exampleEn":"A university degree guarantees lifelong success."}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "tv3b-01",
+      "type": "matching",
+      "instruction": "Ghép từ chủ đề Việc làm với nghĩa:",
+      "pairs": [
+        { "left": "workforce", "right": "lực lượng lao động", "meaningVi": "enter the workforce", "exampleEn": "Many graduates enter the workforce every year." },
+        { "left": "qualification", "right": "bằng cấp, trình độ chuyên môn", "meaningVi": "academic qualifications", "exampleEn": "This job requires no formal qualifications." },
+        { "left": "vocational", "right": "(thuộc) dạy nghề, hướng nghiệp", "meaningVi": "vocational training", "exampleEn": "Vocational schools teach practical skills." },
+        { "left": "recruit", "right": "tuyển dụng", "meaningVi": "recruit new staff", "exampleEn": "The company is recruiting young engineers." },
+        { "left": "demanding", "right": "đòi hỏi cao, vất vả", "meaningVi": "a demanding job", "exampleEn": "Nursing is a demanding but meaningful job." },
+        { "left": "rewarding", "right": "bổ ích, đáng làm", "meaningVi": "a rewarding career", "exampleEn": "Teaching can be a very rewarding career." }
+      ]
+    },
+    {
+      "id": "tv3b-02",
+      "type": "matching",
+      "instruction": "Ghép từ chủ đề Học tập suốt đời với nghĩa:",
+      "pairs": [
+        { "left": "lifelong learning", "right": "học tập suốt đời", "meaningVi": "the importance of lifelong learning", "exampleEn": "Lifelong learning helps people adapt to change." },
+        { "left": "acquire", "right": "tiếp thu, đạt được", "meaningVi": "acquire knowledge", "exampleEn": "You can acquire new skills at any age." },
+        { "left": "broaden", "right": "mở rộng", "meaningVi": "broaden your horizons", "exampleEn": "Reading widely broadens your knowledge." },
+        { "left": "keep up with", "right": "theo kịp", "meaningVi": "keep up with technology", "exampleEn": "Workers must keep up with new technology." },
+        { "left": "enrol", "right": "đăng ký (học)", "meaningVi": "enrol on a course", "exampleEn": "My mother enrolled on an online course last month." },
+        { "left": "motivation", "right": "động lực", "meaningVi": "lack motivation", "exampleEn": "Setting small goals keeps your motivation high." }
+      ]
+    },
+    {
+      "id": "tv3b-03",
+      "type": "context_fill",
+      "question": "Technology changes so fast that many workers struggle to ______ it.",
+      "options": ["make a living", "take on", "recruit", "keep up with"],
+      "answerIndex": 3,
+      "sentenceCompleted": "Technology changes so fast that many workers struggle to keep up with it.",
+      "sentenceVi": "Công nghệ thay đổi nhanh đến mức nhiều người lao động khó theo kịp.",
+      "explanationVi": "'keep up with something' = theo kịp tốc độ thay đổi của điều gì.",
+      "whyWrong": {
+        "0": "'make a living' nghĩa là \"kiếm sống\", không hợp nghĩa câu này.",
+        "1": "'take on' nghĩa là \"đảm nhận (việc, trách nhiệm)\", không hợp nghĩa câu này.",
+        "2": "'recruit' nghĩa là \"tuyển dụng\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "tv3b-04",
+      "type": "context_fill",
+      "question": "Studying abroad can ______ your horizons and make you more independent.",
+      "options": ["enrol", "recruit", "broaden", "replace"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Studying abroad can broaden your horizons and make you more independent.",
+      "sentenceVi": "Du học có thể mở rộng tầm nhìn và giúp bạn tự lập hơn.",
+      "explanationVi": "Collocation hay ra thi: 'broaden one's horizons' = mở mang tầm nhìn.",
+      "whyWrong": {
+        "0": "'enrol' nghĩa là \"đăng ký (học)\", không hợp nghĩa câu này.",
+        "1": "'recruit' nghĩa là \"tuyển dụng\", không hợp nghĩa câu này.",
+        "3": "'replace' nghĩa là \"thay thế\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "tv3b-05",
+      "type": "word_form_mcq",
+      "question": "Only ______ applicants will be invited to the interview.",
+      "options": ["qualify", "qualification", "qualified", "qualifies"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Only qualified applicants will be invited to the interview.",
+      "sentenceVi": "Chỉ những ứng viên đủ trình độ mới được mời phỏng vấn.",
+      "explanationVi": "Trước danh từ 'applicants' cần tính từ -> 'qualified' (đủ điều kiện, đủ trình độ).",
+      "whyWrong": {
+        "0": "'qualify' là động từ.",
+        "1": "'qualification' là danh từ (bằng cấp).",
+        "3": "'qualifies' là động từ đã chia, không đứng trước danh từ để bổ nghĩa."
+      }
+    },
+    {
+      "id": "tv3b-06",
+      "type": "word_form_mcq",
+      "question": "One advantage of online learning is its ______.",
+      "options": ["flexible", "flexibly", "flexibility", "inflexible"],
+      "answerIndex": 2,
+      "sentenceCompleted": "One advantage of online learning is its flexibility.",
+      "sentenceVi": "Một ưu điểm của học trực tuyến là tính linh hoạt.",
+      "explanationVi": "Sau tính từ sở hữu 'its' cần danh từ -> 'flexibility'.",
+      "whyWrong": {
+        "0": "'flexible' là tính từ.",
+        "1": "'flexibly' là trạng từ.",
+        "3": "'inflexible' là tính từ, lại trái nghĩa với 'advantage'."
+      }
+    },
+    {
+      "id": "tv3b-07",
+      "type": "collocation_phrasal",
+      "question": "After two years, she was asked to ______ the role of team leader.",
+      "options": ["take on", "take off", "take after", "take in"],
+      "answerIndex": 0,
+      "sentenceCompleted": "After two years, she was asked to take on the role of team leader.",
+      "sentenceVi": "Sau hai năm, cô ấy được đề nghị đảm nhận vai trò trưởng nhóm.",
+      "explanationVi": "'take on + role/responsibility' = đảm nhận.",
+      "whyWrong": {
+        "1": "'take off' = cất cánh, cởi ra.",
+        "2": "'take after' = giống (người thân trong gia đình).",
+        "3": "'take in' = hấp thụ, hiểu, cho ở nhờ."
+      }
+    },
+    {
+      "id": "tv3b-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'tiếp thu, đạt được'",
+      "hintFirstLetter": "a______",
+      "answer": "acquire",
+      "acceptVariants": ["acquire"],
+      "sentenceCompleted": "You can acquire new skills at any age.",
+      "sentenceVi": "Bạn có thể tiếp thu kỹ năng mới ở mọi lứa tuổi.",
+      "explanationVi": "acquire (/əˈkwaɪə/) = tiếp thu, đạt được."
+    },
+    {
+      "id": "tv3b-09",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'lực lượng lao động'",
+      "hintFirstLetter": "w________",
+      "answer": "workforce",
+      "acceptVariants": ["workforce"],
+      "sentenceCompleted": "Many graduates enter the workforce every year.",
+      "sentenceVi": "Mỗi năm có nhiều sinh viên tốt nghiệp gia nhập lực lượng lao động.",
+      "explanationVi": "workforce (/ˈwɜːk.fɔːs/) = lực lượng lao động."
+    }
+  ],
+  "grammar": {
+    "id": "thpt-g-concession-inversion",
+    "title": "Mệnh đề / Cụm từ nhượng bộ & Đảo ngữ cơ bản",
+    "summary": "Nhượng bộ (mặc dù): nhìn ngay sau chỗ trống xem là MỆNH ĐỀ hay CỤM DANH TỪ. Đảo ngữ: khi từ phủ định hoặc 'Only' đứng đầu câu, đưa trợ động từ lên trước chủ ngữ.",
+    "whenToUse": [
+      {
+        "type": "Although / Though / Even though + S + V",
+        "rule": "Theo sau là một mệnh đề đầy đủ chủ ngữ và động từ.",
+        "exampleEn": "Although the job is demanding, she enjoys it.",
+        "exampleVi": "Mặc dù công việc vất vả, cô ấy vẫn thích nó."
+      },
+      {
+        "type": "Despite / In spite of + N / V-ing",
+        "rule": "Theo sau là danh từ, cụm danh từ hoặc V-ing. Chỉ 'in spite' mới đi với 'of'.",
+        "exampleEn": "Despite his lack of experience, he got the job.",
+        "exampleVi": "Dù thiếu kinh nghiệm, anh ấy vẫn được nhận."
+      },
+      {
+        "type": "Đảo ngữ với từ phủ định đứng đầu câu",
+        "rule": "Never / Rarely / Seldom / Not only + trợ động từ + S + V.",
+        "exampleEn": "Not only does she work full-time, but she also studies at night.",
+        "exampleVi": "Cô ấy không chỉ đi làm toàn thời gian mà còn học buổi tối."
+      },
+      {
+        "type": "Đảo ngữ với Only",
+        "rule": "Only then / Only after + N / Only by + V-ing / Only when + S + V: đảo ngữ ở MỆNH ĐỀ CHÍNH.",
+        "exampleEn": "Only by practising every day can you improve your skills.",
+        "exampleVi": "Chỉ bằng cách luyện tập mỗi ngày bạn mới có thể nâng cao kỹ năng."
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng 'Despite of' và KHÔNG dùng 'but' cùng 'although'",
+        "explanation": "'despite' đứng một mình; đã có 'although' thì vế sau không thêm 'but'.",
+        "wrong": "Despite of the rain, they came. / Although he is young, but he is skilled.",
+        "right": "Despite the rain, they came. / Although he is young, he is skilled."
+      },
+      {
+        "rule": "KHÔNG đảo ngữ ngay sau 'Only when'",
+        "explanation": "Vế đứng ngay sau 'when' giữ trật tự bình thường, đảo ngữ nằm ở vế sau.",
+        "wrong": "Only when did he fail he realised his mistake.",
+        "right": "Only when he failed did he realise his mistake."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "tg3b-01",
+        "type": "multiple_choice",
+        "question": "______ his lack of formal qualifications, he has become a successful chef.",
+        "options": ["Although", "Despite", "Because", "In spite"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Despite his lack of formal qualifications, he has become a successful chef.",
+        "sentenceVi": "Dù không có bằng cấp chính quy, anh ấy đã trở thành đầu bếp thành công.",
+        "explanationVi": "Sau chỗ trống là cụm danh từ ('his lack of...') và nghĩa nhượng bộ -> 'Despite'.",
+        "whyWrong": {
+          "0": "'Although' đi với mệnh đề có đủ chủ ngữ và động từ.",
+          "2": "'Because' chỉ nguyên nhân và phải đi với mệnh đề.",
+          "3": "Thiếu 'of': phải là 'In spite of'."
+        }
+      },
+      {
+        "id": "tg3b-02",
+        "type": "multiple_choice",
+        "question": "______ the salary is not high, many people find teaching rewarding.",
+        "options": ["Despite", "In spite of", "Although", "However"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Although the salary is not high, many people find teaching rewarding.",
+        "sentenceVi": "Mặc dù lương không cao, nhiều người thấy nghề dạy học rất đáng làm.",
+        "explanationVi": "Sau chỗ trống là mệnh đề 'the salary is not high' -> 'Although'.",
+        "whyWrong": {
+          "0": "'Despite' đi với danh từ hoặc V-ing, không đi với mệnh đề.",
+          "1": "'In spite of' đi với danh từ hoặc V-ing.",
+          "3": "'However' không nối hai mệnh đề trong cùng một câu theo cách này."
+        }
+      },
+      {
+        "id": "tg3b-03",
+        "type": "multiple_choice",
+        "question": "Never before ______ so many opportunities to learn online.",
+        "options": ["people have had", "have people had", "people had", "did people had"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Never before have people had so many opportunities to learn online.",
+        "sentenceVi": "Chưa bao giờ con người có nhiều cơ hội học trực tuyến đến vậy.",
+        "explanationVi": "'Never before' đứng đầu câu -> đảo trợ động từ 'have' lên trước chủ ngữ 'people'.",
+        "whyWrong": {
+          "0": "Chưa đảo ngữ.",
+          "2": "Chưa đảo ngữ.",
+          "3": "Sau 'did' phải là động từ nguyên mẫu 'have', không phải 'had'."
+        }
+      },
+      {
+        "id": "tg3b-04",
+        "type": "multiple_choice",
+        "question": "Only by updating their skills ______ their jobs in the future.",
+        "options": ["workers can keep", "can workers keep", "workers keep", "do workers can keep"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Only by updating their skills can workers keep their jobs in the future.",
+        "sentenceVi": "Chỉ bằng cách cập nhật kỹ năng, người lao động mới giữ được việc trong tương lai.",
+        "explanationVi": "'Only by + V-ing' đứng đầu câu -> đảo ngữ mệnh đề chính: 'can workers keep'.",
+        "whyWrong": {
+          "0": "Chưa đảo 'can' lên trước chủ ngữ.",
+          "2": "Thiếu trợ động từ đảo lên trước.",
+          "3": "Không dùng đồng thời 'do' và 'can'."
+        }
+      },
+      {
+        "id": "tg3b-05",
+        "type": "sentence_rewrite",
+        "question": "Chọn câu viết lại đúng nghĩa nhất cho: 'She not only speaks English but also writes code.'",
+        "options": [
+          "Not only she speaks English but she also writes code.",
+          "Not only does she speak English, but she also writes code.",
+          "Not only does she speaks English, but she also writes code.",
+          "Not only speaks she English, but she also writes code."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "Not only does she speak English, but she also writes code.",
+        "sentenceVi": "Cô ấy không chỉ nói tiếng Anh mà còn viết code.",
+        "explanationVi": "Not only + trợ động từ + S + V nguyên mẫu, but S + also + V.",
+        "whyWrong": {
+          "0": "Chưa đảo ngữ sau 'Not only'.",
+          "2": "Sau 'does' động từ phải ở nguyên mẫu: 'speak'.",
+          "3": "Động từ thường không tự đảo lên trước, cần mượn 'does'."
+        }
+      }
+    ]
+  },
+  "examPractice": {
+    "noticeCloze": {
+      "title": "Dạng 1: Đọc điền Thông báo (6 câu - Mức 7.5 - 8.0đ)",
+      "passage": "CAREER DAY: FIND YOUR FUTURE\nAre you unsure about your career path? Join our Career Day, an event (1) ______ for Grade 12 students, this Saturday at the main hall. You will have the chance to meet professionals (2) ______ in technology, healthcare and tourism.\nIn the morning, experts will give advice (3) ______ how to write an impressive CV. In the afternoon, you can take (4) ______ in a practice interview and receive feedback immediately. (5) ______ the event is free, seats are limited, so please register early. Do not miss this (6) ______ opportunity to prepare for the workforce!",
+      "questions": [
+        {
+          "number": 1,
+          "options": ["designing", "designed", "to design", "designs"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Join our Career Day, an event designed for Grade 12 students, this Saturday at the main hall.",
+          "sentenceVi": "Hãy tham gia Ngày hội Hướng nghiệp, sự kiện được thiết kế cho học sinh lớp 12, vào thứ Bảy này tại hội trường chính.",
+          "explanationVi": "Rút gọn mệnh đề quan hệ bị động: 'which is designed' -> 'designed'.",
+          "whyWrong": {
+            "0": "'designing' mang nghĩa chủ động, sự kiện không tự thiết kế.",
+            "2": "'to design' chỉ mục đích, không hợp nghĩa.",
+            "3": "'designs' là động từ chia thì, làm câu thừa động từ."
+          }
+        },
+        {
+          "number": 2,
+          "options": ["worked", "work", "working", "to work"],
+          "answerIndex": 2,
+          "sentenceCompleted": "You will have the chance to meet professionals working in technology, healthcare and tourism.",
+          "sentenceVi": "Bạn sẽ có cơ hội gặp những người làm nghề trong lĩnh vực công nghệ, y tế và du lịch.",
+          "explanationVi": "Rút gọn mệnh đề quan hệ chủ động: 'who work' -> 'working'.",
+          "whyWrong": {
+            "0": "'worked' mang nghĩa bị động khi rút gọn.",
+            "1": "'work' là động từ chia thì, làm câu thừa động từ.",
+            "3": "'to work' chỉ mục đích, không hợp nghĩa."
+          }
+        },
+        {
+          "number": 3,
+          "options": ["on", "for", "at", "with"],
+          "answerIndex": 0,
+          "sentenceCompleted": "In the morning, experts will give advice on how to write an impressive CV.",
+          "sentenceVi": "Buổi sáng, các chuyên gia sẽ tư vấn cách viết một CV ấn tượng.",
+          "explanationVi": "'advice on/about something' = lời khuyên về điều gì.",
+          "whyWrong": {
+            "1": "'advice for' + người nhận, không đi với 'how to'.",
+            "2": "'advice' không đi với 'at'.",
+            "3": "'advice' không đi với 'with'."
+          }
+        },
+        {
+          "number": 4,
+          "options": ["place", "part", "advantage", "notice"],
+          "answerIndex": 1,
+          "sentenceCompleted": "In the afternoon, you can take part in a practice interview and receive feedback immediately.",
+          "sentenceVi": "Buổi chiều, bạn có thể tham gia phỏng vấn thử và nhận góp ý ngay.",
+          "explanationVi": "'take part in' = tham gia.",
+          "whyWrong": {
+            "0": "'take place' = diễn ra, chủ ngữ là sự kiện.",
+            "2": "'take advantage' đi với 'of', không đi với 'in'.",
+            "3": "'take notice' đi với 'of', không đi với 'in'."
+          }
+        },
+        {
+          "number": 5,
+          "options": ["Despite", "Because", "Although", "In spite of"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Although the event is free, seats are limited, so please register early.",
+          "sentenceVi": "Mặc dù sự kiện miễn phí, số chỗ có hạn, nên hãy đăng ký sớm.",
+          "explanationVi": "Theo sau là mệnh đề 'the event is free' và hai vế tương phản -> 'Although'.",
+          "whyWrong": {
+            "0": "'Despite' đi với danh từ hoặc V-ing.",
+            "1": "'Because' chỉ nguyên nhân, không hợp nghĩa.",
+            "3": "'In spite of' đi với danh từ hoặc V-ing."
+          }
+        },
+        {
+          "number": 6,
+          "options": ["value", "valuably", "valuation", "valuable"],
+          "answerIndex": 3,
+          "sentenceCompleted": "Do not miss this valuable opportunity to prepare for the workforce!",
+          "sentenceVi": "Đừng bỏ lỡ cơ hội quý giá này để chuẩn bị bước vào thị trường lao động!",
+          "explanationVi": "Trước danh từ 'opportunity' cần tính từ -> 'valuable' (quý giá).",
+          "whyWrong": {
+            "0": "'value' là danh từ hoặc động từ.",
+            "1": "'valuably' là trạng từ.",
+            "2": "'valuation' là danh từ (sự định giá)."
+          }
+        }
+      ]
+    },
+    "arrangement": {
+      "title": "Dạng 3: Sắp xếp đoạn văn logic (Mức 7.5 - 8.5+)",
+      "items": [
+        {
+          "id": "arr3b-01",
+          "instruction": "Sắp xếp các câu sau thành một đoạn văn hoàn chỉnh về học tập suốt đời:",
+          "sentences": {
+            "a": "As a result, a degree earned today may not be enough for the jobs of tomorrow.",
+            "b": "Lifelong learning has become a necessity rather than a choice.",
+            "c": "Fortunately, online courses now allow people to study at their own pace.",
+            "d": "The main reason is that technology is changing the way we work.",
+            "e": "By making good use of them, workers of any age can acquire the skills they need."
+          },
+          "options": ["b - d - a - c - e", "b - a - d - c - e", "d - b - c - a - e", "b - c - e - d - a"],
+          "answerIndex": 0,
+          "explanationVi": "Câu chủ đề (b) -> lý do chính 'The main reason' (d) -> hệ quả 'As a result' (a) -> tin tốt 'Fortunately, online courses' (c) -> 'them' thay cho 'online courses' và kết đoạn (e)."
+        }
+      ]
+    },
+    "clozeText": {
+      "title": "Dạng 4: Đọc điền khuyết đoạn văn (5 câu - Mức 8.0đ)",
+      "passage": "The world of work is changing faster than ever before. Many routine jobs (1) ______ by machines, while new ones, such as data analysts and app designers, are appearing every year. Young people (2) ______ want to succeed in this environment need more than good exam results.\nEmployers today look for candidates with strong soft skills. Communication, teamwork and problem-solving are difficult for robots to copy; (3) ______, they have become more valuable. In addition, workers must be willing to (4) ______ up with new technology throughout their careers.\nNot only (5) ______ people stay employed, but it also gives them confidence and a sense of purpose. In other words, learning should not stop on graduation day.",
+      "questions": [
+        {
+          "number": 1,
+          "options": ["are replacing", "are being replaced", "have replaced", "replace"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Many routine jobs are being replaced by machines, while new ones are appearing every year.",
+          "sentenceVi": "Nhiều công việc lặp đi lặp lại đang bị máy móc thay thế, trong khi những việc mới xuất hiện mỗi năm.",
+          "explanationVi": "Có 'by machines' -> bị động; việc đang diễn ra -> 'are being + V3'.",
+          "whyWrong": {
+            "0": "Chủ động: công việc không tự thay thế máy móc.",
+            "2": "Chủ động, sai nghĩa.",
+            "3": "Chủ động, sai nghĩa."
+          }
+        },
+        {
+          "number": 2,
+          "options": ["which", "whose", "who", "whom"],
+          "answerIndex": 2,
+          "sentenceCompleted": "Young people who want to succeed in this environment need more than good exam results.",
+          "sentenceVi": "Những người trẻ muốn thành công trong môi trường này cần nhiều hơn là điểm thi tốt.",
+          "explanationVi": "'Young people' là người, cần chủ ngữ cho động từ 'want' -> 'who'.",
+          "whyWrong": {
+            "0": "'which' chỉ vật.",
+            "1": "Sau 'whose' phải là danh từ.",
+            "3": "'whom' làm tân ngữ."
+          }
+        },
+        {
+          "number": 3,
+          "options": ["however", "therefore", "otherwise", "for example"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Communication, teamwork and problem-solving are difficult for robots to copy; therefore, they have become more valuable.",
+          "sentenceVi": "Giao tiếp, làm việc nhóm và giải quyết vấn đề là những thứ robot khó bắt chước; vì vậy chúng trở nên giá trị hơn.",
+          "explanationVi": "Vế sau là KẾT QUẢ của vế trước -> 'therefore' (vì vậy).",
+          "whyWrong": {
+            "0": "'however' chỉ sự tương phản, hai vế ở đây không trái ngược.",
+            "2": "'otherwise' = nếu không thì, không hợp nghĩa.",
+            "3": "'for example' đưa ví dụ, vế sau không phải ví dụ."
+          }
+        },
+        {
+          "number": 4,
+          "options": ["keep", "put", "come", "get"],
+          "answerIndex": 0,
+          "sentenceCompleted": "In addition, workers must be willing to keep up with new technology throughout their careers.",
+          "sentenceVi": "Ngoài ra, người lao động phải sẵn sàng theo kịp công nghệ mới trong suốt sự nghiệp.",
+          "explanationVi": "'keep up with' = theo kịp.",
+          "whyWrong": {
+            "1": "'put up with' = chịu đựng.",
+            "2": "'come up with' = nghĩ ra (ý tưởng).",
+            "3": "'get up' = thức dậy, không đi với 'with' theo nghĩa này."
+          }
+        },
+        {
+          "number": 5,
+          "options": ["lifelong learning helps", "does lifelong learning help", "lifelong learning does help", "does lifelong learning helps"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Not only does lifelong learning help people stay employed, but it also gives them confidence and a sense of purpose.",
+          "sentenceVi": "Học tập suốt đời không chỉ giúp con người giữ được việc làm mà còn mang lại sự tự tin và mục đích sống.",
+          "explanationVi": "'Not only' đứng đầu câu -> đảo ngữ: does + S + V nguyên mẫu.",
+          "whyWrong": {
+            "0": "Chưa đảo ngữ.",
+            "2": "Trợ động từ 'does' phải đứng trước chủ ngữ.",
+            "3": "Sau 'does' động từ phải ở nguyên mẫu 'help'."
+          }
+        }
+      ]
+    },
+    "readingShort": {
+      "title": "Dạng 5: Đọc hiểu chuẩn 8+ (Có đối chiếu bằng chứng)",
+      "passage": "For decades, a university degree was considered the only safe route to a good career. This belief is slowly changing. In many countries, vocational schools report growing numbers of applicants, and some companies have removed degree requirements from their job advertisements. What they want instead is proof that a candidate can actually do the work.\n\nSupporters of vocational training point out that students gain hands-on experience and start earning earlier. Apprentices, for example, are paid while they learn, so they usually finish their training without heavy debts. Nevertheless, critics argue that narrow technical skills can quickly become outdated. A worker who is trained to operate one machine may be in trouble when that machine disappears.\n\nPerhaps the real question is not which route is better, but whether learning continues afterwards. Whatever path they choose, young people who keep acquiring new skills are far more likely to thrive than those who rely solely on what they learnt at eighteen.",
+      "questions": [
+        {
+          "number": 1,
+          "skill": "Main Idea (Ý chính)",
+          "question": "What is the best title for the passage?",
+          "options": [
+            "Why Universities Should Be Closed",
+            "How to Become an Apprentice",
+            "Degree or Vocational Training: Learning Must Go On",
+            "The Disappearance of Old Machines"
+          ],
+          "answerIndex": 2,
+          "evidenceQuote": "Perhaps the real question is not which route is better, but whether learning continues afterwards.",
+          "explanationVi": "Bài so sánh hai con đường rồi kết luận điều quan trọng là tiếp tục học -> đáp án C bao quát cả ba đoạn.",
+          "whyWrong": {
+            "0": "Bài không đề nghị đóng cửa trường đại học.",
+            "1": "Học việc chỉ là ví dụ ở đoạn 2, bài không hướng dẫn cách trở thành người học việc.",
+            "3": "Máy móc biến mất chỉ là một ví dụ nhỏ."
+          }
+        },
+        {
+          "number": 2,
+          "skill": "Detail (Thông tin chi tiết)",
+          "question": "According to paragraph 2, why do apprentices usually finish their training without heavy debts?",
+          "options": [
+            "Their parents pay for the training.",
+            "They receive money while learning.",
+            "Their courses are very short.",
+            "They get loans from companies."
+          ],
+          "answerIndex": 1,
+          "evidenceQuote": "Apprentices, for example, are paid while they learn, so they usually finish their training without heavy debts.",
+          "explanationVi": "'are paid while they learn' = được trả lương khi đang học -> đáp án B.",
+          "whyWrong": {
+            "0": "Bài không nhắc đến bố mẹ.",
+            "2": "Bài không nói về độ dài khóa học.",
+            "3": "Bài không nói đến việc vay tiền công ty."
+          }
+        },
+        {
+          "number": 3,
+          "skill": "Vocabulary in Context (Từ trái nghĩa)",
+          "question": "The word 'outdated' in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": ["old-fashioned", "modern", "useless", "expensive"],
+          "answerIndex": 1,
+          "evidenceQuote": "Nevertheless, critics argue that narrow technical skills can quickly become outdated.",
+          "explanationVi": "'outdated' = lỗi thời -> trái nghĩa là 'modern' (hiện đại). Đọc kỹ đề: hỏi OPPOSITE.",
+          "whyWrong": {
+            "0": "'old-fashioned' là từ ĐỒNG nghĩa, bẫy thường gặp.",
+            "2": "'useless' = vô dụng, không phải trái nghĩa.",
+            "3": "'expensive' = đắt, không liên quan."
+          }
+        },
+        {
+          "number": 4,
+          "skill": "Reference (Quy chiếu đại từ)",
+          "question": "The word 'they' in paragraph 1 refers to ______.",
+          "options": ["vocational schools", "applicants", "some companies", "job advertisements"],
+          "answerIndex": 2,
+          "evidenceQuote": "What they want instead is proof that a candidate can actually do the work.",
+          "explanationVi": "Bên muốn có bằng chứng về năng lực của ứng viên là các công ty vừa bỏ yêu cầu bằng cấp -> 'some companies'.",
+          "whyWrong": {
+            "0": "Trường nghề không phải bên tuyển ứng viên.",
+            "1": "'applicants' là người nộp đơn, không phải bên đưa ra yêu cầu.",
+            "3": "'job advertisements' là vật, không thể 'want'."
+          }
+        },
+        {
+          "number": 5,
+          "skill": "Inference (Suy luận - Câu phân loại 8+)",
+          "question": "With which statement would the author most probably agree?",
+          "options": [
+            "A university degree guarantees lifelong success.",
+            "Vocational training is a waste of time.",
+            "What you learn at eighteen is enough for your whole career.",
+            "Continuing to learn matters more than the route you choose."
+          ],
+          "answerIndex": 3,
+          "evidenceQuote": "Whatever path they choose, young people who keep acquiring new skills are far more likely to thrive than those who rely solely on what they learnt at eighteen.",
+          "explanationVi": "Đoạn cuối thể hiện quan điểm tác giả: dù chọn con đường nào, tiếp tục học mới quyết định -> đáp án D.",
+          "whyWrong": {
+            "0": "Trái với đoạn 1: niềm tin vào tấm bằng đang thay đổi.",
+            "1": "Đoạn 2 nêu cả lợi ích của đào tạo nghề.",
+            "2": "Trái với câu cuối bài."
+          }
+        }
+      ]
+    }
+  }
+}

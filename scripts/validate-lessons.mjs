@@ -4,10 +4,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { createCoverageChecker } from "./lib/word-coverage.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [];
 const seenIds = new Map();
+let supportCount = 0;
 
 const norm = (s) => String(s).trim().toLowerCase().replace(/\s+/g, " ");
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), "utf-8"));
@@ -98,6 +100,21 @@ function checkUnit(file) {
     if (card.ipa && !/^\/.+\/$/.test(card.ipa)) fail(file, card.id, `IPA sai định dạng: ${card.ipa}`);
   }
 
+  const supportSeen = new Set();
+  for (const w of unit.supportVocabulary ?? []) {
+    const where = `từ cần biết "${w.word}"`;
+    for (const key of ["word", "ipa", "partOfSpeech", "meaningVi", "exampleEn"]) {
+      if (!w[key]) fail(file, where, `thiếu ${key}`);
+    }
+    if (w.ipa && !/^\/.+\/$/.test(w.ipa)) fail(file, where, `IPA sai định dạng: ${w.ipa}`);
+    if (!["vocabulary", "grammar", "speaking", "exam"].includes(w.section)) {
+      fail(file, where, `section không hợp lệ: ${w.section}`);
+    }
+    if (supportSeen.has(norm(w.word))) fail(file, where, "bị trùng trong bài");
+    supportSeen.add(norm(w.word));
+    supportCount++;
+  }
+
   for (const ex of unit.vocabularyExercises ?? []) checkExercise(file, ex);
   for (const ex of unit.grammar?.exercises ?? []) checkExercise(file, ex);
 
@@ -144,8 +161,22 @@ function checkUnit(file) {
   return unit;
 }
 
+function checkSupportCount(meta, unit) {
+  const actual = unit.supportVocabulary?.length ?? 0;
+  if (actual !== meta.supportCount) {
+    fail(meta.dataFile, "unit", `có ${actual} từ cần biết nhưng roadmap ghi ${meta.supportCount}`);
+  }
+}
+
+// Mọi từ trong câu của bài phải có ở danh sách từ của bài đó hoặc của một bài trước.
+function checkWordCoverage(file, unit, findUntaughtWords) {
+  const missing = findUntaughtWords(unit);
+  if (missing.length > 0) fail(file, "từ chưa dạy", `thêm vào supportVocabulary: ${missing.join(", ")}`);
+}
+
 // Lộ trình Đi làm: file tồn tại, id khớp, số từ vựng khớp.
 const worker = readJson("data/worker/roadmap.json");
+const workerCoverage = createCoverageChecker();
 for (const stage of worker.stages) {
   for (const u of stage.units) {
     if (!fs.existsSync(path.join(ROOT, u.dataFile))) {
@@ -154,6 +185,8 @@ for (const stage of worker.stages) {
     }
     const unit = checkUnit(u.dataFile);
     if (unit.unitId !== u.id) fail(u.dataFile, "unit", `unitId "${unit.unitId}" khác roadmap "${u.id}"`);
+    checkSupportCount(u, unit);
+    checkWordCoverage(u.dataFile, unit, workerCoverage);
     if (unit.stage !== stage.stage) fail(u.dataFile, "unit", `stage ${unit.stage} khác roadmap ${stage.stage}`);
     if ((unit.vocabulary?.length ?? 0) !== u.vocabCount) {
       fail(u.dataFile, "unit", `có ${unit.vocabulary?.length ?? 0} từ vựng nhưng roadmap ghi ${u.vocabCount}`);
@@ -161,16 +194,26 @@ for (const stage of worker.stages) {
   }
 }
 
-// Lộ trình THPT: file tồn tại, level khớp.
+// Lộ trình THPT: file tồn tại, id và level khớp, số từ vựng khớp.
 const thpt = readJson("data/thpt/roadmap.json");
+const thptCoverage = createCoverageChecker();
 for (const lv of thpt.levels) {
-  if (!fs.existsSync(path.join(ROOT, lv.dataFile))) {
-    fail("data/thpt/roadmap.json", `level ${lv.level}`, `không tìm thấy ${lv.dataFile}`);
-    continue;
+  if (!lv.units?.length) fail("data/thpt/roadmap.json", `level ${lv.level}`, "chưa có bài học nào");
+  for (const u of lv.units ?? []) {
+    if (!fs.existsSync(path.join(ROOT, u.dataFile))) {
+      fail("data/thpt/roadmap.json", u.id, `không tìm thấy ${u.dataFile}`);
+      continue;
+    }
+    const unit = checkUnit(u.dataFile);
+    if (unit.unitId !== u.id) fail(u.dataFile, "unit", `unitId "${unit.unitId}" khác roadmap "${u.id}"`);
+    checkSupportCount(u, unit);
+    checkWordCoverage(u.dataFile, unit, thptCoverage);
+    if (unit.level !== lv.level) fail(u.dataFile, "unit", `level ${unit.level} khác roadmap ${lv.level}`);
+    if ((unit.vocabulary?.length ?? 0) !== u.vocabCount) {
+      fail(u.dataFile, "unit", `có ${unit.vocabulary?.length ?? 0} từ vựng nhưng roadmap ghi ${u.vocabCount}`);
+    }
+    if (lv.focusExamTypes.includes("full_mock_exam_40q")) checkFullMockExam(u.dataFile, unit);
   }
-  const unit = checkUnit(lv.dataFile);
-  if (unit.level !== lv.level) fail(lv.dataFile, "unit", `level ${unit.level} khác roadmap ${lv.level}`);
-  if (lv.focusExamTypes.includes("full_mock_exam_40q")) checkFullMockExam(lv.dataFile, unit);
 }
 
 // Đề thi thử đầy đủ: đúng số câu từng dạng theo examFormat và đánh số liên tục 1..N.
@@ -204,4 +247,6 @@ if (errors.length > 0) {
   for (const e of errors) console.error(` - ${e}`);
   process.exit(1);
 }
-console.log(`OK: ${seenIds.size} mục (từ vựng, bài tập, hội thoại) hợp lệ, không có lỗi.`);
+console.log(
+  `OK: ${seenIds.size} mục (từ vựng, bài tập, hội thoại) và ${supportCount} từ cần biết hợp lệ, không có lỗi.`
+);

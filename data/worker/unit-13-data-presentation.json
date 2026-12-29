@@ -1,0 +1,615 @@
+{
+  "unitId": "worker-u13",
+  "track": "worker_fast_track",
+  "stage": 5,
+  "level": "B1",
+  "title": "Trình bày số liệu & Báo cáo",
+  "estimatedMinutes": 35,
+  "learningGoal": "Nắm 20 từ vựng về số liệu, mô tả được biểu đồ tăng giảm, và so sánh kết quả bằng so sánh hơn, so sánh nhất và as ... as.",
+  "vocabulary": [
+    {
+      "id": "w13-chart",
+      "word": "chart",
+      "ipa": "/tʃɑːrt/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "biểu đồ",
+      "collocations": ["a bar chart", "a pie chart"],
+      "exampleEn": "This chart shows our sales last year.",
+      "exampleVi": "Biểu đồ này cho thấy doanh số năm ngoái của chúng ta.",
+      "audioFile": "audio/worker/u13/chart.mp3"
+    },
+    {
+      "id": "w13-figure",
+      "word": "figure",
+      "ipa": "/ˈfɪɡ.jər/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "con số, số liệu",
+      "collocations": ["sales figures", "the latest figures"],
+      "exampleEn": "These figures are from the finance team.",
+      "exampleVi": "Những số liệu này đến từ nhóm tài chính.",
+      "audioFile": "audio/worker/u13/figure.mp3"
+    },
+    {
+      "id": "w13-increase",
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "tăng",
+      "collocations": ["increase by 10%", "increase sales"],
+      "exampleEn": "Sales increased by 10% in March.",
+      "exampleVi": "Doanh số tăng 10% trong tháng Ba.",
+      "audioFile": "audio/worker/u13/increase.mp3"
+    },
+    {
+      "id": "w13-decrease",
+      "word": "decrease",
+      "ipa": "/dɪˈkriːs/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "giảm",
+      "collocations": ["decrease by 5%", "decrease costs"],
+      "exampleEn": "Our costs decreased last month.",
+      "exampleVi": "Chi phí của chúng ta đã giảm tháng trước.",
+      "audioFile": "audio/worker/u13/decrease.mp3"
+    },
+    {
+      "id": "w13-revenue",
+      "word": "revenue",
+      "ipa": "/ˈrev.ə.nuː/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "doanh thu",
+      "collocations": ["total revenue", "monthly revenue"],
+      "exampleEn": "Our revenue was higher than last year.",
+      "exampleVi": "Doanh thu của chúng ta cao hơn năm ngoái.",
+      "audioFile": "audio/worker/u13/revenue.mp3"
+    },
+    {
+      "id": "w13-profit",
+      "word": "profit",
+      "ipa": "/ˈprɑː.fɪt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "lợi nhuận",
+      "collocations": ["make a profit", "net profit"],
+      "exampleEn": "The company made a small profit.",
+      "exampleVi": "Công ty có một khoản lợi nhuận nhỏ.",
+      "audioFile": "audio/worker/u13/profit.mp3"
+    },
+    {
+      "id": "w13-cost",
+      "word": "cost",
+      "ipa": "/kɔːst/",
+      "pos": "noun / verb",
+      "level": "A2",
+      "meaningVi": "chi phí; có giá",
+      "collocations": ["reduce costs", "shipping cost"],
+      "exampleEn": "Shipping costs are rising.",
+      "exampleVi": "Chi phí vận chuyển đang tăng.",
+      "audioFile": "audio/worker/u13/cost.mp3"
+    },
+    {
+      "id": "w13-percentage",
+      "word": "percentage",
+      "ipa": "/pərˈsen.tɪdʒ/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "tỷ lệ phần trăm",
+      "collocations": ["a high percentage of", "a small percentage"],
+      "exampleEn": "A high percentage of users are under 30.",
+      "exampleVi": "Tỷ lệ lớn người dùng dưới 30 tuổi.",
+      "audioFile": "audio/worker/u13/percentage.mp3"
+    },
+    {
+      "id": "w13-quarter",
+      "word": "quarter",
+      "ipa": "/ˈkwɔːr.tər/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "quý (ba tháng)",
+      "collocations": ["the first quarter", "last quarter"],
+      "exampleEn": "The second quarter was our best.",
+      "exampleVi": "Quý hai là quý tốt nhất của chúng ta.",
+      "audioFile": "audio/worker/u13/quarter.mp3"
+    },
+    {
+      "id": "w13-average",
+      "word": "average",
+      "ipa": "/ˈæv.ər.ɪdʒ/",
+      "pos": "noun / adjective",
+      "level": "B1",
+      "meaningVi": "(mức) trung bình",
+      "collocations": ["on average", "the average price"],
+      "exampleEn": "On average, we get 50 orders a day.",
+      "exampleVi": "Trung bình mỗi ngày chúng ta có 50 đơn hàng.",
+      "audioFile": "audio/worker/u13/average.mp3"
+    },
+    {
+      "id": "w13-compare",
+      "word": "compare",
+      "ipa": "/kəmˈper/",
+      "pos": "verb",
+      "level": "A2",
+      "meaningVi": "so sánh",
+      "collocations": ["compare the results", "compared with last year"],
+      "exampleEn": "Let's compare the two months.",
+      "exampleVi": "Mình so sánh hai tháng này nhé.",
+      "audioFile": "audio/worker/u13/compare.mp3"
+    },
+    {
+      "id": "w13-growth",
+      "word": "growth",
+      "ipa": "/ɡroʊθ/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "sự tăng trưởng",
+      "collocations": ["strong growth", "sales growth"],
+      "exampleEn": "We expect strong growth next year.",
+      "exampleVi": "Chúng ta dự kiến tăng trưởng mạnh trong năm tới.",
+      "audioFile": "audio/worker/u13/growth.mp3"
+    },
+    {
+      "id": "w13-trend",
+      "word": "trend",
+      "ipa": "/trend/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "xu hướng",
+      "collocations": ["a new trend", "an upward trend"],
+      "exampleEn": "The trend is clear: more people buy online.",
+      "exampleVi": "Xu hướng rất rõ: ngày càng nhiều người mua online.",
+      "audioFile": "audio/worker/u13/trend.mp3"
+    },
+    {
+      "id": "w13-steady",
+      "word": "steady",
+      "ipa": "/ˈsted.i/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "ổn định, đều đặn",
+      "collocations": ["steady growth", "stay steady"],
+      "exampleEn": "The number of users is steady.",
+      "exampleVi": "Số người dùng đang ổn định.",
+      "audioFile": "audio/worker/u13/steady.mp3"
+    },
+    {
+      "id": "w13-significant",
+      "word": "significant",
+      "ipa": "/sɪɡˈnɪf.ə.kənt/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "đáng kể",
+      "collocations": ["a significant increase", "a significant change"],
+      "exampleEn": "There was a significant drop in June.",
+      "exampleVi": "Tháng Sáu có một đợt sụt giảm đáng kể.",
+      "audioFile": "audio/worker/u13/significant.mp3"
+    },
+    {
+      "id": "w13-roughly",
+      "word": "roughly",
+      "ipa": "/ˈrʌf.li/",
+      "pos": "adverb",
+      "level": "B2",
+      "meaningVi": "khoảng chừng",
+      "collocations": ["roughly half", "roughly 200 people"],
+      "exampleEn": "Roughly half of our customers are students.",
+      "exampleVi": "Khoảng một nửa khách hàng của chúng ta là sinh viên.",
+      "audioFile": "audio/worker/u13/roughly.mp3"
+    },
+    {
+      "id": "w13-exceed",
+      "word": "exceed",
+      "ipa": "/ɪkˈsiːd/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "vượt quá",
+      "collocations": ["exceed the target", "exceed expectations"],
+      "exampleEn": "We exceeded our target by 5%.",
+      "exampleVi": "Chúng ta vượt mục tiêu 5%.",
+      "audioFile": "audio/worker/u13/exceed.mp3"
+    },
+    {
+      "id": "w13-forecast",
+      "word": "forecast",
+      "ipa": "/ˈfɔːr.kæst/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "dự báo",
+      "collocations": ["a sales forecast", "the forecast for next month"],
+      "exampleEn": "The forecast for next quarter looks good.",
+      "exampleVi": "Dự báo cho quý tới khá khả quan.",
+      "audioFile": "audio/worker/u13/forecast.mp3"
+    },
+    {
+      "id": "w13-highlight",
+      "word": "highlight",
+      "ipa": "/ˈhaɪ.laɪt/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "nhấn mạnh, làm nổi bật",
+      "collocations": ["highlight the main points", "highlight a problem"],
+      "exampleEn": "I want to highlight two important numbers.",
+      "exampleVi": "Tôi muốn nhấn mạnh hai con số quan trọng.",
+      "audioFile": "audio/worker/u13/highlight.mp3"
+    },
+    {
+      "id": "w13-in-conclusion",
+      "word": "in conclusion",
+      "ipa": "/ɪn kənˈkluː.ʒən/",
+      "pos": "phrase",
+      "level": "B1",
+      "meaningVi": "tóm lại, để kết luận",
+      "collocations": ["in conclusion, we should...", "in conclusion, the plan works"],
+      "exampleEn": "In conclusion, this was a good month.",
+      "exampleVi": "Tóm lại, đây là một tháng tốt.",
+      "audioFile": "audio/worker/u13/in-conclusion.mp3"
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"bar","ipa":"/bɑːr/","partOfSpeech":"n","meaningVi":"cột, thanh (bar chart = biểu đồ cột)","section":"vocabulary","exampleEn":"a bar chart"},
+    {"word":"pie","ipa":"/paɪ/","partOfSpeech":"n","meaningVi":"bánh nướng (pie chart = biểu đồ tròn)","section":"vocabulary","exampleEn":"a pie chart"},
+    {"word":"total","ipa":"/ˈtoʊ.təl/","partOfSpeech":"adj/n","meaningVi":"tổng cộng; tổng","section":"vocabulary","exampleEn":"total revenue"},
+    {"word":"net","ipa":"/net/","partOfSpeech":"adj","meaningVi":"ròng, sau khi trừ chi phí","section":"vocabulary","exampleEn":"net profit"},
+    {"word":"shipping","ipa":"/ˈʃɪp.ɪŋ/","partOfSpeech":"n","meaningVi":"việc vận chuyển","section":"vocabulary","exampleEn":"Shipping costs are rising.","exampleVi":"Chi phí vận chuyển đang tăng."},
+    {"word":"rise","ipa":"/raɪz/","partOfSpeech":"v","meaningVi":"tăng lên","pastForm":"rose","section":"vocabulary","exampleEn":"Shipping costs are rising.","exampleVi":"Chi phí vận chuyển đang tăng."},
+    {"word":"upward","ipa":"/ˈʌp.wərd/","partOfSpeech":"adj","meaningVi":"đi lên","section":"vocabulary","exampleEn":"an upward trend"},
+    {"word":"half","ipa":"/hæf/","partOfSpeech":"n","meaningVi":"một nửa","section":"vocabulary","exampleEn":"Roughly half of our customers are students.","exampleVi":"Khoảng một nửa khách hàng của chúng ta là sinh viên."},
+    {"word":"student","ipa":"/ˈstuː.dənt/","partOfSpeech":"n","meaningVi":"sinh viên, học sinh","section":"vocabulary","exampleEn":"Roughly half of our customers are students.","exampleVi":"Khoảng một nửa khách hàng của chúng ta là sinh viên."},
+    {"word":"expectation","ipa":"/ˌek.spekˈteɪ.ʃən/","partOfSpeech":"n","meaningVi":"kỳ vọng","section":"vocabulary","exampleEn":"exceed expectations"},
+    {"word":"unit","ipa":"/ˈjuː.nɪt/","partOfSpeech":"n","meaningVi":"đơn vị, sản phẩm (số lượng)","section":"vocabulary","exampleEn":"Our target is 500 units. If we sell 620, we will ______ the target.","exampleVi":"Mục tiêu là 500 sản phẩm. Nếu bán được 620, chúng ta sẽ vượt mục tiêu."},
+    {"word":"sell","ipa":"/sel/","partOfSpeech":"v","meaningVi":"bán","pastForm":"sold","section":"vocabulary","exampleEn":"The sales ______ says that we will sell more in December.","exampleVi":"Dự báo doanh số cho biết tháng Mười Hai chúng ta sẽ bán được nhiều hơn."},
+    {"word":"spend","ipa":"/spend/","partOfSpeech":"v","meaningVi":"tiêu (tiền); dành (thời gian)","pastForm":"spent","section":"vocabulary","exampleEn":"On ______, each customer spends 20 dollars per order.","exampleVi":"Trung bình mỗi khách hàng chi 20 đô cho một đơn hàng."},
+    {"word":"dollar","ipa":"/ˈdɑː.lər/","partOfSpeech":"n","meaningVi":"đô la","section":"vocabulary","exampleEn":"On ______, each customer spends 20 dollars per order.","exampleVi":"Trung bình mỗi khách hàng chi 20 đô cho một đơn hàng."},
+    {"word":"per","ipa":"/pər/","partOfSpeech":"prep","meaningVi":"mỗi (per month = mỗi tháng)","section":"vocabulary","exampleEn":"On ______, each customer spends 20 dollars per order.","exampleVi":"Trung bình mỗi khách hàng chi 20 đô cho một đơn hàng."},
+    {"word":"expensive","ipa":"/ɪkˈspen.sɪv/","partOfSpeech":"adj","meaningVi":"đắt","section":"grammar","exampleEn":"Plan B is more expensive than Plan A.","exampleVi":"Phương án B đắt hơn phương án A."},
+    {"word":"fast","ipa":"/fæst/","partOfSpeech":"adj","meaningVi":"nhanh","section":"grammar","exampleEn":"Because we offered free delivery. Also, the new website is much faster than the old one.","exampleVi":"Vì mình miễn phí giao hàng. Ngoài ra trang web mới nhanh hơn trang cũ nhiều."},
+    {"word":"shop","ipa":"/ʃɑːp/","partOfSpeech":"n","meaningVi":"cửa hàng","section":"grammar","exampleEn":"July was ______ month of the year for our shop.","exampleVi":"Tháng Bảy là tháng tốt nhất trong năm của cửa hàng."},
+    {"word":"store","ipa":"/stɔːr/","partOfSpeech":"n","meaningVi":"cửa hàng","section":"grammar","exampleEn":"The online store is not as ______ as the main store.","exampleVi":"Cửa hàng online không đông bằng cửa hàng chính."},
+    {"word":"useful","ipa":"/ˈjuːs.fəl/","partOfSpeech":"adj","meaningVi":"hữu ích","section":"grammar","exampleEn":"This app is very useful.","exampleVi":"Ứng dụng này rất hữu ích."},
+    {"word":"cheap","ipa":"/tʃiːp/","partOfSpeech":"adj","meaningVi":"rẻ","section":"speaking","exampleEn":"Roughly 15%. We are looking for a cheaper delivery company.","exampleVi":"Khoảng 15%. Chúng tôi đang tìm một đơn vị giao hàng rẻ hơn."}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "wv13-01",
+      "type": "matching",
+      "instruction": "Ghép từ về tiền và số liệu với nghĩa:",
+      "pairs": [
+        { "left": "revenue", "right": "doanh thu", "meaningVi": "total revenue", "exampleEn": "Our revenue was higher than last year." },
+        { "left": "profit", "right": "lợi nhuận", "meaningVi": "make a profit", "exampleEn": "The company made a small profit." },
+        { "left": "cost", "right": "chi phí; có giá", "meaningVi": "reduce costs", "exampleEn": "Shipping costs are rising." },
+        { "left": "percentage", "right": "tỷ lệ phần trăm", "meaningVi": "a high percentage of", "exampleEn": "A high percentage of users are under 30." },
+        { "left": "average", "right": "(mức) trung bình", "meaningVi": "on average", "exampleEn": "On average, we get 50 orders a day." },
+        { "left": "quarter", "right": "quý (ba tháng)", "meaningVi": "the first quarter", "exampleEn": "The second quarter was our best." }
+      ]
+    },
+    {
+      "id": "wv13-02",
+      "type": "matching",
+      "instruction": "Ghép từ mô tả xu hướng với nghĩa:",
+      "pairs": [
+        { "left": "increase", "right": "tăng", "meaningVi": "increase by 10%", "exampleEn": "Sales increased by 10% in March." },
+        { "left": "decrease", "right": "giảm", "meaningVi": "decrease by 5%", "exampleEn": "Our costs decreased last month." },
+        { "left": "steady", "right": "ổn định, đều đặn", "meaningVi": "steady growth", "exampleEn": "The number of users is steady." },
+        { "left": "significant", "right": "đáng kể", "meaningVi": "a significant increase", "exampleEn": "There was a significant drop in June." },
+        { "left": "roughly", "right": "khoảng chừng", "meaningVi": "roughly half", "exampleEn": "Roughly half of our customers are students." },
+        { "left": "exceed", "right": "vượt quá", "meaningVi": "exceed the target", "exampleEn": "We exceeded our target by 5%." }
+      ]
+    },
+    {
+      "id": "wv13-03",
+      "type": "context_fill",
+      "question": "Sales went from 100 to 200 orders. That is a ______ change!",
+      "options": ["steady", "average", "roughly", "significant"],
+      "answerIndex": 3,
+      "sentenceCompleted": "Sales went from 100 to 200 orders. That is a significant change!",
+      "sentenceVi": "Đơn hàng tăng từ 100 lên 200. Đó là một thay đổi đáng kể!",
+      "explanationVi": "Tăng gấp đôi là thay đổi lớn -> 'significant' (đáng kể). 'steady' là ổn định, ít thay đổi.",
+      "whyWrong": {
+        "0": "'steady' nghĩa là \"ổn định, đều đặn\", không hợp nghĩa câu này.",
+        "1": "'average' nghĩa là \"(mức) trung bình\", không hợp nghĩa câu này.",
+        "2": "'roughly' nghĩa là \"khoảng chừng\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv13-04",
+      "type": "context_fill",
+      "question": "Our target is 500 units. If we sell 620, we will ______ the target.",
+      "options": ["decrease", "compare", "exceed", "highlight"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Our target is 500 units. If we sell 620, we will exceed the target.",
+      "sentenceVi": "Mục tiêu là 500 sản phẩm. Nếu bán được 620, chúng ta sẽ vượt mục tiêu.",
+      "explanationVi": "620 nhiều hơn 500 -> 'exceed the target' = vượt mục tiêu.",
+      "whyWrong": {
+        "0": "'decrease' nghĩa là \"giảm\", không hợp nghĩa câu này.",
+        "1": "'compare' nghĩa là \"so sánh\", không hợp nghĩa câu này.",
+        "3": "'highlight' nghĩa là \"nhấn mạnh, làm nổi bật\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv13-05",
+      "type": "context_fill",
+      "question": "On ______, each customer spends 20 dollars per order.",
+      "options": ["profit", "trend", "forecast", "average"],
+      "answerIndex": 3,
+      "sentenceCompleted": "On average, each customer spends 20 dollars per order.",
+      "sentenceVi": "Trung bình mỗi khách hàng chi 20 đô cho một đơn hàng.",
+      "explanationVi": "Cụm cố định 'on average' = tính trung bình.",
+      "whyWrong": {
+        "0": "'profit' nghĩa là \"lợi nhuận\", không hợp nghĩa câu này.",
+        "1": "'trend' nghĩa là \"xu hướng\", không hợp nghĩa câu này.",
+        "2": "'forecast' nghĩa là \"dự báo\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv13-06",
+      "type": "context_fill",
+      "question": "The sales ______ says that we will sell more in December.",
+      "options": ["quarter", "cost", "forecast", "average"],
+      "answerIndex": 2,
+      "sentenceCompleted": "The sales forecast says that we will sell more in December.",
+      "sentenceVi": "Dự báo doanh số cho biết tháng Mười Hai chúng ta sẽ bán được nhiều hơn.",
+      "explanationVi": "'forecast' = dự báo về tương lai; dấu hiệu là 'will sell'.",
+      "whyWrong": {
+        "0": "'quarter' nghĩa là \"quý (ba tháng)\", không hợp nghĩa câu này.",
+        "1": "'cost' nghĩa là \"chi phí; có giá\", không hợp nghĩa câu này.",
+        "3": "'average' nghĩa là \"(mức) trung bình\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "wv13-07",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'lợi nhuận'",
+      "hintFirstLetter": "p_____",
+      "answer": "profit",
+      "acceptVariants": ["profit"],
+      "sentenceCompleted": "The company made a small profit.",
+      "sentenceVi": "Công ty có một khoản lợi nhuận nhỏ.",
+      "explanationVi": "profit (/ˈprɑː.fɪt/) = lợi nhuận."
+    },
+    {
+      "id": "wv13-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'xu hướng'",
+      "hintFirstLetter": "t____",
+      "answer": "trend",
+      "acceptVariants": ["trend"],
+      "sentenceCompleted": "The trend is clear: more people buy online.",
+      "sentenceVi": "Xu hướng rất rõ: ngày càng nhiều người mua online.",
+      "explanationVi": "trend (/trend/) = xu hướng."
+    }
+  ],
+  "grammar": {
+    "id": "g-comparisons",
+    "title": "So sánh hơn, so sánh nhất và as ... as",
+    "summary": "Tính từ ngắn thêm -er / -est, tính từ dài dùng more / the most. Khi báo cáo, so sánh đi kèm con số cụ thể sẽ thuyết phục hơn nhiều.",
+    "tenses": [
+      {
+        "name": "So sánh hơn",
+        "formulas": {
+          "pattern": "Tính từ ngắn: adj-er + than   |   Tính từ dài: more + adj + than",
+          "note": "Bất quy tắc: good -> better, bad -> worse, many/much -> more, little -> less"
+        },
+        "whenToUse": [
+          {
+            "situation": "So sánh hai tháng",
+            "en": "Sales in May were higher than in April.",
+            "vi": "Doanh số tháng Năm cao hơn tháng Tư."
+          },
+          {
+            "situation": "So sánh hai phương án",
+            "en": "Plan B is more expensive than Plan A.",
+            "vi": "Phương án B đắt hơn phương án A."
+          }
+        ]
+      },
+      {
+        "name": "So sánh nhất và so sánh bằng",
+        "formulas": {
+          "pattern": "the + adj-est   |   the most + adj   |   as + adj + as (bằng)   |   not as + adj + as (không bằng)"
+        },
+        "whenToUse": [
+          {
+            "situation": "Nêu kết quả nổi bật",
+            "en": "June was the best month of the year.",
+            "vi": "Tháng Sáu là tháng tốt nhất trong năm."
+          },
+          {
+            "situation": "Nói nhẹ nhàng về kết quả chưa tốt",
+            "en": "This quarter was not as strong as the last one.",
+            "vi": "Quý này không mạnh bằng quý trước."
+          }
+        ]
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG dùng 'more' cùng với đuôi '-er'",
+        "explanation": "Chỉ chọn một trong hai cách. Muốn nhấn mạnh thì thêm 'much' hoặc 'a lot' phía trước.",
+        "wrong": "The new system is more faster than the old one.",
+        "right": "The new system is much faster than the old one."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wg13-01",
+        "type": "multiple_choice",
+        "question": "Our costs this month are ______ than last month.",
+        "options": ["low", "lower", "more low", "the lowest"],
+        "answerIndex": 1,
+        "sentenceCompleted": "Our costs this month are lower than last month.",
+        "sentenceVi": "Chi phí tháng này của chúng ta thấp hơn tháng trước.",
+        "explanationVi": "Có 'than' -> so sánh hơn. 'low' là tính từ ngắn -> 'lower'.",
+        "whyWrong": {
+          "0": "'low' là dạng gốc, không đi với 'than'.",
+          "2": "Tính từ ngắn không dùng 'more'.",
+          "3": "'the lowest' là so sánh nhất, không đi với 'than'."
+        }
+      },
+      {
+        "id": "wg13-02",
+        "type": "multiple_choice",
+        "question": "July was ______ month of the year for our shop.",
+        "options": ["the better", "the best", "best than", "the most good"],
+        "answerIndex": 1,
+        "sentenceCompleted": "July was the best month of the year for our shop.",
+        "sentenceVi": "Tháng Bảy là tháng tốt nhất trong năm của cửa hàng.",
+        "explanationVi": "So sánh nhất trong phạm vi 'of the year': good -> the best.",
+        "whyWrong": {
+          "0": "'better' là so sánh hơn giữa hai đối tượng.",
+          "2": "'best' không đi với 'than'.",
+          "3": "'good' là bất quy tắc, không dùng 'the most good'."
+        }
+      },
+      {
+        "id": "wg13-03",
+        "type": "multiple_choice",
+        "question": "The online store is not as ______ as the main store.",
+        "options": ["busier", "busiest", "busy", "more busy"],
+        "answerIndex": 2,
+        "sentenceCompleted": "The online store is not as busy as the main store.",
+        "sentenceVi": "Cửa hàng online không đông bằng cửa hàng chính.",
+        "explanationVi": "Giữa 'as ... as' luôn dùng tính từ dạng gốc -> 'busy'.",
+        "whyWrong": {
+          "0": "'busier' là so sánh hơn, không nằm giữa 'as ... as'.",
+          "1": "'busiest' là so sánh nhất.",
+          "3": "Không dùng 'more' giữa 'as ... as'."
+        }
+      },
+      {
+        "id": "wg13-04",
+        "type": "multiple_choice",
+        "question": "This report is ______ than the last one because it has more charts.",
+        "options": ["more useful", "usefuller", "most useful", "as useful"],
+        "answerIndex": 0,
+        "sentenceCompleted": "This report is more useful than the last one because it has more charts.",
+        "sentenceVi": "Báo cáo này hữu ích hơn báo cáo trước vì có nhiều biểu đồ hơn.",
+        "explanationVi": "'useful' là tính từ dài -> 'more useful than'.",
+        "whyWrong": {
+          "1": "'useful' không thêm đuôi -er.",
+          "2": "'most useful' là so sánh nhất, không đi với 'than'.",
+          "3": "'as useful' phải đi với 'as', không đi với 'than'."
+        }
+      },
+      {
+        "id": "wg13-05",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp:",
+        "options": [
+          "Revenue is more higher this year.",
+          "Revenue is much higher this year.",
+          "Revenue is much high this year.",
+          "Revenue is highest than last year."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "Revenue is much higher this year.",
+        "sentenceVi": "Doanh thu năm nay cao hơn nhiều.",
+        "explanationVi": "Nhấn mạnh so sánh hơn bằng 'much': 'much higher'.",
+        "whyWrong": {
+          "0": "Thừa 'more' khi đã có đuôi '-er'.",
+          "2": "Sau 'much' phải là dạng so sánh hơn 'higher'.",
+          "3": "So sánh nhất 'highest' không đi với 'than'."
+        }
+      },
+      {
+        "id": "wg13-06",
+        "type": "word_order",
+        "instruction": "Sắp xếp thành câu báo cáo số liệu:",
+        "scrambledWords": ["by", "Sales", "15%", "last quarter.", "increased"],
+        "answerSentence": "Sales increased by 15% last quarter.",
+        "sentenceCompleted": "Sales increased by 15% last quarter.",
+        "sentenceVi": "Doanh số tăng 15% trong quý trước.",
+        "explanationVi": "'increase by + con số' = tăng THÊM bao nhiêu. Khác với 'increase to' = tăng ĐẾN mức nào."
+      }
+    ]
+  },
+  "speaking": {
+    "mode": "shadowing_and_roleplay",
+    "dialogues": [
+      {
+        "id": "spk13-01",
+        "title": "Hội thoại 1: Mô tả biểu đồ doanh số",
+        "context": "Bạn trình bày kết quả quý cho quản lý.",
+        "turns": [
+          {
+            "speaker": "You",
+            "en": "This chart shows our sales in the second quarter.",
+            "vi": "Biểu đồ này cho thấy doanh số của chúng ta trong quý hai.",
+            "pronunciationTip": "Nhấn 'CHART' và 'SEC-ond QUAR-ter'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "It looks good. Which month was the best?",
+            "vi": "Trông ổn đấy. Tháng nào tốt nhất?",
+            "pronunciationTip": "Nhấn 'WHICH' và 'BEST'."
+          },
+          {
+            "speaker": "You",
+            "en": "June was the best. Sales increased by 20% compared with May.",
+            "vi": "Tháng Sáu tốt nhất. Doanh số tăng 20% so với tháng Năm.",
+            "pronunciationTip": "'in-CREASED by TWEN-ty per-CENT'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "Why did sales go up so much?",
+            "vi": "Sao doanh số lại tăng nhiều vậy?",
+            "pronunciationTip": "Nhấn 'WHY'."
+          },
+          {
+            "speaker": "You",
+            "en": "Because we offered free delivery. Also, the new website is much faster than the old one.",
+            "vi": "Vì mình miễn phí giao hàng. Ngoài ra trang web mới nhanh hơn trang cũ nhiều.",
+            "pronunciationTip": "Nhấn 'MUCH FAST-er'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Mô tả một biểu đồ bằng 3 câu: biểu đồ nói về gì, điểm nổi bật nhất, lý do.",
+          "suggestedPattern": "This chart shows... The best/lowest month was... Sales increased/decreased by... because..."
+        }
+      },
+      {
+        "id": "spk13-02",
+        "title": "Hội thoại 2: Trả lời câu hỏi về số liệu không tốt",
+        "context": "Quản lý hỏi vì sao lợi nhuận giảm.",
+        "turns": [
+          {
+            "speaker": "Manager",
+            "en": "Our profit is lower than last quarter. What happened?",
+            "vi": "Lợi nhuận thấp hơn quý trước. Có chuyện gì vậy?",
+            "pronunciationTip": "Nhấn 'LOW-er'."
+          },
+          {
+            "speaker": "You",
+            "en": "Revenue was steady, but shipping costs were much higher.",
+            "vi": "Doanh thu ổn định, nhưng chi phí vận chuyển cao hơn nhiều.",
+            "pronunciationTip": "Ngắt trước 'but', nhấn 'MUCH HIGH-er'."
+          },
+          {
+            "speaker": "Manager",
+            "en": "How much higher?",
+            "vi": "Cao hơn bao nhiêu?",
+            "pronunciationTip": "Xuống giọng ở cuối."
+          },
+          {
+            "speaker": "You",
+            "en": "Roughly 15%. We are looking for a cheaper delivery company.",
+            "vi": "Khoảng 15%. Chúng tôi đang tìm một đơn vị giao hàng rẻ hơn.",
+            "pronunciationTip": "'ROUGH-ly' đọc /ˈrʌf.li/, 'gh' đọc là /f/."
+          },
+          {
+            "speaker": "Manager",
+            "en": "OK. Please send me the forecast for next quarter.",
+            "vi": "Được. Gửi tôi bản dự báo cho quý tới nhé.",
+            "pronunciationTip": "Nhấn 'FORE-cast'."
+          }
+        ],
+        "roleplayChallenge": {
+          "promptVi": "Giải thích một kết quả chưa đạt: nêu con số, lý do và việc bạn đang làm để cải thiện.",
+          "suggestedPattern": "... was lower than... because... We are... to improve it."
+        }
+      }
+    ]
+  }
+}

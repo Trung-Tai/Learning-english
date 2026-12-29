@@ -1,0 +1,713 @@
+{
+  "unitId": "thpt-lv1-u02",
+  "track": "thpt_8plus",
+  "level": 1,
+  "targetScore": "5.0 - 6.0",
+  "cefr": "A2 - B1",
+  "title": "Âm Nhạc & Hoạt Động Cộng Đồng (Lớp 10)",
+  "learningGoal": "Nắm 20 từ vựng chủ đề Âm nhạc & Tình nguyện (lớp 10), phân biệt Quá khứ đơn với Quá khứ tiếp diễn (when / while), và luyện Đọc điền Thông báo, Sắp xếp hội thoại và lá thư.",
+  "vocabulary": [
+    {
+      "id": "thpt1b-talented",
+      "word": "talented",
+      "ipa": "/ˈtæl.ən.tɪd/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "có tài năng",
+      "wordFamily": ["talent (n)"],
+      "collocations": ["a talented singer", "talented at playing the piano"],
+      "exampleEn": "She is one of the most talented singers in our school.",
+      "exampleVi": "Bạn ấy là một trong những ca sĩ tài năng nhất trường tôi."
+    },
+    {
+      "id": "thpt1b-perform",
+      "word": "perform",
+      "ipa": "/pəˈfɔːm/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "biểu diễn",
+      "wordFamily": ["performance (n)", "performer (n)"],
+      "collocations": ["perform on stage", "perform a song"],
+      "exampleEn": "Our band will perform two songs tonight.",
+      "exampleVi": "Tối nay ban nhạc của chúng tôi sẽ biểu diễn hai bài hát."
+    },
+    {
+      "id": "thpt1b-audience",
+      "word": "audience",
+      "ipa": "/ˈɔː.di.əns/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "khán giả",
+      "collocations": ["a large audience", "attract an audience"],
+      "exampleEn": "The audience sang along with the band.",
+      "exampleVi": "Khán giả đã hát theo ban nhạc."
+    },
+    {
+      "id": "thpt1b-instrument",
+      "word": "instrument",
+      "ipa": "/ˈɪn.strə.mənt/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "nhạc cụ",
+      "wordFamily": ["instrumental (adj)"],
+      "collocations": ["a musical instrument", "play an instrument"],
+      "exampleEn": "The dan bau is a traditional Vietnamese instrument.",
+      "exampleVi": "Đàn bầu là một nhạc cụ truyền thống của Việt Nam."
+    },
+    {
+      "id": "thpt1b-judge",
+      "word": "judge",
+      "ipa": "/dʒʌdʒ/",
+      "pos": "noun / verb",
+      "level": "B1",
+      "meaningVi": "giám khảo; đánh giá",
+      "wordFamily": ["judgement (n)"],
+      "collocations": ["a panel of judges", "judge a contest"],
+      "exampleEn": "The judges gave him the highest score.",
+      "exampleVi": "Các giám khảo cho cậu ấy điểm cao nhất."
+    },
+    {
+      "id": "thpt1b-contest",
+      "word": "contest",
+      "ipa": "/ˈkɒn.test/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "cuộc thi",
+      "wordFamily": ["contestant (n)"],
+      "collocations": ["enter a contest", "win a contest"],
+      "exampleEn": "More than fifty students entered the singing contest.",
+      "exampleVi": "Hơn năm mươi học sinh đã tham gia cuộc thi hát."
+    },
+    {
+      "id": "thpt1b-upload",
+      "word": "upload",
+      "ipa": "/ʌpˈləʊd/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "tải lên",
+      "collocations": ["upload a video", "upload a song"],
+      "exampleEn": "He uploaded his first song last month.",
+      "exampleVi": "Tháng trước cậu ấy đã tải lên bài hát đầu tiên."
+    },
+    {
+      "id": "thpt1b-album",
+      "word": "album",
+      "ipa": "/ˈæl.bəm/",
+      "pos": "noun",
+      "level": "A2",
+      "meaningVi": "album nhạc",
+      "collocations": ["release an album", "a debut album"],
+      "exampleEn": "Her first album was a great success.",
+      "exampleVi": "Album đầu tiên của cô ấy rất thành công."
+    },
+    {
+      "id": "thpt1b-inspire",
+      "word": "inspire",
+      "ipa": "/ɪnˈspaɪə/",
+      "pos": "verb",
+      "level": "B2",
+      "meaningVi": "truyền cảm hứng",
+      "wordFamily": ["inspiration (n)", "inspiring (adj)"],
+      "collocations": ["inspire someone to do something", "be inspired by"],
+      "exampleEn": "His story inspired many teenagers to learn music.",
+      "exampleVi": "Câu chuyện của anh ấy truyền cảm hứng cho nhiều thiếu niên học nhạc."
+    },
+    {
+      "id": "thpt1b-community",
+      "word": "community",
+      "ipa": "/kəˈmjuː.nə.ti/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "cộng đồng",
+      "collocations": ["the local community", "community service"],
+      "exampleEn": "We want to do something useful for our community.",
+      "exampleVi": "Chúng tôi muốn làm điều gì đó có ích cho cộng đồng."
+    },
+    {
+      "id": "thpt1b-volunteer",
+      "word": "volunteer",
+      "ipa": "/ˌvɒl.ənˈtɪə/",
+      "pos": "noun / verb",
+      "level": "B1",
+      "meaningVi": "tình nguyện viên; làm tình nguyện",
+      "wordFamily": ["voluntary (adj)", "voluntarily (adv)"],
+      "collocations": ["work as a volunteer", "volunteer to help"],
+      "exampleEn": "Ten volunteers taught English at the village school.",
+      "exampleVi": "Mười tình nguyện viên đã dạy tiếng Anh ở trường làng."
+    },
+    {
+      "id": "thpt1b-donate",
+      "word": "donate",
+      "ipa": "/dəʊˈneɪt/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "quyên góp, hiến tặng",
+      "wordFamily": ["donation (n)", "donor (n)"],
+      "collocations": ["donate books", "donate money to charity"],
+      "exampleEn": "We donated our old books to the library.",
+      "exampleVi": "Chúng tôi đã tặng sách cũ cho thư viện."
+    },
+    {
+      "id": "thpt1b-charity",
+      "word": "charity",
+      "ipa": "/ˈtʃær.ə.ti/",
+      "pos": "noun",
+      "level": "B1",
+      "meaningVi": "tổ chức từ thiện, việc từ thiện",
+      "wordFamily": ["charitable (adj)"],
+      "collocations": ["raise money for charity", "a charity event"],
+      "exampleEn": "The concert raised money for charity.",
+      "exampleVi": "Buổi hòa nhạc đã gây quỹ từ thiện."
+    },
+    {
+      "id": "thpt1b-raise-money",
+      "word": "raise money",
+      "ipa": "/reɪz ˈmʌn.i/",
+      "pos": "collocation",
+      "level": "B1",
+      "meaningVi": "gây quỹ",
+      "collocations": ["raise money for a hospital", "raise money by selling cakes"],
+      "exampleEn": "They sold cakes to raise money for poor children.",
+      "exampleVi": "Các bạn ấy bán bánh để gây quỹ cho trẻ em nghèo."
+    },
+    {
+      "id": "thpt1b-generous",
+      "word": "generous",
+      "ipa": "/ˈdʒen.ər.əs/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "hào phóng, rộng lượng",
+      "wordFamily": ["generosity (n)", "generously (adv)"],
+      "collocations": ["a generous donation", "generous with your time"],
+      "exampleEn": "Thank you for your generous donation.",
+      "exampleVi": "Cảm ơn khoản quyên góp hào phóng của bạn."
+    },
+    {
+      "id": "thpt1b-remote",
+      "word": "remote",
+      "ipa": "/rɪˈməʊt/",
+      "pos": "adjective",
+      "level": "B2",
+      "meaningVi": "xa xôi, hẻo lánh",
+      "wordFamily": ["remotely (adv)"],
+      "collocations": ["a remote area", "a remote village"],
+      "exampleEn": "Children in remote areas often walk far to school.",
+      "exampleVi": "Trẻ em vùng xa thường phải đi bộ rất xa đến trường."
+    },
+    {
+      "id": "thpt1b-orphanage",
+      "word": "orphanage",
+      "ipa": "/ˈɔː.fən.ɪdʒ/",
+      "pos": "noun",
+      "level": "B2",
+      "meaningVi": "trại trẻ mồ côi",
+      "wordFamily": ["orphan (n)"],
+      "collocations": ["visit an orphanage", "a local orphanage"],
+      "exampleEn": "Our class visited an orphanage last weekend.",
+      "exampleVi": "Cuối tuần trước lớp tôi đã đến thăm một trại trẻ mồ côi."
+    },
+    {
+      "id": "thpt1b-take-part-in",
+      "word": "take part in",
+      "ipa": "/teɪk pɑːt ɪn/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaningVi": "tham gia",
+      "collocations": ["take part in an activity", "take part in a contest"],
+      "exampleEn": "All students can take part in the project.",
+      "exampleVi": "Mọi học sinh đều có thể tham gia dự án."
+    },
+    {
+      "id": "thpt1b-essential",
+      "word": "essential",
+      "ipa": "/ɪˈsen.ʃəl/",
+      "pos": "adjective",
+      "level": "B1",
+      "meaningVi": "thiết yếu, rất cần thiết",
+      "wordFamily": ["essentially (adv)"],
+      "collocations": ["essential skills", "essential for"],
+      "exampleEn": "Teamwork is essential for community projects.",
+      "exampleVi": "Làm việc nhóm rất cần thiết cho các dự án cộng đồng."
+    },
+    {
+      "id": "thpt1b-deliver",
+      "word": "deliver",
+      "ipa": "/dɪˈlɪv.ə/",
+      "pos": "verb",
+      "level": "B1",
+      "meaningVi": "giao, trao tận nơi",
+      "wordFamily": ["delivery (n)"],
+      "collocations": ["deliver free meals", "deliver gifts to"],
+      "exampleEn": "Volunteers delivered free meals to old people.",
+      "exampleVi": "Tình nguyện viên đã trao suất ăn miễn phí tận nơi cho người già."
+    }
+  ],
+  "supportVocabulary": [
+    {"word":"singer","ipa":"/ˈsɪŋ.ə/","partOfSpeech":"n","meaningVi":"ca sĩ","section":"vocabulary","exampleEn":"She is one of the most talented singers in our school.","exampleVi":"Bạn ấy là một trong những ca sĩ tài năng nhất trường tôi."},
+    {"word":"play","ipa":"/pleɪ/","partOfSpeech":"v","meaningVi":"chơi","pastForm":"played","section":"vocabulary","exampleEn":"We are looking for ______ students to sing, dance or play an instrument.","exampleVi":"Chúng tôi đang tìm những học sinh có tài năng để hát, nhảy hoặc chơi nhạc cụ."},
+    {"word":"piano","ipa":"/piˈæn.əʊ/","partOfSpeech":"n","meaningVi":"đàn piano","section":"vocabulary","exampleEn":"talented at playing the piano"},
+    {"word":"band","ipa":"/bænd/","partOfSpeech":"n","meaningVi":"ban nhạc","section":"vocabulary","exampleEn":"The audience sang along with the band.","exampleVi":"Khán giả đã hát theo ban nhạc."},
+    {"word":"song","ipa":"/sɒŋ/","partOfSpeech":"n","meaningVi":"bài hát","section":"vocabulary","exampleEn":"He uploaded his first song last month.","exampleVi":"Tháng trước cậu ấy đã tải lên bài hát đầu tiên."},
+    {"word":"tonight","ipa":"/təˈnaɪt/","partOfSpeech":"adv","meaningVi":"tối nay","section":"vocabulary","exampleEn":"Our band will perform two songs tonight.","exampleVi":"Tối nay ban nhạc của chúng tôi sẽ biểu diễn hai bài hát."},
+    {"word":"stage","ipa":"/steɪdʒ/","partOfSpeech":"n","meaningVi":"sân khấu; giai đoạn","section":"vocabulary","exampleEn":"At 8 p.m. yesterday, the band was performing on stage.","exampleVi":"Lúc 8 giờ tối qua, ban nhạc đang biểu diễn trên sân khấu."},
+    {"word":"sing","ipa":"/sɪŋ/","partOfSpeech":"v","meaningVi":"hát","pastForm":"sang/sung","section":"vocabulary","exampleEn":"The audience sang along with the band.","exampleVi":"Khán giả đã hát theo ban nhạc."},
+    {"word":"large","ipa":"/lɑːdʒ/","partOfSpeech":"adj","meaningVi":"lớn","section":"vocabulary","exampleEn":"Every ______, large or small, helps us build more schools.","exampleVi":"Mỗi khoản quyên góp, dù lớn hay nhỏ, đều giúp chúng tôi xây thêm trường."},
+    {"word":"attract","ipa":"/əˈtrækt/","partOfSpeech":"v","meaningVi":"thu hút","pastForm":"attracted","section":"vocabulary","exampleEn":"attract an audience"},
+    {"word":"traditional","ipa":"/trəˈdɪʃ.ən.əl/","partOfSpeech":"adj","meaningVi":"truyền thống","section":"vocabulary","exampleEn":"The dan bau is a traditional Vietnamese instrument.","exampleVi":"Đàn bầu là một nhạc cụ truyền thống của Việt Nam."},
+    {"word":"musical","ipa":"/ˈmjuː.zɪ.kəl/","partOfSpeech":"adj","meaningVi":"(thuộc) âm nhạc","section":"vocabulary","exampleEn":"a musical instrument"},
+    {"word":"high","ipa":"/haɪ/","partOfSpeech":"adj","meaningVi":"cao","section":"vocabulary","exampleEn":"The judges gave him the highest score.","exampleVi":"Các giám khảo cho cậu ấy điểm cao nhất."},
+    {"word":"score","ipa":"/skɔː/","partOfSpeech":"n","meaningVi":"điểm số","section":"vocabulary","exampleEn":"The judges gave him the highest score.","exampleVi":"Các giám khảo cho cậu ấy điểm cao nhất."},
+    {"word":"panel","ipa":"/ˈpæn.əl/","partOfSpeech":"n","meaningVi":"hội đồng, ban (giám khảo); tấm","section":"vocabulary","exampleEn":"a panel of judges"},
+    {"word":"enter","ipa":"/ˈen.tə/","partOfSpeech":"v","meaningVi":"bước vào; tham gia (cuộc thi)","pastForm":"entered","section":"vocabulary","exampleEn":"More than fifty students entered the singing contest.","exampleVi":"Hơn năm mươi học sinh đã tham gia cuộc thi hát."},
+    {"word":"win","ipa":"/wɪn/","partOfSpeech":"v","meaningVi":"thắng, giành được","pastForm":"won","section":"vocabulary","exampleEn":"win a contest"},
+    {"word":"month","ipa":"/mʌnθ/","partOfSpeech":"n","meaningVi":"tháng","section":"vocabulary","exampleEn":"He uploaded his first song last month.","exampleVi":"Tháng trước cậu ấy đã tải lên bài hát đầu tiên."},
+    {"word":"video","ipa":"/ˈvɪd.i.əʊ/","partOfSpeech":"n","meaningVi":"đoạn phim","section":"vocabulary","exampleEn":"upload a video"},
+    {"word":"success","ipa":"/səkˈses/","partOfSpeech":"n","meaningVi":"sự thành công","section":"vocabulary","exampleEn":"Her first album was a great success.","exampleVi":"Album đầu tiên của cô ấy rất thành công."},
+    {"word":"release","ipa":"/rɪˈliːs/","partOfSpeech":"v","meaningVi":"phát hành","pastForm":"released","section":"vocabulary","exampleEn":"release an album"},
+    {"word":"debut","ipa":"/ˈdeɪ.bjuː/","partOfSpeech":"n/adj","meaningVi":"(sản phẩm, màn diễn) đầu tay","section":"vocabulary","exampleEn":"a debut album"},
+    {"word":"story","ipa":"/ˈstɔː.ri/","partOfSpeech":"n","meaningVi":"câu chuyện","section":"vocabulary","exampleEn":"His story inspired many teenagers to learn music.","exampleVi":"Câu chuyện của anh ấy truyền cảm hứng cho nhiều thiếu niên học nhạc."},
+    {"word":"teenager","ipa":"/ˈtiːnˌeɪ.dʒə/","partOfSpeech":"n","meaningVi":"thanh thiếu niên","section":"vocabulary","exampleEn":"His story inspired many teenagers to learn music.","exampleVi":"Câu chuyện của anh ấy truyền cảm hứng cho nhiều thiếu niên học nhạc."},
+    {"word":"learn","ipa":"/lɜːn/","partOfSpeech":"v","meaningVi":"học","pastForm":"learned","section":"vocabulary","exampleEn":"His story inspired many teenagers to learn music.","exampleVi":"Câu chuyện của anh ấy truyền cảm hứng cho nhiều thiếu niên học nhạc."},
+    {"word":"music","ipa":"/ˈmjuː.zɪk/","partOfSpeech":"n","meaningVi":"âm nhạc","section":"vocabulary","exampleEn":"His story inspired many teenagers to learn music.","exampleVi":"Câu chuyện của anh ấy truyền cảm hứng cho nhiều thiếu niên học nhạc."},
+    {"word":"something","ipa":"/ˈsʌm.θɪŋ/","partOfSpeech":"pron","meaningVi":"một cái gì đó","section":"vocabulary","exampleEn":"We want to do something useful for our community.","exampleVi":"Chúng tôi muốn làm điều gì đó có ích cho cộng đồng."},
+    {"word":"want","ipa":"/wɒnt/","partOfSpeech":"v","meaningVi":"muốn","pastForm":"wanted","section":"vocabulary","exampleEn":"We want to do something useful for our community.","exampleVi":"Chúng tôi muốn làm điều gì đó có ích cho cộng đồng."},
+    {"word":"useful","ipa":"/ˈjuːs.fəl/","partOfSpeech":"adj","meaningVi":"hữu ích","section":"vocabulary","exampleEn":"We want to do something useful for our community.","exampleVi":"Chúng tôi muốn làm điều gì đó có ích cho cộng đồng."},
+    {"word":"local","ipa":"/ˈləʊ.kəl/","partOfSpeech":"adj","meaningVi":"(thuộc) địa phương","section":"vocabulary","exampleEn":"a local orphanage"},
+    {"word":"service","ipa":"/ˈsɜː.vɪs/","partOfSpeech":"n","meaningVi":"dịch vụ","section":"vocabulary","exampleEn":"community service"},
+    {"word":"village","ipa":"/ˈvɪl.ɪdʒ/","partOfSpeech":"n","meaningVi":"ngôi làng","section":"vocabulary","exampleEn":"Ten volunteers taught English at the village school.","exampleVi":"Mười tình nguyện viên đã dạy tiếng Anh ở trường làng."},
+    {"word":"book","ipa":"/bʊk/","partOfSpeech":"v/n","meaningVi":"đặt chỗ trước; quyển sách","pastForm":"booked","section":"vocabulary","exampleEn":"We donated our old books to the library.","exampleVi":"Chúng tôi đã tặng sách cũ cho thư viện."},
+    {"word":"library","ipa":"/ˈlaɪ.brər.i/","partOfSpeech":"n","meaningVi":"thư viện","section":"vocabulary","exampleEn":"We donated our old books to the library.","exampleVi":"Chúng tôi đã tặng sách cũ cho thư viện."},
+    {"word":"concert","ipa":"/ˈkɒn.sət/","partOfSpeech":"n","meaningVi":"buổi hòa nhạc","section":"vocabulary","exampleEn":"The concert raised money for charity.","exampleVi":"Buổi hòa nhạc đã gây quỹ từ thiện."},
+    {"word":"sell","ipa":"/sel/","partOfSpeech":"v","meaningVi":"bán","pastForm":"sold","section":"vocabulary","exampleEn":"They sold cakes to raise money for poor children.","exampleVi":"Các bạn ấy bán bánh để gây quỹ cho trẻ em nghèo."},
+    {"word":"cake","ipa":"/keɪk/","partOfSpeech":"n","meaningVi":"bánh ngọt","section":"vocabulary","exampleEn":"They sold cakes to raise money for poor children.","exampleVi":"Các bạn ấy bán bánh để gây quỹ cho trẻ em nghèo."},
+    {"word":"poor","ipa":"/pɔː/","partOfSpeech":"adj","meaningVi":"nghèo; kém","section":"vocabulary","exampleEn":"They sold cakes to raise money for poor children.","exampleVi":"Các bạn ấy bán bánh để gây quỹ cho trẻ em nghèo."},
+    {"word":"hospital","ipa":"/ˈhɒs.pɪ.təl/","partOfSpeech":"n","meaningVi":"bệnh viện","section":"vocabulary","exampleEn":"raise money for a hospital"},
+    {"word":"thank","ipa":"/θæŋk/","partOfSpeech":"v","meaningVi":"cảm ơn","pastForm":"thanked","section":"vocabulary","exampleEn":"Thank you for your generous donation.","exampleVi":"Cảm ơn khoản quyên góp hào phóng của bạn."},
+    {"word":"time","ipa":"/taɪm/","partOfSpeech":"n","meaningVi":"thời gian; lần","section":"vocabulary","exampleEn":"No experience is needed, ______ you must be friendly and on time.","exampleVi":"Không cần kinh nghiệm, nhưng bạn phải thân thiện và đúng giờ."},
+    {"word":"area","ipa":"/ˈeə.ri.ə/","partOfSpeech":"n","meaningVi":"khu vực","section":"vocabulary","exampleEn":"Children in remote areas often walk far to school.","exampleVi":"Trẻ em vùng xa thường phải đi bộ rất xa đến trường."},
+    {"word":"walk","ipa":"/wɔːk/","partOfSpeech":"v","meaningVi":"đi bộ","pastForm":"walked","section":"vocabulary","exampleEn":"Children in remote areas often walk far to school.","exampleVi":"Trẻ em vùng xa thường phải đi bộ rất xa đến trường."},
+    {"word":"far","ipa":"/fɑː/","partOfSpeech":"adv/adj","meaningVi":"xa","section":"vocabulary","exampleEn":"Children in remote areas often walk far to school.","exampleVi":"Trẻ em vùng xa thường phải đi bộ rất xa đến trường."},
+    {"word":"class","ipa":"/klɑːs/","partOfSpeech":"n","meaningVi":"lớp; tiết học","section":"vocabulary","exampleEn":"Our class visited an orphanage last weekend.","exampleVi":"Cuối tuần trước lớp tôi đã đến thăm một trại trẻ mồ côi."},
+    {"word":"visit","ipa":"/ˈvɪz.ɪt/","partOfSpeech":"v","meaningVi":"thăm","pastForm":"visited","section":"vocabulary","exampleEn":"Our class visited an orphanage last weekend.","exampleVi":"Cuối tuần trước lớp tôi đã đến thăm một trại trẻ mồ côi."},
+    {"word":"weekend","ipa":"/ˌwiːkˈend/","partOfSpeech":"n","meaningVi":"cuối tuần","section":"vocabulary","exampleEn":"Our class visited an orphanage last weekend.","exampleVi":"Cuối tuần trước lớp tôi đã đến thăm một trại trẻ mồ côi."},
+    {"word":"project","ipa":"/ˈprɒdʒ.ekt/","partOfSpeech":"n","meaningVi":"dự án","section":"vocabulary","exampleEn":"All students can take part in the project.","exampleVi":"Mọi học sinh đều có thể tham gia dự án."},
+    {"word":"teamwork","ipa":"/ˈtiːm.wɜːk/","partOfSpeech":"n","meaningVi":"làm việc nhóm","section":"vocabulary","exampleEn":"Teamwork is essential for community projects.","exampleVi":"Làm việc nhóm rất cần thiết cho các dự án cộng đồng."},
+    {"word":"skill","ipa":"/skɪl/","partOfSpeech":"n","meaningVi":"kỹ năng","section":"vocabulary","exampleEn":"essential skills"},
+    {"word":"meal","ipa":"/miːl/","partOfSpeech":"n","meaningVi":"bữa ăn","section":"vocabulary","exampleEn":"Volunteers delivered free meals to old people.","exampleVi":"Tình nguyện viên đã trao suất ăn miễn phí tận nơi cho người già."},
+    {"word":"gift","ipa":"/ɡɪft/","partOfSpeech":"n","meaningVi":"món quà","section":"vocabulary","exampleEn":"deliver gifts to"},
+    {"word":"clap","ipa":"/klæp/","partOfSpeech":"v","meaningVi":"vỗ tay","pastForm":"clapped","section":"vocabulary","exampleEn":"The ______ clapped loudly when the band finished the last song.","exampleVi":"Khán giả vỗ tay thật lớn khi ban nhạc kết thúc bài hát cuối."},
+    {"word":"loudly","ipa":"/ˈlaʊd.li/","partOfSpeech":"adv","meaningVi":"to, ầm ĩ","section":"vocabulary","exampleEn":"The ______ clapped loudly when the band finished the last song.","exampleVi":"Khán giả vỗ tay thật lớn khi ban nhạc kết thúc bài hát cuối."},
+    {"word":"finish","ipa":"/ˈfɪn.ɪʃ/","partOfSpeech":"v","meaningVi":"hoàn thành, làm xong","pastForm":"finished","section":"vocabulary","exampleEn":"The ______ clapped loudly when the band finished the last song.","exampleVi":"Khán giả vỗ tay thật lớn khi ban nhạc kết thúc bài hát cuối."},
+    {"word":"handmade","ipa":"/ˌhændˈmeɪd/","partOfSpeech":"adj","meaningVi":"làm bằng tay","section":"vocabulary","exampleEn":"Our class sold handmade cards to ______ for the new library.","exampleVi":"Lớp tôi bán thiệp thủ công để gây quỹ cho thư viện mới."},
+    {"word":"card","ipa":"/kɑːd/","partOfSpeech":"n","meaningVi":"thẻ, thiệp","section":"vocabulary","exampleEn":"Our class sold handmade cards to ______ for the new library.","exampleVi":"Lớp tôi bán thiệp thủ công để gây quỹ cho thư viện mới."},
+    {"word":"small","ipa":"/smɔːl/","partOfSpeech":"adj","meaningVi":"nhỏ","section":"vocabulary","exampleEn":"Every ______, large or small, helps us build more schools.","exampleVi":"Mỗi khoản quyên góp, dù lớn hay nhỏ, đều giúp chúng tôi xây thêm trường."},
+    {"word":"build","ipa":"/bɪld/","partOfSpeech":"v","meaningVi":"xây dựng, tạo ra","pastForm":"built","section":"vocabulary","exampleEn":"Every ______, large or small, helps us build more schools.","exampleVi":"Mỗi khoản quyên góp, dù lớn hay nhỏ, đều giúp chúng tôi xây thêm trường."},
+    {"word":"amazing","ipa":"/əˈmeɪ.zɪŋ/","partOfSpeech":"adj","meaningVi":"tuyệt vời, đáng kinh ngạc","section":"vocabulary","exampleEn":"Her ______ at the school concert was amazing.","exampleVi":"Màn trình diễn của bạn ấy ở buổi hòa nhạc trường thật tuyệt vời."},
+    {"word":"place","ipa":"/pleɪs/","partOfSpeech":"n","meaningVi":"nơi, địa điểm (take place = diễn ra)","section":"vocabulary","exampleEn":"This is a good place to work.","exampleVi":"Đây là một nơi làm việc tốt."},
+    {"word":"care","ipa":"/keə/","partOfSpeech":"n/v","meaningVi":"sự quan tâm, chăm sóc","section":"vocabulary","exampleEn":"My mother takes care of me.","exampleVi":"Mẹ chăm sóc tôi."},
+    {"word":"yesterday","ipa":"/ˈjes.tə.deɪ/","partOfSpeech":"adv","meaningVi":"hôm qua","section":"grammar","exampleEn":"At 8 p.m. yesterday, the band was performing on stage.","exampleVi":"Lúc 8 giờ tối qua, ban nhạc đang biểu diễn trên sân khấu."},
+    {"word":"rain","ipa":"/reɪn/","partOfSpeech":"n/v","meaningVi":"mưa","pastForm":"rained","section":"grammar","exampleEn":"While we were cleaning the park, it started to rain.","exampleVi":"Khi chúng tôi đang dọn công viên thì trời bắt đầu mưa."},
+    {"word":"know","ipa":"/nəʊ/","partOfSpeech":"v","meaningVi":"biết","pastForm":"knew","section":"grammar","exampleEn":"I know the answer.","exampleVi":"Tôi biết câu trả lời."},
+    {"word":"primary","ipa":"/ˈpraɪ.mər.i/","partOfSpeech":"adj","meaningVi":"(trường) tiểu học; chủ yếu","section":"grammar","exampleEn":"I knew her when we were at primary school."},
+    {"word":"come","ipa":"/kʌm/","partOfSpeech":"v","meaningVi":"đến","pastForm":"came","section":"grammar","exampleEn":"While the volunteers ______ trees, a reporter came to interview them.","exampleVi":"Khi các tình nguyện viên đang trồng cây thì một phóng viên đến phỏng vấn họ."},
+    {"word":"sit","ipa":"/sɪt/","partOfSpeech":"v","meaningVi":"ngồi","pastForm":"sat","section":"grammar","exampleEn":"He came in, sat down and played the guitar."},
+    {"word":"guitar","ipa":"/ɡɪˈtɑː/","partOfSpeech":"n","meaningVi":"đàn ghi-ta","section":"grammar","exampleEn":"He came in, sat down and played the guitar."},
+    {"word":"reporter","ipa":"/rɪˈpɔː.tə/","partOfSpeech":"n","meaningVi":"phóng viên","section":"grammar","exampleEn":"While the volunteers ______ trees, a reporter came to interview them.","exampleVi":"Khi các tình nguyện viên đang trồng cây thì một phóng viên đến phỏng vấn họ."},
+    {"word":"interview","ipa":"/ˈɪn.tə.vjuː/","partOfSpeech":"n/v","meaningVi":"buổi phỏng vấn; phỏng vấn","pastForm":"interviewed","section":"grammar","exampleEn":"While the volunteers ______ trees, a reporter came to interview them.","exampleVi":"Khi các tình nguyện viên đang trồng cây thì một phóng viên đến phỏng vấn họ."},
+    {"word":"organise","ipa":"/ˈɔː.ɡən.aɪz/","partOfSpeech":"v","meaningVi":"tổ chức","pastForm":"organised","section":"grammar","exampleEn":"We organise a party every year.","exampleVi":"Chúng tôi tổ chức một bữa tiệc mỗi năm."},
+    {"word":"week","ipa":"/wiːk/","partOfSpeech":"n","meaningVi":"tuần","section":"grammar","exampleEn":"Our school ______ a charity concert two weeks ago.","exampleVi":"Trường tôi đã tổ chức một buổi hòa nhạc từ thiện hai tuần trước."},
+    {"word":"ago","ipa":"/əˈɡəʊ/","partOfSpeech":"adv","meaningVi":"cách đây (two days ago = hai ngày trước)","section":"grammar","exampleEn":"Our school ______ a charity concert two weeks ago.","exampleVi":"Trường tôi đã tổ chức một buổi hòa nhạc từ thiện hai tuần trước."},
+    {"word":"night","ipa":"/naɪt/","partOfSpeech":"n","meaningVi":"đêm, tối","section":"grammar","exampleEn":"At nine o'clock last night, I ______ to my favourite album.","exampleVi":"Lúc chín giờ tối qua, tôi đang nghe album yêu thích."},
+    {"word":"listen","ipa":"/ˈlɪs.ən/","partOfSpeech":"v","meaningVi":"lắng nghe","pastForm":"listened","section":"grammar","exampleEn":"I listen to music every day.","exampleVi":"Tôi nghe nhạc mỗi ngày."},
+    {"word":"favourite","ipa":"/ˈfeɪ.vər.ɪt/","partOfSpeech":"adj","meaningVi":"yêu thích","section":"grammar","exampleEn":"At nine o'clock last night, I ______ to my favourite album.","exampleVi":"Lúc chín giờ tối qua, tôi đang nghe album yêu thích."},
+    {"word":"go","ipa":"/ɡəʊ/","partOfSpeech":"v","meaningVi":"đi; tiến triển","pastForm":"went","section":"grammar","exampleEn":"We go there every Saturday."},
+    {"word":"call","ipa":"/kɔːl/","partOfSpeech":"v/n","meaningVi":"gọi; gọi là; cuộc gọi","pastForm":"called","section":"grammar","exampleEn":"I called you yesterday afternoon, but you didn't answer."},
+    {"word":"kindness","ipa":"/ˈkaɪnd.nəs/","partOfSpeech":"n","meaningVi":"lòng tốt","section":"exam","exampleEn":"MUSIC FOR KINDNESS - VOLUNTEERS NEEDED!"},
+    {"word":"union","ipa":"/ˈjuː.ni.ən/","partOfSpeech":"n","meaningVi":"đoàn, hội (Youth Union = Đoàn Thanh niên)","section":"exam","exampleEn":"She joined the student union.","exampleVi":"Cô ấy đã tham gia hội sinh viên."},
+    {"word":"hold","ipa":"/həʊld/","partOfSpeech":"v","meaningVi":"cầm, giữ; (hold on) chờ chút","pastForm":"held","section":"exam","exampleEn":"The Student Union is holding a charity concert ______ 20 December in the school hall.","exampleVi":"Hội học sinh tổ chức buổi hòa nhạc từ thiện vào ngày 20 tháng 12 tại hội trường trường."},
+    {"word":"year","ipa":"/jɪə/","partOfSpeech":"n","meaningVi":"năm","section":"exam","exampleEn":"Last year, more than 500 people ______ to our concert!","exampleVi":"Năm ngoái, hơn 500 người đã đến buổi hòa nhạc của chúng tôi!"},
+    {"word":"dance","ipa":"/dɑːns/","partOfSpeech":"n/v","meaningVi":"điệu múa; nhảy múa","pastForm":"danced","section":"exam","exampleEn":"We are looking for ______ students to sing, dance or play an instrument.","exampleVi":"Chúng tôi đang tìm những học sinh có tài năng để hát, nhảy hoặc chơi nhạc cụ."},
+    {"word":"still","ipa":"/stɪl/","partOfSpeech":"adv","meaningVi":"vẫn, vẫn còn","section":"exam","exampleEn":"If you are not a performer, you can still help us ______ tickets and welcome guests.","exampleVi":"Nếu bạn không biểu diễn, bạn vẫn có thể giúp chúng tôi bán vé và đón khách."},
+    {"word":"ticket","ipa":"/ˈtɪk.ɪt/","partOfSpeech":"n","meaningVi":"vé","section":"exam","exampleEn":"If you are not a performer, you can still help us ______ tickets and welcome guests.","exampleVi":"Nếu bạn không biểu diễn, bạn vẫn có thể giúp chúng tôi bán vé và đón khách."},
+    {"word":"welcome","ipa":"/ˈwel.kəm/","partOfSpeech":"v/adj","meaningVi":"chào mừng; được chào đón","pastForm":"welcomed","section":"exam","exampleEn":"If you are not a performer, you can still help us ______ tickets and welcome guests.","exampleVi":"Nếu bạn không biểu diễn, bạn vẫn có thể giúp chúng tôi bán vé và đón khách."},
+    {"word":"guest","ipa":"/ɡest/","partOfSpeech":"n","meaningVi":"khách","section":"exam","exampleEn":"If you are not a performer, you can still help us ______ tickets and welcome guests.","exampleVi":"Nếu bạn không biểu diễn, bạn vẫn có thể giúp chúng tôi bán vé và đón khách."},
+    {"word":"experience","ipa":"/ɪkˈspɪə.ri.əns/","partOfSpeech":"n/v","meaningVi":"kinh nghiệm, trải nghiệm; trải qua","pastForm":"experienced","section":"exam","exampleEn":"No experience is needed, ______ you must be friendly and on time.","exampleVi":"Không cần kinh nghiệm, nhưng bạn phải thân thiện và đúng giờ."},
+    {"word":"room","ipa":"/ruːm/","partOfSpeech":"n","meaningVi":"phòng","section":"exam","exampleEn":"Please sign up at Room 12 before Friday."},
+    {"word":"smile","ipa":"/smaɪl/","partOfSpeech":"n/v","meaningVi":"nụ cười; mỉm cười","pastForm":"smiled","section":"exam","exampleEn":"Your ______ will bring smiles to many children!","exampleVi":"Sự hào phóng của bạn sẽ mang nụ cười đến cho nhiều trẻ em!"},
+    {"word":"generate","ipa":"/ˈdʒen.ə.reɪt/","partOfSpeech":"v","meaningVi":"tạo ra","pastForm":"generated","section":"exam","exampleEn":"Wind can generate power.","exampleVi":"Gió có thể tạo ra điện."},
+    {"word":"sound","ipa":"/saʊnd/","partOfSpeech":"v/n","meaningVi":"nghe có vẻ; âm thanh","pastForm":"sounded","section":"exam","exampleEn":"That sounds meaningful."},
+    {"word":"meaningful","ipa":"/ˈmiː.nɪŋ.fəl/","partOfSpeech":"adj","meaningVi":"có ý nghĩa","section":"exam","exampleEn":"That sounds meaningful."},
+    {"word":"next","ipa":"/nekst/","partOfSpeech":"adj","meaningVi":"tiếp theo, kế tiếp; tới (tuần tới)","section":"exam","exampleEn":"Can I join you next time?"},
+    {"word":"afternoon","ipa":"/ˌɑːf.təˈnuːn/","partOfSpeech":"n","meaningVi":"buổi chiều","section":"exam","exampleEn":"I called you yesterday afternoon, but you didn't answer."},
+    {"word":"answer","ipa":"/ˈɑːn.sə/","partOfSpeech":"n/v","meaningVi":"câu trả lời; trả lời","pastForm":"answered","section":"exam","exampleEn":"I called you yesterday afternoon, but you didn't answer."},
+    {"word":"hope","ipa":"/həʊp/","partOfSpeech":"v/n","meaningVi":"hy vọng","pastForm":"hoped","section":"exam","exampleEn":"I hope you can come to Viet Nam and join us next year."},
+    {"word":"love","ipa":"/lʌv/","partOfSpeech":"v/n","meaningVi":"yêu, thích; tình yêu","pastForm":"loved","section":"exam","exampleEn":"I love this song.","exampleVi":"Tôi rất thích bài hát này."},
+    {"word":"hour","ipa":"/ˈaʊ.ə/","partOfSpeech":"n","meaningVi":"giờ, tiếng đồng hồ","section":"exam","exampleEn":"First, we sang and danced for two hours in the school hall."},
+    {"word":"write","ipa":"/raɪt/","partOfSpeech":"v","meaningVi":"viết","pastForm":"wrote","section":"exam","exampleEn":"Dear Emma, I'm writing to tell you about our charity concert last week."},
+    {"word":"drink","ipa":"/drɪŋk/","partOfSpeech":"n/v","meaningVi":"đồ uống; uống","pastForm":"drank","section":"exam","exampleEn":"After that, we sold cakes and drinks to the audience."}
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "tv1b-01",
+      "type": "matching",
+      "instruction": "Ghép từ chủ đề Âm nhạc với nghĩa:",
+      "pairs": [
+        { "left": "talented", "right": "có tài năng", "meaningVi": "a talented singer", "exampleEn": "She is one of the most talented singers in our school." },
+        { "left": "perform", "right": "biểu diễn", "meaningVi": "perform on stage", "exampleEn": "Our band will perform two songs tonight." },
+        { "left": "audience", "right": "khán giả", "meaningVi": "a large audience", "exampleEn": "The audience sang along with the band." },
+        { "left": "instrument", "right": "nhạc cụ", "meaningVi": "a musical instrument", "exampleEn": "The dan bau is a traditional Vietnamese instrument." },
+        { "left": "judge", "right": "giám khảo; đánh giá", "meaningVi": "a panel of judges", "exampleEn": "The judges gave him the highest score." },
+        { "left": "contest", "right": "cuộc thi", "meaningVi": "enter a contest", "exampleEn": "More than fifty students entered the singing contest." }
+      ]
+    },
+    {
+      "id": "tv1b-02",
+      "type": "matching",
+      "instruction": "Ghép từ chủ đề Cộng đồng với nghĩa:",
+      "pairs": [
+        { "left": "volunteer", "right": "tình nguyện viên; làm tình nguyện", "meaningVi": "work as a volunteer", "exampleEn": "Ten volunteers taught English at the village school." },
+        { "left": "donate", "right": "quyên góp, hiến tặng", "meaningVi": "donate books", "exampleEn": "We donated our old books to the library." },
+        { "left": "charity", "right": "tổ chức từ thiện, việc từ thiện", "meaningVi": "raise money for charity", "exampleEn": "The concert raised money for charity." },
+        { "left": "generous", "right": "hào phóng, rộng lượng", "meaningVi": "a generous donation", "exampleEn": "Thank you for your generous donation." },
+        { "left": "remote", "right": "xa xôi, hẻo lánh", "meaningVi": "a remote area", "exampleEn": "Children in remote areas often walk far to school." },
+        { "left": "orphanage", "right": "trại trẻ mồ côi", "meaningVi": "visit an orphanage", "exampleEn": "Our class visited an orphanage last weekend." }
+      ]
+    },
+    {
+      "id": "tv1b-03",
+      "type": "context_fill",
+      "question": "The ______ clapped loudly when the band finished the last song.",
+      "options": ["instrument", "album", "contest", "audience"],
+      "answerIndex": 3,
+      "sentenceCompleted": "The audience clapped loudly when the band finished the last song.",
+      "sentenceVi": "Khán giả vỗ tay thật lớn khi ban nhạc kết thúc bài hát cuối.",
+      "explanationVi": "Người vỗ tay (clap) khi xem biểu diễn là 'audience' (khán giả).",
+      "whyWrong": {
+        "0": "'instrument' nghĩa là \"nhạc cụ\", không hợp nghĩa câu này.",
+        "1": "'album' nghĩa là \"album nhạc\", không hợp nghĩa câu này.",
+        "2": "'contest' nghĩa là \"cuộc thi\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "tv1b-04",
+      "type": "context_fill",
+      "question": "Our class sold handmade cards to ______ for the new library.",
+      "options": ["upload", "perform", "take part in", "raise money"],
+      "answerIndex": 3,
+      "sentenceCompleted": "Our class sold handmade cards to raise money for the new library.",
+      "sentenceVi": "Lớp tôi bán thiệp thủ công để gây quỹ cho thư viện mới.",
+      "explanationVi": "'raise money for something' = gây quỹ cho việc gì.",
+      "whyWrong": {
+        "0": "'upload' nghĩa là \"tải lên\", không hợp nghĩa câu này.",
+        "1": "'perform' nghĩa là \"biểu diễn\", không hợp nghĩa câu này.",
+        "2": "'take part in' nghĩa là \"tham gia\", không hợp nghĩa câu này."
+      }
+    },
+    {
+      "id": "tv1b-05",
+      "type": "word_family",
+      "question": "Every ______, large or small, helps us build more schools.",
+      "options": ["donate", "donation", "donor", "donated"],
+      "answerIndex": 1,
+      "sentenceCompleted": "Every donation, large or small, helps us build more schools.",
+      "sentenceVi": "Mỗi khoản quyên góp, dù lớn hay nhỏ, đều giúp chúng tôi xây thêm trường.",
+      "explanationVi": "Sau 'Every' cần danh từ số ít; nghĩa 'khoản quyên góp' -> 'donation'.",
+      "whyWrong": {
+        "0": "'donate' là động từ, không đứng sau 'Every'.",
+        "2": "'donor' là NGƯỜI quyên góp, không hợp với 'large or small'.",
+        "3": "'donated' là động từ/phân từ, không làm chủ ngữ."
+      }
+    },
+    {
+      "id": "tv1b-06",
+      "type": "word_family",
+      "question": "Her ______ at the school concert was amazing.",
+      "options": ["perform", "performer", "performance", "performed"],
+      "answerIndex": 2,
+      "sentenceCompleted": "Her performance at the school concert was amazing.",
+      "sentenceVi": "Màn trình diễn của bạn ấy ở buổi hòa nhạc trường thật tuyệt vời.",
+      "explanationVi": "Sau tính từ sở hữu 'Her' cần danh từ; nghĩa 'màn trình diễn' -> 'performance'.",
+      "whyWrong": {
+        "0": "'perform' là động từ.",
+        "1": "'performer' là người biểu diễn; 'Her performer' sai nghĩa.",
+        "3": "'performed' là động từ quá khứ."
+      }
+    },
+    {
+      "id": "tv1b-07",
+      "type": "collocation_phrasal",
+      "question": "More than 200 students took ______ in the clean-up project.",
+      "options": ["place", "part", "care", "turns"],
+      "answerIndex": 1,
+      "sentenceCompleted": "More than 200 students took part in the clean-up project.",
+      "sentenceVi": "Hơn 200 học sinh đã tham gia dự án dọn dẹp.",
+      "explanationVi": "Cụm cố định 'take part in' = tham gia (= participate in).",
+      "whyWrong": {
+        "0": "'take place' = diễn ra, không có tân ngữ và chủ ngữ là sự kiện.",
+        "2": "'take care of' = chăm sóc, đi với 'of'.",
+        "3": "'take turns' = thay phiên nhau, đi với V-ing."
+      }
+    },
+    {
+      "id": "tv1b-08",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'tình nguyện viên; làm tình nguyện'",
+      "hintFirstLetter": "v________",
+      "answer": "volunteer",
+      "acceptVariants": ["volunteer"],
+      "sentenceCompleted": "Ten volunteers taught English at the village school.",
+      "sentenceVi": "Mười tình nguyện viên đã dạy tiếng Anh ở trường làng.",
+      "explanationVi": "volunteer (/ˌvɒl.ənˈtɪə/) = tình nguyện viên; làm tình nguyện."
+    },
+    {
+      "id": "tv1b-09",
+      "type": "typing_recall",
+      "promptVi": "Gõ từ/cụm từ tiếng Anh có nghĩa: 'cộng đồng'",
+      "hintFirstLetter": "c________",
+      "answer": "community",
+      "acceptVariants": ["community"],
+      "sentenceCompleted": "We want to do something useful for our community.",
+      "sentenceVi": "Chúng tôi muốn làm điều gì đó có ích cho cộng đồng.",
+      "explanationVi": "community (/kəˈmjuː.nə.ti/) = cộng đồng."
+    }
+  ],
+  "grammar": {
+    "id": "thpt-g-past-simple-continuous",
+    "title": "Quá khứ đơn vs Quá khứ tiếp diễn (when / while)",
+    "summary": "Quá khứ tiếp diễn (was/were + V-ing) tả việc ĐANG diễn ra ở một thời điểm trong quá khứ. Quá khứ đơn (V2/ed) kể việc xảy ra và kết thúc, hoặc việc XEN VÀO.",
+    "whenToUse": [
+      {
+        "type": "Quá khứ đơn (V2/ed)",
+        "rule": "Việc đã xảy ra và kết thúc, có mốc: yesterday, last week, ago, in 2020.",
+        "exampleEn": "We visited an orphanage last Sunday.",
+        "exampleVi": "Chủ nhật tuần trước chúng tôi đã đến thăm trại trẻ mồ côi."
+      },
+      {
+        "type": "Quá khứ tiếp diễn (was/were + V-ing)",
+        "rule": "Việc đang diễn ra tại một thời điểm cụ thể trong quá khứ: at 8 p.m. yesterday, at this time last week.",
+        "exampleEn": "At 8 p.m. yesterday, the band was performing on stage.",
+        "exampleVi": "Lúc 8 giờ tối qua, ban nhạc đang biểu diễn trên sân khấu."
+      },
+      {
+        "type": "Kết hợp với when / while",
+        "rule": "Việc đang diễn ra (dài) dùng tiếp diễn, việc xen vào (ngắn) dùng quá khứ đơn. 'while' thường đi với vế tiếp diễn, 'when' thường đi với vế quá khứ đơn.",
+        "exampleEn": "While we were cleaning the park, it started to rain.",
+        "exampleVi": "Khi chúng tôi đang dọn công viên thì trời bắt đầu mưa."
+      }
+    ],
+    "whenNotToUse": [
+      {
+        "rule": "KHÔNG chia tiếp diễn với động từ chỉ trạng thái (know, like, want, need, believe)",
+        "explanation": "Những động từ này không diễn tả hành động đang diễn ra, nên dùng quá khứ đơn.",
+        "wrong": "I was knowing her when we were at primary school.",
+        "right": "I knew her when we were at primary school."
+      },
+      {
+        "rule": "KHÔNG dùng tiếp diễn cho chuỗi việc xảy ra lần lượt",
+        "explanation": "Các hành động nối tiếp nhau đều dùng quá khứ đơn.",
+        "wrong": "He was coming in, was sitting down and was playing the guitar.",
+        "right": "He came in, sat down and played the guitar."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "tg1b-01",
+        "type": "multiple_choice",
+        "question": "While the volunteers ______ trees, a reporter came to interview them.",
+        "options": ["planted", "were planting", "are planting", "plant"],
+        "answerIndex": 1,
+        "sentenceCompleted": "While the volunteers were planting trees, a reporter came to interview them.",
+        "sentenceVi": "Khi các tình nguyện viên đang trồng cây thì một phóng viên đến phỏng vấn họ.",
+        "explanationVi": "'While' + việc đang diễn ra trong quá khứ -> 'were planting'; việc xen vào 'came' ở quá khứ đơn.",
+        "whyWrong": {
+          "0": "'planted' không thể hiện việc đang diễn ra khi phóng viên đến.",
+          "2": "'are planting' là hiện tại tiếp diễn, sai thời gian với 'came'.",
+          "3": "'plant' là hiện tại đơn, sai thời gian."
+        }
+      },
+      {
+        "id": "tg1b-02",
+        "type": "multiple_choice",
+        "question": "Our school ______ a charity concert two weeks ago.",
+        "options": ["was organising", "organises", "organised", "has organised"],
+        "answerIndex": 2,
+        "sentenceCompleted": "Our school organised a charity concert two weeks ago.",
+        "sentenceVi": "Trường tôi đã tổ chức một buổi hòa nhạc từ thiện hai tuần trước.",
+        "explanationVi": "'two weeks ago' là mốc thời gian đã kết thúc -> quá khứ đơn.",
+        "whyWrong": {
+          "0": "Không có thời điểm cụ thể nào cho thấy việc 'đang diễn ra'.",
+          "1": "'organises' là hiện tại đơn.",
+          "3": "Hiện tại hoàn thành không đi với 'ago'."
+        }
+      },
+      {
+        "id": "tg1b-03",
+        "type": "multiple_choice",
+        "question": "At nine o'clock last night, I ______ to my favourite album.",
+        "options": ["listened", "was listening", "am listening", "have listened"],
+        "answerIndex": 1,
+        "sentenceCompleted": "At nine o'clock last night, I was listening to my favourite album.",
+        "sentenceVi": "Lúc chín giờ tối qua, tôi đang nghe album yêu thích.",
+        "explanationVi": "Thời điểm cụ thể trong quá khứ 'At nine o'clock last night' -> quá khứ tiếp diễn.",
+        "whyWrong": {
+          "0": "Với giờ cụ thể, cần diễn tả việc đang diễn ra lúc đó.",
+          "2": "'am listening' là hiện tại tiếp diễn.",
+          "3": "Hiện tại hoàn thành không đi với thời điểm quá khứ cụ thể."
+        }
+      },
+      {
+        "id": "tg1b-04",
+        "type": "multiple_choice",
+        "question": "The singer was performing when the lights ______ out.",
+        "options": ["were going", "go", "have gone", "went"],
+        "answerIndex": 3,
+        "sentenceCompleted": "The singer was performing when the lights went out.",
+        "sentenceVi": "Ca sĩ đang biểu diễn thì đèn vụt tắt.",
+        "explanationVi": "'when' + việc ngắn xen vào -> quá khứ đơn 'went'.",
+        "whyWrong": {
+          "0": "Đèn tắt là việc xảy ra tức thì, không kéo dài.",
+          "1": "'go' là hiện tại, sai thời gian.",
+          "2": "Hiện tại hoàn thành không dùng trong vế 'when' này."
+        }
+      },
+      {
+        "id": "tg1b-05",
+        "type": "error_spot",
+        "question": "Chọn câu ĐÚNG ngữ pháp:",
+        "options": [
+          "We was having dinner when she called.",
+          "We were having dinner when she called.",
+          "We were having dinner when she was calling.",
+          "We had dinner while she called us at 7 p.m. now."
+        ],
+        "answerIndex": 1,
+        "sentenceCompleted": "We were having dinner when she called.",
+        "sentenceVi": "Chúng tôi đang ăn tối thì cô ấy gọi.",
+        "explanationVi": "Chủ ngữ 'We' + were + V-ing; việc xen vào 'called' ở quá khứ đơn.",
+        "whyWrong": {
+          "0": "'We' đi với 'were', không đi với 'was'.",
+          "2": "Cuộc gọi là việc xen vào nên dùng quá khứ đơn 'called'.",
+          "3": "'now' mâu thuẫn với động từ ở quá khứ."
+        }
+      }
+    ]
+  },
+  "examPractice": {
+    "noticeCloze": {
+      "title": "Dạng 1: Đọc điền Thông báo (6 câu - Mức độ Nền tảng)",
+      "passage": "MUSIC FOR KINDNESS - VOLUNTEERS NEEDED!\nThe Student Union is holding a charity concert (1) ______ 20 December in the school hall. All the money we raise will go to children in remote villages. Last year, more than 500 people (2) ______ to our concert!\nWe are looking for (3) ______ students to sing, dance or play an instrument. If you are not a performer, you can still help us (4) ______ tickets and welcome guests. No experience is needed, (5) ______ you must be friendly and on time.\nPlease sign up at Room 12 before Friday. Your (6) ______ will bring smiles to many children!",
+      "questions": [
+        {
+          "number": 1,
+          "options": ["in", "on", "at", "by"],
+          "answerIndex": 1,
+          "sentenceCompleted": "The Student Union is holding a charity concert on 20 December in the school hall.",
+          "sentenceVi": "Hội học sinh tổ chức buổi hòa nhạc từ thiện vào ngày 20 tháng 12 tại hội trường trường.",
+          "explanationVi": "Trước ngày cụ thể (20 December) dùng 'on'.",
+          "whyWrong": {
+            "0": "'in' dùng với tháng hoặc năm (in December), có thêm ngày thì phải dùng 'on'.",
+            "2": "'at' dùng với giờ cụ thể.",
+            "3": "'by' nghĩa là 'muộn nhất là', dùng cho hạn chót chứ không cho ngày tổ chức."
+          }
+        },
+        {
+          "number": 2,
+          "options": ["come", "came", "were coming", "have come"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Last year, more than 500 people came to our concert!",
+          "sentenceVi": "Năm ngoái, hơn 500 người đã đến buổi hòa nhạc của chúng tôi!",
+          "explanationVi": "'Last year' là mốc quá khứ đã kết thúc -> quá khứ đơn 'came'.",
+          "whyWrong": {
+            "0": "'come' là hiện tại đơn.",
+            "2": "Không có dấu hiệu việc đang diễn ra tại một thời điểm.",
+            "3": "Hiện tại hoàn thành không đi với 'last year'."
+          }
+        },
+        {
+          "number": 3,
+          "options": ["talent", "talents", "talented", "talentedly"],
+          "answerIndex": 2,
+          "sentenceCompleted": "We are looking for talented students to sing, dance or play an instrument.",
+          "sentenceVi": "Chúng tôi đang tìm những học sinh có tài năng để hát, nhảy hoặc chơi nhạc cụ.",
+          "explanationVi": "Trước danh từ 'students' cần tính từ -> 'talented'.",
+          "whyWrong": {
+            "0": "'talent' là danh từ, không bổ nghĩa cho 'students' trong câu này.",
+            "1": "'talents' là danh từ số nhiều.",
+            "3": "Vị trí này cần tính từ, không phải trạng từ."
+          }
+        },
+        {
+          "number": 4,
+          "options": ["sell", "selling", "sold", "sells"],
+          "answerIndex": 0,
+          "sentenceCompleted": "If you are not a performer, you can still help us sell tickets and welcome guests.",
+          "sentenceVi": "Nếu bạn không biểu diễn, bạn vẫn có thể giúp chúng tôi bán vé và đón khách.",
+          "explanationVi": "'help someone (to) do something' -> V nguyên mẫu 'sell', song song với 'welcome'.",
+          "whyWrong": {
+            "1": "'help someone' không đi với V-ing.",
+            "2": "'sold' là quá khứ, sai cấu trúc.",
+            "3": "Không chia động từ sau 'help us'."
+          }
+        },
+        {
+          "number": 5,
+          "options": ["so", "because", "but", "or"],
+          "answerIndex": 2,
+          "sentenceCompleted": "No experience is needed, but you must be friendly and on time.",
+          "sentenceVi": "Không cần kinh nghiệm, nhưng bạn phải thân thiện và đúng giờ.",
+          "explanationVi": "Hai vế đối lập: KHÔNG cần kinh nghiệm ↔ PHẢI thân thiện -> 'but'.",
+          "whyWrong": {
+            "0": "'so' chỉ kết quả, không hợp nghĩa.",
+            "1": "'because' chỉ nguyên nhân, không hợp nghĩa.",
+            "3": "'or' chỉ sự lựa chọn, không hợp nghĩa."
+          }
+        },
+        {
+          "number": 6,
+          "options": ["generous", "generosity", "generously", "generate"],
+          "answerIndex": 1,
+          "sentenceCompleted": "Your generosity will bring smiles to many children!",
+          "sentenceVi": "Sự hào phóng của bạn sẽ mang nụ cười đến cho nhiều trẻ em!",
+          "explanationVi": "Sau tính từ sở hữu 'Your' cần danh từ làm chủ ngữ -> 'generosity' (lòng hào phóng).",
+          "whyWrong": {
+            "0": "'generous' là tính từ, không làm chủ ngữ.",
+            "2": "'generously' là trạng từ.",
+            "3": "'generate' là động từ (tạo ra), chỉ trông giống về mặt chữ."
+          }
+        }
+      ]
+    },
+    "arrangement": {
+      "title": "Dạng 3: Sắp xếp hội thoại và lá thư (Mức 5.5 - 6.5đ)",
+      "items": [
+        {
+          "id": "arr1b-01",
+          "instruction": "Sắp xếp đoạn hội thoại ngắn giữa Mai và Tom:",
+          "sentences": {
+            "a": "Tom: That sounds meaningful. Can I join you next time?",
+            "b": "Mai: I was at the orphanage. Our club was teaching the children to sing.",
+            "c": "Tom: Hi Mai! I called you yesterday afternoon, but you didn't answer. Where were you?",
+            "d": "Mai: Of course! We go there every Saturday."
+          },
+          "options": ["c - b - a - d", "c - a - b - d", "b - c - a - d", "c - d - a - b"],
+          "answerIndex": 0,
+          "explanationVi": "Tom hỏi Mai ở đâu (c) -> Mai trả lời nơi mình ở và việc đang làm (b) -> Tom khen và xin tham gia (a) -> Mai đồng ý 'Of course!' (d)."
+        },
+        {
+          "id": "arr1b-02",
+          "instruction": "Sắp xếp các câu sau thành một bức thư hoàn chỉnh:",
+          "sentences": {
+            "a": "With the money we raised, we bought 300 books for a village school.",
+            "b": "I hope you can come to Viet Nam and join us next year. Love, Lan.",
+            "c": "First, we sang and danced for two hours in the school hall.",
+            "d": "Dear Emma, I'm writing to tell you about our charity concert last week.",
+            "e": "After that, we sold cakes and drinks to the audience."
+          },
+          "options": ["d - e - a - c - b", "c - e - d - a - b", "d - c - e - a - b", "d - a - c - b - e"],
+          "answerIndex": 2,
+          "explanationVi": "Mở thư 'Dear Emma' (d) -> hoạt động đầu tiên 'First' (c) -> hoạt động tiếp theo 'After that' (e) -> kết quả dùng số tiền quyên được (a) -> kết thư 'Love, Lan' (b)."
+        }
+      ]
+    }
+  }
+}
