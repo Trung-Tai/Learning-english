@@ -1,6 +1,6 @@
 "use client";
 
-import { BarChart3, Briefcase, Clock, GraduationCap, Home, LogIn, LogOut } from "lucide-react";
+import { BarChart3, Briefcase, Clock, GraduationCap, Home, LogIn, LogOut, MessagesSquare } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useApp } from "../providers/AppContext";
@@ -21,6 +21,7 @@ export function Navbar() {
     { href: "/", label: "Trang chủ", icon: Home },
     { href: "/learn/worker_fast_track/worker-u01", label: "Đi làm cấp tốc", icon: Briefcase },
     { href: "/learn/thpt_8plus/thpt-lv1-u01", label: "THPT 8+", icon: GraduationCap },
+    { href: "/chat", label: "Chat AI", icon: MessagesSquare },
     ...(isAdmin ? [{ href: "/analytics", label: "Thống kê", icon: BarChart3 }] : []),
   ];
 

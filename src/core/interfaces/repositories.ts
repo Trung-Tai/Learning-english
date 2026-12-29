@@ -1,9 +1,13 @@
 import type {
   AuthProviderType,
   AnalyticsSummaryDto,
+  ChatConversationDto,
+  ChatMessageDto,
+  ChatRole,
   OAuthUserProfile,
   ProgressDto,
   TrackId,
+  TutorReply,
   UserEntity,
 } from "./types";
 
@@ -59,6 +63,39 @@ export interface IProgressRepository {
     isCorrect: boolean;
     selectedAnswer?: string;
   }): Promise<void>;
+}
+
+export interface ConversationMemory {
+  id: string;
+  summary: string | null;
+  summaryUpTo: number;
+}
+
+export interface IChatRepository {
+  listConversations(userId: string): Promise<ChatConversationDto[]>;
+  findConversation(userId: string, id: string): Promise<ConversationMemory | null>;
+  /** Trả về false nếu đoạn chat không tồn tại hoặc không phải của người dùng này. */
+  deleteConversation(userId: string, id: string): Promise<boolean>;
+  /** Các tin mới nhất trước `beforeId`, xếp theo thứ tự thời gian. */
+  listMessages(conversationId: string, limit: number, beforeId?: number): Promise<ChatMessageDto[]>;
+  /** Các tin chưa nằm trong phần tóm tắt. */
+  listMessagesAfter(
+    conversationId: string,
+    afterId: number
+  ): Promise<Array<{ id: number; role: ChatRole; content: string }>>;
+  /** Lưu tin của người học cùng câu trả lời; tạo đoạn chat mới nếu chưa có `conversationId`. */
+  saveExchange(data: {
+    userId: string;
+    conversationId?: string;
+    title: string;
+    userText: string;
+    answer: TutorReply;
+  }): Promise<{ conversation: ChatConversationDto; messages: ChatMessageDto[] }>;
+  /** Chỉ ghi khi phần tóm tắt chưa bị một request khác cập nhật trước. */
+  updateSummary(id: string, previousUpTo: number, summary: string, summaryUpTo: number): Promise<void>;
+  /** Tăng số tin trong ngày rồi trả về tổng mới. */
+  incrementDailyUsage(userId: string, day: string): Promise<number>;
+  decrementDailyUsage(userId: string, day: string): Promise<void>;
 }
 
 export interface IAnalyticsRepository {

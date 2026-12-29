@@ -36,6 +36,51 @@ model User {
   attempts      ExerciseAttempt[]
   visits        VisitLog[]
   studySessions StudySession[]
+  conversations ChatConversation[]
+  chatUsage     ChatUsage[]
+}
+
+model ChatConversation {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title       String
+  /// Tóm tắt phần đầu của đoạn chat dài, để AI vẫn nhớ mà không phải gửi lại toàn bộ.
+  summary     String?
+  /// Id tin nhắn cuối cùng đã nằm trong phần tóm tắt.
+  summaryUpTo Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @default(now())
+
+  messages ChatMessage[]
+
+  @@index([userId, updatedAt])
+}
+
+model ChatMessage {
+  id             Int              @id @default(autoincrement())
+  conversationId String
+  conversation   ChatConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  /// "user" hoặc "assistant"
+  role           String
+  content        String
+  /// Bản dịch tiếng Việt, chỉ có ở tin của AI.
+  translationVi  String?
+  /// Các lỗi cần sửa, chỉ có ở tin tiếng Anh của người học; mảng rỗng nghĩa là không có lỗi.
+  corrections    Json?
+  createdAt      DateTime         @default(now())
+
+  @@index([conversationId, id])
+}
+
+/// Đếm số tin mỗi ngày, tách khỏi ChatMessage để xóa đoạn chat không làm mất số đếm.
+model ChatUsage {
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  day    String
+  count  Int    @default(0)
+
+  @@id([userId, day])
 }
 
 model RefreshToken {

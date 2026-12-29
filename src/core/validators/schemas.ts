@@ -44,6 +44,15 @@ export const attemptSchema = z.object({
   selectedAnswer: z.string().optional(),
 });
 
+export const chatMessageSchema = z.object({
+  conversationId: z.string().min(1).max(64).optional(),
+  content: z.string().trim().min(1, "Hãy nhập tin nhắn.").max(2000, "Tin nhắn dài tối đa 2000 ký tự."),
+});
+
+export const chatHistorySchema = z.object({
+  before: z.coerce.number().int().positive().optional(),
+});
+
 export const visitSchema = z.object({
   visitorId: z.string().min(4).max(120),
   path: z.string().min(1).max(255),

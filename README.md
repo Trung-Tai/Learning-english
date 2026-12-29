@@ -56,7 +56,21 @@ Quyền có hiệu lực ngay, chỉ cần tải lại trang. Khi chạy web b�
 
 ---
 
-## 5. RESTful API (`/api/v1/...`)
+## 5. Chat AI
+
+Trang `/chat` cho người học trò chuyện tiếng Anh với AI (Claude). AI trả lời theo trình độ, sửa lỗi từng tin kèm giải thích tiếng Việt, có bản dịch, nói bằng mic và đọc to câu trả lời. Đoạn chat lưu theo tài khoản; khi dài quá 40 tin, phần cũ được tóm tắt lại để AI vẫn nhớ ngữ cảnh.
+
+Để bật, tạo API key trong [Claude Console](https://platform.claude.com/) (tính phí theo lượng dùng), điền vào `.env` rồi chạy lại `docker compose up -d web`:
+
+- `ANTHROPIC_API_KEY` — để trống thì trang báo Chat AI chưa được bật
+- `CHAT_MODEL` — mặc định `claude-opus-5-6`
+- `CHAT_DAILY_LIMIT` — số tin tối đa mỗi người mỗi ngày, mặc định 100
+
+Nói bằng mic dùng tính năng nhận giọng nói có sẵn của Chrome/Edge; âm thanh do dịch vụ của trình duyệt xử lý và mic chỉ bật được qua `http://localhost` hoặc `https://`.
+
+---
+
+## 6. RESTful API (`/api/v1/...`)
 
 - **Auth & OAuth 2.0:**
   - `POST /api/v1/auth/register` — Đăng ký tài khoản + cấp JWT & Refresh Token
@@ -70,6 +84,10 @@ Quyền có hiệu lực ngay, chỉ cần tải lại trang. Khi chạy web b�
   - `GET /api/v1/tracks` — Lấy lộ trình Worker & THPT 8+ (yêu cầu JWT)
   - `GET /api/v1/tracks/[track]/units/[unitId]` — Lấy nội dung chi tiết bài học (yêu cầu JWT)
   - `GET /api/v1/progress`, `POST /api/v1/progress`, `PUT /api/v1/progress/[unitId]` — Lưu tiến độ & lịch sử trả lời (yêu cầu JWT)
+- **Chat AI (yêu cầu JWT):**
+  - `GET /api/v1/chat/conversations` — Danh sách đoạn chat và trạng thái bật/tắt
+  - `GET /api/v1/chat/conversations/[id]?before=` — Tin nhắn của một đoạn chat, `DELETE` để xóa
+  - `POST /api/v1/chat/messages` — Gửi tin, nhận câu trả lời và phần sửa lỗi
 - **Thống kê truy cập & Thời gian học:**
   - `POST /api/v1/analytics/visit` — Ghi nhận lượt truy cập (`VisitLog`)
   - `POST /api/v1/analytics/session/heartbeat` — Cập nhật thời gian học thực tế (`StudySession`)

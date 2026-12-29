@@ -1,11 +1,15 @@
 import type {
   AnalyticsSummaryDto,
   AuthTokenResponse,
+  ChatConversationDto,
+  ChatMessageDto,
+  ChatRole,
   JwtPayloadData,
   OAuthUserProfile,
   ProgressDto,
   SafeUserDto,
   TrackId,
+  TutorReply,
 } from "./types";
 
 export interface IPasswordHasher {
@@ -71,6 +75,35 @@ export interface IProgressService {
       selectedAnswer?: string;
     }
   ): Promise<void>;
+}
+
+export interface TutorTurn {
+  role: ChatRole;
+  content: string;
+}
+
+export interface ITutorAi {
+  isConfigured(): boolean;
+  /** Trả lời tin cuối trong `turns` và sửa lỗi tiếng Anh của tin đó. */
+  reply(input: { summary: string | null; turns: TutorTurn[] }): Promise<TutorReply>;
+  /** Gộp phần tóm tắt cũ với các tin tiếp theo thành một bản tóm tắt mới. */
+  summarize(input: { summary: string | null; turns: TutorTurn[] }): Promise<string>;
+}
+
+export interface IChatService {
+  getOverview(userId: string): Promise<{ enabled: boolean; conversations: ChatConversationDto[] }>;
+  getMessages(
+    userId: string,
+    conversationId: string,
+    beforeId?: number
+  ): Promise<{ messages: ChatMessageDto[]; hasMore: boolean }>;
+  sendMessage(
+    userId: string,
+    input: { conversationId?: string; content: string }
+  ): Promise<{ conversation: ChatConversationDto; messages: ChatMessageDto[] }>;
+  /** Tóm tắt phần cũ nếu đoạn chat đã dài; chạy sau khi đã trả lời người học. */
+  compactIfNeeded(userId: string, conversationId: string): Promise<void>;
+  deleteConversation(userId: string, conversationId: string): Promise<void>;
 }
 
 export interface IAnalyticsService {

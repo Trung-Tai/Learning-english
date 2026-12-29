@@ -68,6 +68,36 @@ export interface ProgressDto {
   updatedAt: string;
 }
 
+export interface GrammarCorrection {
+  original: string;
+  corrected: string;
+  explanationVi: string;
+}
+
+export type ChatRole = "user" | "assistant";
+
+export interface ChatMessageDto {
+  id: number;
+  role: ChatRole;
+  content: string;
+  translationVi: string | null;
+  /** null: không kiểm tra (tin của AI, hoặc tin không phải tiếng Anh); []: không có lỗi. */
+  corrections: GrammarCorrection[] | null;
+  createdAt: string;
+}
+
+export interface ChatConversationDto {
+  id: string;
+  title: string;
+  updatedAt: string;
+}
+
+export interface TutorReply {
+  reply: string;
+  replyVi: string;
+  corrections: GrammarCorrection[] | null;
+}
+
 export interface DailyTrafficPoint {
   date: string;
   visits: number;

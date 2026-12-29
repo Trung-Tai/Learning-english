@@ -1,3 +1,4 @@
+import { AnthropicTutor } from "./ai/AnthropicTutor";
 import { BcryptPasswordHasher } from "./auth/BcryptPasswordHasher";
 import { JoseTokenService } from "./auth/JoseTokenService";
 import {
@@ -8,12 +9,14 @@ import {
 import { prisma } from "./db/prisma";
 import { FileLessonRepository } from "./repositories/FileLessonRepository";
 import { PrismaAnalyticsRepository } from "./repositories/PrismaAnalyticsRepository";
+import { PrismaChatRepository } from "./repositories/PrismaChatRepository";
 import { PrismaOAuthAccountRepository } from "./repositories/PrismaOAuthAccountRepository";
 import { PrismaProgressRepository } from "./repositories/PrismaProgressRepository";
 import { PrismaRefreshTokenRepository } from "./repositories/PrismaRefreshTokenRepository";
 import { PrismaUserRepository } from "./repositories/PrismaUserRepository";
 import { AnalyticsService } from "./services/AnalyticsService";
 import { AuthService } from "./services/AuthService";
+import { ChatService } from "./services/ChatService";
 import { LessonService } from "./services/LessonService";
 import { ProgressService } from "./services/ProgressService";
 
@@ -42,4 +45,5 @@ export const authService = new AuthService(
 
 export const lessonService = new LessonService(lessonRepo);
 export const progressService = new ProgressService(progressRepo);
+export const chatService = new ChatService(new PrismaChatRepository(prisma), new AnthropicTutor());
 export const analyticsService = new AnalyticsService(analyticsRepo);
