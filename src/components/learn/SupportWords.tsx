@@ -2,26 +2,22 @@
 
 import { ChevronDown, Search, Volume2 } from "lucide-react";
 import { useId, useState } from "react";
+import type { SupportWord } from "@/core/interfaces/lesson";
 import { useApp } from "../providers/AppContext";
-
-export type LessonSection = "vocabulary" | "grammar" | "speaking" | "exam";
-
-export interface SupportWord {
-  word: string;
-  ipa: string;
-  partOfSpeech: string;
-  meaningVi: string;
-  pastForm?: string;
-  /** Phần của bài mà từ này xuất hiện lần đầu. */
-  section: LessonSection;
-  exampleEn: string;
-  exampleVi?: string;
-}
 
 const PREVIEW_COUNT = 12;
 
 /** Các từ có trong câu của phần này nhưng không nằm trong bộ từ vựng chính của bài. */
-export function SupportWords({ words, context }: { words: SupportWord[]; context: string }) {
+export function SupportWords({
+  words,
+  context,
+  showAll = false,
+}: {
+  words: SupportWord[];
+  context: string;
+  /** Hiện hết từ ngay, dùng cho trang ngày học vì mỗi ngày chỉ có ít từ. */
+  showAll?: boolean;
+}) {
   const { speakEnglish } = useApp();
   const listId = useId();
   const [expanded, setExpanded] = useState(false);
@@ -35,7 +31,7 @@ export function SupportWords({ words, context }: { words: SupportWord[]; context
         [w.word, w.pastForm ?? "", w.meaningVi].some((text) => text.toLowerCase().includes(keyword))
       )
     : words;
-  const visible = expanded || keyword ? matched : matched.slice(0, PREVIEW_COUNT);
+  const visible = showAll || expanded || keyword ? matched : matched.slice(0, PREVIEW_COUNT);
 
   return (
     <section className="card p-5 sm:p-7">
@@ -48,7 +44,7 @@ export function SupportWords({ words, context }: { words: SupportWord[]; context
             Những từ mới xuất hiện trong {context}. Xem qua trước để hiểu câu; từ đã có ở các bài trước không lặp lại.
           </p>
         </div>
-        {words.length > PREVIEW_COUNT && (
+        {!showAll && words.length > PREVIEW_COUNT && (
           <label className="relative w-full sm:w-60">
             <span className="sr-only">Tìm từ hoặc nghĩa</span>
             <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
@@ -65,7 +61,7 @@ export function SupportWords({ words, context }: { words: SupportWord[]; context
 
       <ul id={listId} className="mt-5 grid gap-x-8 md:grid-cols-2">
         {visible.map((w) => (
-          <li key={w.word} className="flex items-start gap-3 border-t border-slate-200 py-3">
+          <li key={w.word} data-study-item={w.word} className="flex items-start gap-3 border-t border-slate-200 py-3">
             <button
               type="button"
               onClick={() => speakEnglish(w.word)}
@@ -94,7 +90,7 @@ export function SupportWords({ words, context }: { words: SupportWord[]; context
         <p className="mt-2 text-sm text-slate-600">Không có từ nào khớp với “{query.trim()}”.</p>
       )}
 
-      {!keyword && words.length > PREVIEW_COUNT && (
+      {!showAll && !keyword && words.length > PREVIEW_COUNT && (
         <button
           type="button"
           onClick={() => setExpanded((v) => !v)}

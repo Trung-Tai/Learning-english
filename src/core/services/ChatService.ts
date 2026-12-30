@@ -1,7 +1,7 @@
 import { NotFoundError, ServiceUnavailableError, TooManyRequestsError, ValidationError } from "../errors/AppError";
 import type { IChatRepository } from "../interfaces/repositories";
 import type { IChatService, ITutorAi } from "../interfaces/services";
-import type { ChatConversationDto, ChatMessageDto } from "../interfaces/types";
+import type { ChatConversationDto, ChatMessageDto, StudyContextInput } from "../interfaces/types";
 
 const PAGE_SIZE = 50;
 /** Khi số tin chưa tóm tắt chạm mốc này thì tóm tắt phần cũ... */
@@ -54,7 +54,7 @@ export class ChatService implements IChatService {
 
   async sendMessage(
     userId: string,
-    input: { conversationId?: string; content: string }
+    input: { conversationId?: string; content: string; studyContext?: StudyContextInput }
   ): Promise<{ conversation: ChatConversationDto; messages: ChatMessageDto[] }> {
     if (!this.tutor.isConfigured()) {
       throw new ServiceUnavailableError("Chat AI chưa được bật trên máy chủ này.");
@@ -77,12 +77,14 @@ export class ChatService implements IChatService {
           ...history.slice(-MAX_HISTORY).map(({ role, content }) => ({ role, content })),
           { role: "user", content: input.content },
         ],
+        studyContext: input.studyContext,
       });
       // Chỉ lưu khi đã có câu trả lời, để gửi lại sau lỗi không tạo tin trùng.
       return await this.chatRepo.saveExchange({
         userId,
         conversationId: memory?.id,
-        title: toTitle(input.content),
+        // Câu hỏi trong bài thường giống nhau ("giải thích phần này"), nên đặt tên theo chỗ đang học.
+        title: toTitle(input.studyContext?.place ?? input.content),
         userText: input.content,
         answer,
       });

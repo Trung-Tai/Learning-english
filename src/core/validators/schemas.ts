@@ -33,6 +33,7 @@ export const saveProgressSchema = z.object({
   examScore: z.number().int().min(0).max(100).optional(),
   speakingDone: z.boolean().optional(),
   wrongQuestionIds: z.array(z.string()).optional(),
+  completedDay: z.string().regex(/^[A-Za-z0-9-]{1,40}$/).optional(),
   completed: z.boolean().optional(),
 });
 
@@ -47,6 +48,13 @@ export const attemptSchema = z.object({
 export const chatMessageSchema = z.object({
   conversationId: z.string().min(1).max(64).optional(),
   content: z.string().trim().min(1, "Hãy nhập tin nhắn.").max(2000, "Tin nhắn dài tối đa 2000 ký tự."),
+  studyContext: z
+    .object({
+      place: z.string().min(1).max(200),
+      screen: z.string().max(8000),
+      item: z.string().max(3000).optional(),
+    })
+    .optional(),
 });
 
 export const chatHistorySchema = z.object({

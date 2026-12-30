@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
-import { UnitWorkspace, type UnitPayload } from "@/components/learn/UnitWorkspace";
+import { UnitWorkspace } from "@/components/learn/UnitWorkspace";
 import { lessonService } from "@/core/container";
 import { requirePageSession } from "@/core/http/pageAuth";
+import type { UnitPayload } from "@/core/interfaces/lesson";
 import type { TrackId } from "@/core/interfaces/types";
 
 export const dynamic = "force-dynamic";

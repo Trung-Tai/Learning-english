@@ -123,6 +123,8 @@ model LessonProgress {
   examScore        Int       @default(0)
   speakingDone     Boolean   @default(false)
   wrongQuestionIds Json      @default("[]")
+  /// Các ngày đã học trong bài: [{ key, at }]
+  completedDays    Json      @default("[]")
   completedAt      DateTime?
   updatedAt        DateTime  @updatedAt
 

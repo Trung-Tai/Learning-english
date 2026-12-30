@@ -1,6 +1,6 @@
 "use client";
 
-import { BarChart3, Briefcase, Clock, GraduationCap, Home, LogIn, LogOut, MessagesSquare } from "lucide-react";
+import { BarChart3, CalendarDays, Clock, LogIn, LogOut, MessagesSquare } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useApp } from "../providers/AppContext";
@@ -18,9 +18,7 @@ export function Navbar() {
   const isAdmin = user?.role === "ADMIN";
 
   const navItems = [
-    { href: "/", label: "Trang chủ", icon: Home },
-    { href: "/learn/worker_fast_track/worker-u01", label: "Đi làm cấp tốc", icon: Briefcase },
-    { href: "/learn/thpt_8plus/thpt-lv1-u01", label: "THPT 8+", icon: GraduationCap },
+    { href: "/", label: "Lộ trình", icon: CalendarDays },
     { href: "/chat", label: "Chat AI", icon: MessagesSquare },
     ...(isAdmin ? [{ href: "/analytics", label: "Thống kê", icon: BarChart3 }] : []),
   ];
@@ -41,17 +39,17 @@ export function Navbar() {
         </Link>
 
         {/* Chưa đăng nhập thì chưa vào được bài học, nên không hiện menu */}
-        {user && <nav className="no-scrollbar order-3 -mx-1 flex w-full items-center justify-between overflow-x-auto px-1 sm:justify-start sm:gap-1 md:order-none md:mx-0 md:w-auto md:px-0">
+        {user && <nav className="no-scrollbar order-3 -mx-1 flex w-full items-center gap-1 overflow-x-auto px-1 md:order-none md:mx-0 md:w-auto md:px-0">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active =
-              item.href === "/" ? pathname === "/" : pathname.startsWith(item.href.split("/").slice(0, 3).join("/"));
+              item.href === "/" ? pathname === "/" || pathname.startsWith("/learn") : pathname.startsWith(item.href);
             return (
               <Link
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
-                className={`flex items-center gap-1.5 rounded-full px-2 py-2 text-[13px] font-semibold whitespace-nowrap sm:px-3.5 sm:text-sm transition ${
+                className={`flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-semibold whitespace-nowrap transition ${
                   active ? "bg-ink text-white" : "text-slate-600 hover:bg-white hover:text-ink"
                 }`}
               >

@@ -55,6 +55,12 @@ export interface OAuthUserProfile {
   expiresAt?: Date;
 }
 
+export interface CompletedDay {
+  /** Mã ngày trong bài, ví dụ "v1". */
+  key: string;
+  at: string;
+}
+
 export interface ProgressDto {
   unitId: string;
   track: string;
@@ -64,6 +70,7 @@ export interface ProgressDto {
   examScore: number;
   speakingDone: boolean;
   wrongQuestionIds: string[];
+  completedDays: CompletedDay[];
   completedAt: string | null;
   updatedAt: string;
 }
@@ -90,6 +97,14 @@ export interface ChatConversationDto {
   id: string;
   title: string;
   updatedAt: string;
+}
+
+/** Nội dung bài học đang hiện trên màn hình khi người học hỏi AI; không lưu lại. */
+export interface StudyContextInput {
+  place: string;
+  screen: string;
+  /** Câu hỏi hoặc từ người học vừa chạm vào. */
+  item?: string;
 }
 
 export interface TutorReply {

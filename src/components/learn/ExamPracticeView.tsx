@@ -2,49 +2,10 @@
 
 import { BookOpenCheck, Highlighter } from "lucide-react";
 import { useState } from "react";
+import type { ClozeSection, ExamPracticeData } from "@/core/interfaces/lesson";
+import { AskTutorButton } from "../chat/AskTutorButton";
 import { useApp } from "../providers/AppContext";
 import { FeedbackBanner } from "./ExerciseEngine";
-
-interface ExamQuestion {
-  number: number;
-  skill?: string;
-  question?: string;
-  options: string[];
-  answerIndex: number;
-  sentenceCompleted?: string;
-  sentenceVi?: string;
-  evidenceQuote?: string;
-  explanationVi: string;
-  whyWrong?: Record<string, string>;
-}
-
-interface ClozeSection {
-  title: string;
-  passage: string;
-  questions: ExamQuestion[];
-}
-
-interface ArrangementItem {
-  id: string;
-  number?: number;
-  instruction: string;
-  sentences: Record<string, string>;
-  options: string[];
-  answerIndex: number;
-  explanationVi: string;
-}
-
-export interface ExamPracticeData {
-  noticeCloze?: ClozeSection;
-  leafletCloze?: ClozeSection;
-  clozeText?: ClozeSection;
-  arrangement?: {
-    title: string;
-    items: ArrangementItem[];
-  };
-  readingShort?: ClozeSection;
-  readingLong?: ClozeSection;
-}
 
 function renderPassageWithHighlight(passage: string, highlightQuote: string | null) {
   if (!highlightQuote) return passage;
@@ -111,7 +72,7 @@ export function ExamPracticeView({
     const currentHighlight = activeEvidence[key] ?? null;
 
     return (
-      <section key={key} className="card p-5 sm:p-6">
+      <section key={key} data-study-section className="card p-5 sm:p-6">
         <div className="mb-3 flex items-center gap-2">
           <BookOpenCheck className="h-5 w-5 text-brand-600" />
           <h3 className="text-xl font-extrabold text-ink">{data.title}</h3>
@@ -131,12 +92,18 @@ export function ExamPracticeView({
               answered && !isCorrect && q.whyWrong ? q.whyWrong[String(chosen)] : undefined;
 
             return (
-              <div key={qKey} className="rounded-2xl border border-slate-200 p-4 sm:p-5">
+              <div
+                key={qKey}
+                data-study-item={`Câu ${q.number}${q.question ? `: ${q.question}` : ` (${data.title})`}`.replace(/\s+/g, " ").slice(0, 140)}
+                className="rounded-2xl border border-slate-200 p-4 sm:p-5"
+              >
                 <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                   <span className="chip chip-brand">
                     {/* Chỉ hiện kỹ năng sau khi trả lời để nhãn không gợi ý đáp án. */}
                     Câu {q.number} {answered && q.skill ? `· ${q.skill}` : ""}
                   </span>
+                  <span className="flex flex-wrap items-center gap-1">
+                  <AskTutorButton />
                   {q.evidenceQuote && (
                     <button
                       type="button"
@@ -152,6 +119,7 @@ export function ExamPracticeView({
                       {currentHighlight === q.evidenceQuote ? "Ẩn dẫn chứng" : "Soi dẫn chứng trong bài"}
                     </button>
                   )}
+                  </span>
                 </div>
 
                 {q.question && (
@@ -188,7 +156,10 @@ export function ExamPracticeView({
                         <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white text-xs font-extrabold text-slate-700 shadow-card">
                           {String.fromCharCode(65 + optIdx)}
                         </span>
-                        <span>{opt}</span>
+                        <span>
+                          {opt}
+                          {answered && isThisChosen && <span className="sr-only"> (bạn đã chọn)</span>}
+                        </span>
                       </button>
                     );
                   })}
@@ -218,22 +189,25 @@ export function ExamPracticeView({
       {blocksBeforeArrangement.map(renderClozeBlock)}
 
       {examPractice.arrangement && (
-        <section className="card p-5 sm:p-6">
+        <section data-study-section className="card p-5 sm:p-6">
           <h3 className="mb-4 text-xl font-extrabold text-ink">{examPractice.arrangement.title}</h3>
           <div className="space-y-4">
-            {examPractice.arrangement.items.map((item) => {
+            {examPractice.arrangement.items.map((item, index) => {
               const qKey = `arr-${item.id}`;
               const chosen = answers[qKey];
               const answered = chosen !== undefined;
               const isCorrect = answered && chosen === item.answerIndex;
 
               return (
-                <div key={item.id} className="rounded-2xl border border-slate-200 p-4 sm:p-5">
-                  {item.number !== undefined && (
-                    <span className="mb-2 inline-block chip chip-brand">
-                      Câu {item.number}
-                    </span>
-                  )}
+                <div
+                  key={item.id}
+                  data-study-item={`Câu ${item.number ?? index + 1}: ${item.instruction}`.slice(0, 140)}
+                  className="rounded-2xl border border-slate-200 p-4 sm:p-5"
+                >
+                  <div className="mb-2 flex items-center justify-between">
+                    <span className="chip chip-brand">Câu {item.number ?? index + 1}</span>
+                    <AskTutorButton />
+                  </div>
                   <p className="mb-3 text-base leading-snug font-bold text-ink">{item.instruction}</p>
                   <div className="mb-4 space-y-2 rounded-2xl bg-slate-50 p-4 text-[15px] leading-relaxed ring-1 ring-slate-200">
                     {Object.entries(item.sentences).map(([letter, text]) => (
@@ -264,6 +238,7 @@ export function ExamPracticeView({
                           className={`cursor-pointer rounded-2xl border-2 px-4 py-3 text-left text-[15px] font-semibold transition disabled:cursor-default ${style}`}
                         >
                           {String.fromCharCode(65 + optIdx)}. {opt}
+                          {answered && isThisChosen && <span className="sr-only"> (bạn đã chọn)</span>}
                         </button>
                       );
                     })}

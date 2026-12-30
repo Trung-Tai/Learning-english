@@ -20,6 +20,7 @@ export class ProgressService implements IProgressService {
       examScore?: number;
       speakingDone?: boolean;
       wrongQuestionIds?: string[];
+      completedDay?: string;
       completed?: boolean;
     }
   ): Promise<ProgressDto> {

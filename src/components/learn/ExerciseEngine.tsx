@@ -2,34 +2,9 @@
 
 import { CheckCircle2, RotateCcw, Volume2, XCircle } from "lucide-react";
 import { useMemo, useState } from "react";
+import type { ExerciseItem } from "@/core/interfaces/lesson";
+import { AskTutorButton } from "../chat/AskTutorButton";
 import { useApp } from "../providers/AppContext";
-
-export interface MatchingPair {
-  left: string;
-  right: string;
-  meaningVi: string;
-  exampleEn: string;
-}
-
-export interface ExerciseItem {
-  id: string;
-  type: string;
-  question?: string;
-  instruction?: string;
-  promptVi?: string;
-  hintFirstLetter?: string;
-  options?: string[];
-  answerIndex?: number;
-  answer?: string;
-  acceptVariants?: string[];
-  scrambledWords?: string[];
-  answerSentence?: string;
-  pairs?: MatchingPair[];
-  sentenceCompleted?: string;
-  sentenceVi?: string;
-  explanationVi?: string;
-  whyWrong?: Record<string, string>;
-}
 
 interface ExerciseEngineProps {
   title: string;
@@ -53,6 +28,11 @@ const TYPE_LABELS: Record<string, string> = {
   reduced_relative_mcq: "Rút gọn mệnh đề",
   sentence_rewrite: "Viết lại câu",
 };
+
+/** Tên ngắn của câu, hiện trong khung chat AI khi hỏi về câu này. */
+function itemTitle(ex: ExerciseItem, index: number): string {
+  return `Câu ${index + 1}: ${ex.question ?? ex.promptVi ?? ex.instruction ?? ""}`.replace(/\s+/g, " ").slice(0, 140);
+}
 
 function normalizeText(value: string): string {
   return value.trim().toLowerCase().replace(/\s+/g, " ");
@@ -167,13 +147,14 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
           const rightOptions = [...ex.pairs].sort((a, b) => a.right.localeCompare(b.right));
 
           return (
-            <div key={ex.id} className="card p-5 sm:p-6">
+            <div key={ex.id} data-study-item={itemTitle(ex, idx)} className="card p-5 sm:p-6">
               <div className="mb-3 flex items-center justify-between">
                 <span className="chip chip-brand">
                   Câu {idx + 1} · Ghép cặp
                 </span>
-                <span className="text-xs font-semibold text-slate-500">
+                <span className="flex items-center gap-2 text-xs font-semibold text-slate-500">
                   Đã ghép {matched.length}/{ex.pairs.length}
+                  <AskTutorButton />
                 </span>
               </div>
               <p className="mb-4 text-sm font-semibold text-slate-800">{ex.instruction}</p>
@@ -268,16 +249,19 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
           const isCorrect = submitted && (normVal === expected || variants.includes(normVal));
 
           return (
-            <div key={ex.id} className="card p-5 sm:p-6">
+            <div key={ex.id} data-study-item={itemTitle(ex, idx)} className="card p-5 sm:p-6">
               <div className="mb-2 flex items-center justify-between">
                 <span className="chip chip-brand">
                   Câu {idx + 1} · Gõ lại từ
                 </span>
-                {ex.hintFirstLetter && (
-                  <span className="rounded-md bg-sun-200 px-2 py-0.5 font-mono text-xs font-bold text-ink">
-                    Gợi ý: {ex.hintFirstLetter}
-                  </span>
-                )}
+                <span className="flex items-center gap-2">
+                  {ex.hintFirstLetter && (
+                    <span className="rounded-md bg-sun-200 px-2 py-0.5 font-mono text-xs font-bold text-ink">
+                      Gợi ý: {ex.hintFirstLetter}
+                    </span>
+                  )}
+                  <AskTutorButton />
+                </span>
               </div>
               <p className="mb-3 text-sm font-semibold text-slate-800">{ex.promptVi}</p>
 
@@ -343,10 +327,11 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
           const isCorrect = submitted && normalizeText(built) === normalizeText(ex.answerSentence ?? "");
 
           return (
-            <div key={ex.id} className="card p-5 sm:p-6">
-              <span className="chip chip-brand">
-                Câu {idx + 1} · Sắp xếp câu
-              </span>
+            <div key={ex.id} data-study-item={itemTitle(ex, idx)} className="card p-5 sm:p-6">
+              <div className="flex items-center justify-between">
+                <span className="chip chip-brand">Câu {idx + 1} · Sắp xếp câu</span>
+                <AskTutorButton />
+              </div>
               <p className="mt-2 mb-3 text-sm font-semibold text-slate-800">{ex.instruction}</p>
 
               <div className="mb-3 min-h-[56px] rounded-2xl border-2 border-dashed border-brand-300 bg-brand-50/50 p-3">
@@ -460,21 +445,24 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
           answered && !isCorrect && ex.whyWrong ? ex.whyWrong[String(chosen)] : undefined;
 
         return (
-          <div key={ex.id} className="card p-5 sm:p-6">
+          <div key={ex.id} data-study-item={itemTitle(ex, idx)} className="card p-5 sm:p-6">
             <div className="mb-2 flex items-center justify-between">
               <span className="chip chip-brand">
                 Câu {idx + 1} · {TYPE_LABELS[ex.type] ?? "Trắc nghiệm"}
               </span>
-              {ex.sentenceCompleted && (
-                <button
-                  type="button"
-                  onClick={() => speakEnglish(ex.sentenceCompleted!)}
-                  className="flex cursor-pointer items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold text-brand-700 hover:bg-brand-50"
-                >
-                  <Volume2 className="h-3.5 w-3.5" />
-                  Nghe mẫu
-                </button>
-              )}
+              <span className="flex items-center">
+                {ex.sentenceCompleted && (
+                  <button
+                    type="button"
+                    onClick={() => speakEnglish(ex.sentenceCompleted!)}
+                    className="flex cursor-pointer items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold text-brand-700 hover:bg-brand-50"
+                  >
+                    <Volume2 className="h-3.5 w-3.5" />
+                    Nghe mẫu
+                  </button>
+                )}
+                <AskTutorButton />
+              </span>
             </div>
 
             <p className="mb-4 whitespace-pre-line text-lg leading-snug font-bold text-ink">{ex.question}</p>
@@ -510,7 +498,10 @@ export function ExerciseEngine({ title, exercises, onResult }: ExerciseEnginePro
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white text-xs font-extrabold text-slate-700 shadow-card">
                       {String.fromCharCode(65 + optIdx)}
                     </span>
-                    <span>{opt}</span>
+                    <span>
+                      {opt}
+                      {answered && isThisChosen && <span className="sr-only"> (bạn đã chọn)</span>}
+                    </span>
                   </button>
                 );
               })}

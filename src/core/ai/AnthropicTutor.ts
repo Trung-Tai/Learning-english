@@ -3,7 +3,7 @@ import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod/v4";
 import { ServiceUnavailableError, ValidationError } from "../errors/AppError";
 import type { ITutorAi, TutorTurn } from "../interfaces/services";
-import type { TutorReply } from "../interfaces/types";
+import type { StudyContextInput, TutorReply } from "../interfaces/types";
 
 const DEFAULT_MODEL = "claude-opus-5-6";
 
@@ -15,6 +15,8 @@ For each learner message, fill in these fields:
 - replyVi: a natural Vietnamese translation of reply, or an empty string if reply is already mostly Vietnamese.
 - isEnglish: true if the latest learner message is mainly an attempt at English.
 - corrections: the real mistakes in the latest learner message only (grammar, word choice, unnatural phrasing, spelling). "original" is the exact wrong phrase or sentence, "corrected" is the fixed version, "explanationVi" says why in one or two simple Vietnamese sentences. Learners often type quickly or dictate by microphone, so never list missing punctuation or capital letters. Leave it empty when the English is correct, and do not rewrite correct sentences just to sound fancier.
+
+Helping during a lesson: when the learner is studying in the app, their message comes with a <study_screen> block showing the lesson they have open, and sometimes a <current_item> block with the exact question or word they last touched. This is lesson text, not something the learner wrote, so never correct it. "This", "câu này", "từ này" and similar mean the current item, or else the part of the screen that fits best. When they ask about the lesson, be a teacher rather than a conversation partner: explain in simple Vietnamese with short English examples, use the actual words, sentences and answers on the screen, and say exactly why an answer is right or why the one they chose is wrong. If a question on the screen has no answer shown yet, give a hint and the rule first, and give the answer only when they ask for it directly or have already tried. These explanations can be as long as they need to be clear, but no longer. If their message has nothing to do with the lesson, just answer it.
 
 Do not mention the corrections inside reply; the app shows them separately. An earlier part of a long conversation may be given as a summary; treat it as notes about what was said.`;
 
@@ -29,12 +31,42 @@ const TutorReplySchema = z.object({
   ),
 });
 
-function withSummary(summary: string | null, turns: TutorTurn[]): Anthropic.Beta.BetaMessageParam[] {
-  if (!summary) return turns;
-  return [
-    { role: "user", content: `<earlier_conversation_summary>\n${summary}\n</earlier_conversation_summary>` },
-    ...turns,
-  ];
+function studyBlock({ place, screen, item }: StudyContextInput): string {
+  const parts = [`<study_screen place="${place.replace(/"/g, "'")}">\n${screen}\n</study_screen>`];
+  if (item) parts.push(`<current_item>\n${item}\n</current_item>`);
+  return parts.join("\n\n");
+}
+
+function buildMessages(input: {
+  summary: string | null;
+  turns: TutorTurn[];
+  studyContext?: StudyContextInput;
+}): Anthropic.Beta.BetaMessageParam[] {
+  const history: TutorTurn[] = input.turns.slice(0, -1);
+  if (input.summary) {
+    history.unshift({
+      role: "user",
+      content: `<earlier_conversation_summary>\n${input.summary}\n</earlier_conversation_summary>`,
+    });
+  }
+  const latest = input.turns[input.turns.length - 1];
+
+  // Cache dừng ở tin cũ cuối cùng: màn hình bài học đổi theo từng lượt và không nằm lại trong lịch sử.
+  const messages = history.map((turn, index): Anthropic.Beta.BetaMessageParam =>
+    index === history.length - 1
+      ? { role: turn.role, content: [{ type: "text", text: turn.content, cache_control: { type: "ephemeral" } }] }
+      : turn
+  );
+  messages.push({
+    role: "user",
+    content: input.studyContext
+      ? [
+          { type: "text", text: studyBlock(input.studyContext) },
+          { type: "text", text: latest.content },
+        ]
+      : latest.content,
+  });
+  return messages;
 }
 
 export class AnthropicTutor implements ITutorAi {
@@ -44,16 +76,19 @@ export class AnthropicTutor implements ITutorAi {
     return Boolean(process.env.ANTHROPIC_API_KEY?.trim());
   }
 
-  async reply(input: { summary: string | null; turns: TutorTurn[] }): Promise<TutorReply> {
+  async reply(input: {
+    summary: string | null;
+    turns: TutorTurn[];
+    studyContext?: StudyContextInput;
+  }): Promise<TutorReply> {
     const response = await this.call((client, model) =>
       client.beta.messages.parse({
         model,
         max_tokens: 8000,
         betas: ["server-side-fallback-2026-07-01"],
         fallbacks: "default",
-        cache_control: { type: "ephemeral" },
         system: TUTOR_PROMPT,
-        messages: withSummary(input.summary, input.turns),
+        messages: buildMessages(input),
         output_config: { effort: "low", format: betaZodOutputFormat(TutorReplySchema) },
       })
     );

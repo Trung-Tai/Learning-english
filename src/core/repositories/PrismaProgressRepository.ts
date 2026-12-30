@@ -1,6 +1,8 @@
 import type { PrismaClient } from "@prisma/client";
 import type { IProgressRepository } from "../interfaces/repositories";
-import type { ProgressDto } from "../interfaces/types";
+import type { CompletedDay, ProgressDto } from "../interfaces/types";
+
+const toCompletedDays = (value: unknown): CompletedDay[] => (Array.isArray(value) ? (value as CompletedDay[]) : []);
 
 export class PrismaProgressRepository implements IProgressRepository {
   constructor(private readonly db: PrismaClient) {}
@@ -14,6 +16,7 @@ export class PrismaProgressRepository implements IProgressRepository {
     examScore: number;
     speakingDone: boolean;
     wrongQuestionIds: unknown;
+    completedDays: unknown;
     completedAt: Date | null;
     updatedAt: Date;
   }): ProgressDto {
@@ -28,6 +31,7 @@ export class PrismaProgressRepository implements IProgressRepository {
       wrongQuestionIds: Array.isArray(row.wrongQuestionIds)
         ? row.wrongQuestionIds.map(String)
         : [],
+      completedDays: toCompletedDays(row.completedDays),
       completedAt: row.completedAt ? row.completedAt.toISOString() : null,
       updatedAt: row.updatedAt.toISOString(),
     };
@@ -52,6 +56,7 @@ export class PrismaProgressRepository implements IProgressRepository {
       examScore?: number;
       speakingDone?: boolean;
       wrongQuestionIds?: string[];
+      completedDay?: string;
       completed?: boolean;
     }
   ): Promise<ProgressDto> {
@@ -63,6 +68,14 @@ export class PrismaProgressRepository implements IProgressRepository {
       where: { userId_unitId: { userId, unitId } },
     });
 
+    // Học lại một ngày đã xong thì giữ thời điểm hoàn thành lần đầu.
+    const savedDays = toCompletedDays(existing?.completedDays);
+    const completedDays =
+      data.completedDay && !savedDays.some((d) => d.key === data.completedDay)
+        ? [...savedDays, { key: data.completedDay, at: new Date().toISOString() }]
+        : undefined;
+    const daysPatch = completedDays ? { completedDays: completedDays.map((d) => ({ ...d })) } : {};
+
     const row = await this.db.lessonProgress.upsert({
       where: { userId_unitId: { userId, unitId } },
       update: {
@@ -73,6 +86,7 @@ export class PrismaProgressRepository implements IProgressRepository {
         ...(data.examScore !== undefined ? { examScore: data.examScore } : {}),
         ...(data.speakingDone !== undefined ? { speakingDone: data.speakingDone } : {}),
         ...(data.wrongQuestionIds !== undefined ? { wrongQuestionIds: data.wrongQuestionIds } : {}),
+        ...daysPatch,
         ...(data.completed === true ? { completedAt: existing?.completedAt ?? new Date() } : {}),
       },
       create: {
@@ -85,6 +99,7 @@ export class PrismaProgressRepository implements IProgressRepository {
         examScore: data.examScore ?? 0,
         speakingDone: data.speakingDone ?? false,
         wrongQuestionIds: data.wrongQuestionIds ?? [],
+        ...daysPatch,
         completedAt: data.completed ? new Date() : null,
       },
     });

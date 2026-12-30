@@ -1,5 +1,5 @@
-import { lessonService } from "@/core/container";
 import { HomeDashboard } from "@/components/home/HomeDashboard";
+import { lessonService } from "@/core/container";
 import { requirePageSession } from "@/core/http/pageAuth";
 
 export const dynamic = "force-dynamic";
@@ -7,9 +7,9 @@ export const dynamic = "force-dynamic";
 export default async function HomePage() {
   await requirePageSession("/");
 
-  const tracks = await lessonService.getTracksOverview();
-  const workerRoadmap = tracks.find((t) => t.track === "worker_fast_track")?.roadmap ?? {};
-  const thptRoadmap = tracks.find((t) => t.track === "thpt_8plus")?.roadmap ?? {};
-
-  return <HomeDashboard workerRoadmap={workerRoadmap} thptRoadmap={thptRoadmap} />;
+  const [worker, thpt] = await Promise.all([
+    lessonService.getStudyPlan("worker_fast_track"),
+    lessonService.getStudyPlan("thpt_8plus"),
+  ]);
+  return <HomeDashboard plans={{ worker_fast_track: worker, thpt_8plus: thpt }} />;
 }

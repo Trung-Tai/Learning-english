@@ -52,6 +52,7 @@ export interface IProgressRepository {
       examScore?: number;
       speakingDone?: boolean;
       wrongQuestionIds?: string[];
+      completedDay?: string;
       completed?: boolean;
     }
   ): Promise<ProgressDto>;

@@ -1,3 +1,4 @@
+import type { StudyDayPage, StudyPlan } from "./lesson";
 import type {
   AnalyticsSummaryDto,
   AuthTokenResponse,
@@ -8,6 +9,7 @@ import type {
   OAuthUserProfile,
   ProgressDto,
   SafeUserDto,
+  StudyContextInput,
   TrackId,
   TutorReply,
 } from "./types";
@@ -47,6 +49,9 @@ export interface ILessonService {
   getTracksOverview(): Promise<Array<{ track: TrackId; roadmap: Record<string, unknown> }>>;
   getRoadmap(track: TrackId): Promise<Record<string, unknown>>;
   getUnit(track: TrackId, unitId: string): Promise<Record<string, unknown>>;
+  getStudyPlan(track: TrackId): Promise<StudyPlan>;
+  /** `dayNumber` tính từ 1, chạy liên tục qua mọi bài của lộ trình. */
+  getStudyDay(track: TrackId, dayNumber: number): Promise<StudyDayPage>;
 }
 
 export interface IProgressService {
@@ -62,6 +67,7 @@ export interface IProgressService {
       examScore?: number;
       speakingDone?: boolean;
       wrongQuestionIds?: string[];
+      completedDay?: string;
       completed?: boolean;
     }
   ): Promise<ProgressDto>;
@@ -85,7 +91,11 @@ export interface TutorTurn {
 export interface ITutorAi {
   isConfigured(): boolean;
   /** Trả lời tin cuối trong `turns` và sửa lỗi tiếng Anh của tin đó. */
-  reply(input: { summary: string | null; turns: TutorTurn[] }): Promise<TutorReply>;
+  reply(input: {
+    summary: string | null;
+    turns: TutorTurn[];
+    studyContext?: StudyContextInput;
+  }): Promise<TutorReply>;
   /** Gộp phần tóm tắt cũ với các tin tiếp theo thành một bản tóm tắt mới. */
   summarize(input: { summary: string | null; turns: TutorTurn[] }): Promise<string>;
 }
@@ -99,7 +109,7 @@ export interface IChatService {
   ): Promise<{ messages: ChatMessageDto[]; hasMore: boolean }>;
   sendMessage(
     userId: string,
-    input: { conversationId?: string; content: string }
+    input: { conversationId?: string; content: string; studyContext?: StudyContextInput }
   ): Promise<{ conversation: ChatConversationDto; messages: ChatMessageDto[] }>;
   /** Tóm tắt phần cũ nếu đoạn chat đã dài; chạy sau khi đã trả lời người học. */
   compactIfNeeded(userId: string, conversationId: string): Promise<void>;

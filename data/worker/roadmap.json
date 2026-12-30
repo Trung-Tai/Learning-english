@@ -1,13 +1,13 @@
 {
   "track": "worker_fast_track",
-  "title": "Tiếng Anh Cấp Tốc Cho Người Đi Làm (5 - 6 Tháng)",
+  "title": "Tiếng Anh Cấp Tốc Cho Người Đi Làm",
   "targetAudience": "Người mất gốc cần nghe - nói - đọc hiểu cơ bản để dùng ngay trong công việc",
   "targetLevel": "A1 -> B1 (thực dụng công sở)",
   "dailyStudyMinutes": 20,
   "stages": [
     {
       "stage": 1,
-      "name": "Chặng 1: Phá băng & Câu đơn (Tuần 1 - 3)",
+      "name": "Chặng 1: Phá băng & Câu đơn",
       "goal": "Đọc đúng IPA cơ bản, ghép được câu đơn S + V + O, hỏi đáp thông tin cá nhân và công việc cơ bản.",
       "units": [
         {
@@ -34,7 +34,7 @@
     },
     {
       "stage": 2,
-      "name": "Chặng 2: 5 Thì Sinh Tồn Nơi Công Sở (Tuần 4 - 8)",
+      "name": "Chặng 2: 5 Thì Sinh Tồn Nơi Công Sở",
       "goal": "Nắm chắc 5 thì dùng nhiều nhất khi đi làm: Hiện tại đơn, Hiện tại tiếp diễn, Quá khứ đơn, Tương lai, Hiện tại hoàn thành.",
       "units": [
         {
@@ -71,7 +71,7 @@
     },
     {
       "stage": 3,
-      "name": "Chặng 3: Giao Tiếp Công Việc Thực Chiến (Tuần 9 - 14)",
+      "name": "Chặng 3: Giao Tiếp Công Việc Thực Chiến",
       "goal": "Biết nhờ vả lịch sự, xin nghỉ phép, nêu vấn đề và đề xuất giải pháp trong cuộc họp ngắn.",
       "units": [
         {
@@ -98,7 +98,7 @@
     },
     {
       "stage": 4,
-      "name": "Chặng 4: Phỏng Vấn, Email & Gọi Điện (Tuần 15 - 20)",
+      "name": "Chặng 4: Phỏng Vấn, Email & Gọi Điện",
       "goal": "Nói liền mạch 1-2 phút có từ nối, trả lời phỏng vấn, viết email chuyên nghiệp và xử lý cuộc gọi hoặc buổi họp online.",
       "units": [
         {
@@ -135,7 +135,7 @@
     },
     {
       "stage": 5,
-      "name": "Chặng 5: Khách Hàng, Số Liệu & Hợp Đồng (Tuần 21 - 26)",
+      "name": "Chặng 5: Khách Hàng, Số Liệu & Hợp Đồng",
       "goal": "Tự tin làm việc với khách hàng và đối tác: xử lý phàn nàn, đi công tác, trình bày số liệu và thương lượng hợp đồng.",
       "units": [
         {

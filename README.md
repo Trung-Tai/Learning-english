@@ -56,7 +56,13 @@ Quyền có hiệu lực ngay, chỉ cần tải lại trang. Khi chạy web b�
 
 ---
 
-## 5. Chat AI
+## 5. Lộ trình từng ngày
+
+Trang chủ hiện việc cần học hôm nay; trang `/learn/[track]/day/[n]` dẫn đi từng bước của ngày đó. Các ngày được chia tự động từ nội dung trong `data/` (khoảng 20 phút mỗi ngày, riêng đề thi thử 50 phút), xem `src/core/services/studyPlanner.ts`. Thêm hoặc sửa bài học thì lộ trình tự cập nhật. Ngày đã học lưu theo tài khoản qua `PUT /api/v1/progress/[unitId]` với `completedDay`.
+
+---
+
+## 6. Chat AI
 
 Trang `/chat` cho người học trò chuyện tiếng Anh với AI (Claude). AI trả lời theo trình độ, sửa lỗi từng tin kèm giải thích tiếng Việt, có bản dịch, nói bằng mic và đọc to câu trả lời. Đoạn chat lưu theo tài khoản; khi dài quá 40 tin, phần cũ được tóm tắt lại để AI vẫn nhớ ngữ cảnh.
 
@@ -68,9 +74,11 @@ Trang `/chat` cho người học trò chuyện tiếng Anh với AI (Claude). AI
 
 Nói bằng mic dùng tính năng nhận giọng nói có sẵn của Chrome/Edge; âm thanh do dịch vụ của trình duyệt xử lý và mic chỉ bật được qua `http://localhost` hoặc `https://`.
 
+Ngoài trang `/chat`, mọi trang đều có nút chat nổi ở góc dưới bên phải. Khi mở trong bài học, mỗi tin gửi kèm nội dung đang hiện trên màn hình và câu hoặc từ vừa bấm (`studyContext`, không lưu lại), để AI giải thích đúng chỗ đang học. Phần tử nào có thể hỏi riêng thì gắn `data-study-item`, xem `src/lib/studyFocus.ts`. Mỗi bài có một đoạn chat riêng.
+
 ---
 
-## 6. RESTful API (`/api/v1/...`)
+## 7. RESTful API (`/api/v1/...`)
 
 - **Auth & OAuth 2.0:**
   - `POST /api/v1/auth/register` — Đăng ký tài khoản + cấp JWT & Refresh Token

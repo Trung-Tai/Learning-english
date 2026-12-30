@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Be_Vietnam_Pro } from "next/font/google";
 import { TelemetryTracker } from "@/components/analytics/TelemetryTracker";
+import { TutorDock } from "@/components/chat/TutorDock";
 import { Navbar } from "@/components/layout/Navbar";
 import { AppProvider } from "@/components/providers/AppContext";
 import "./globals.css";
@@ -29,6 +30,7 @@ export default function RootLayout({
           <TelemetryTracker />
           <Navbar />
           <main className="mx-auto max-w-6xl px-4 py-6 sm:py-8">{children}</main>
+          <TutorDock />
         </AppProvider>
       </body>
     </html>

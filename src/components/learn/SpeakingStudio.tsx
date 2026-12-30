@@ -2,26 +2,9 @@
 
 import { CheckCircle2, Mic, MicOff, Sparkles, Volume2 } from "lucide-react";
 import { useState } from "react";
+import type { Dialogue } from "@/core/interfaces/lesson";
 import { createSpeechRecognition } from "@/lib/speechRecognition";
 import { useApp } from "../providers/AppContext";
-
-interface DialogueTurn {
-  speaker: string;
-  en: string;
-  vi: string;
-  pronunciationTip?: string;
-}
-
-interface Dialogue {
-  id: string;
-  title: string;
-  context: string;
-  turns: DialogueTurn[];
-  roleplayChallenge?: {
-    promptVi: string;
-    suggestedPattern: string;
-  };
-}
 
 function cleanWords(text: string): string[] {
   return text
@@ -115,6 +98,7 @@ export function SpeakingStudio({
               return (
                 <div
                   key={turnKey}
+                  data-study-item={turn.en.slice(0, 140)}
                   className={`rounded-2xl p-4 ring-1 ${
                     isYou ? "bg-brand-50 ring-brand-200 sm:ml-12" : "bg-slate-50 ring-slate-200 sm:mr-12"
                   }`}
