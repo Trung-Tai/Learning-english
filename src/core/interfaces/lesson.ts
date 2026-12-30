@@ -15,6 +15,18 @@ export interface VocabCard {
   exampleVi: string;
 }
 
+/** Một từ đã thuộc cần ôn lại, kèm bài chứa từ đó. */
+export interface ReviewWord {
+  unitId: string;
+  card: VocabCard;
+}
+
+export interface ReviewRound {
+  /** Tổng số từ đã thuộc của lộ trình. */
+  total: number;
+  words: ReviewWord[];
+}
+
 export type LessonSection = "vocabulary" | "grammar" | "speaking" | "exam";
 
 export interface SupportWord {

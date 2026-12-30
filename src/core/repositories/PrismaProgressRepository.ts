@@ -107,6 +107,18 @@ export class PrismaProgressRepository implements IProgressRepository {
     return this.toDto(row);
   }
 
+  async listLatestAttempts(
+    userId: string,
+    section: string
+  ): Promise<Array<{ questionId: string; isCorrect: boolean; createdAt: Date }>> {
+    return this.db.exerciseAttempt.findMany({
+      where: { userId, section },
+      orderBy: { createdAt: "desc" },
+      distinct: ["questionId"],
+      select: { questionId: true, isCorrect: true, createdAt: true },
+    });
+  }
+
   async recordAttempt(data: {
     userId: string;
     unitId: string;

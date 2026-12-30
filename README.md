@@ -60,6 +60,8 @@ Quyền có hiệu lực ngay, chỉ cần tải lại trang. Khi chạy web b�
 
 Trang chủ hiện việc cần học hôm nay; trang `/learn/[track]/day/[n]` dẫn đi từng bước của ngày đó. Các ngày được chia tự động từ nội dung trong `data/` (khoảng 20 phút mỗi ngày, riêng đề thi thử 50 phút), xem `src/core/services/studyPlanner.ts`. Thêm hoặc sửa bài học thì lộ trình tự cập nhật. Ngày đã học lưu theo tài khoản qua `PUT /api/v1/progress/[unitId]` với `completedDay`.
 
+Từ mới chỉ được đánh dấu "đã thuộc" khi người học tự gõ đúng từ đó. Trang `/learn/[track]/review` cho gõ lại các từ đã thuộc, mỗi lượt 10 từ: từ lần trước gõ sai lên trước, rồi tới từ chưa ôn và từ lâu chưa ôn (`GET /api/v1/review?track=`).
+
 ---
 
 ## 6. Chat AI

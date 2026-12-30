@@ -85,6 +85,7 @@ export function DayLesson({ lesson }: { lesson: StudyDayPage }) {
               masteredIds={masteredIds}
               canMark={status === "ready"}
               onToggle={toggleMastered}
+              onRecall={logAttempt("recall")}
             />
             {masteredError && <p className="mt-4 text-sm font-semibold text-rose-700">{masteredError}</p>}
           </>

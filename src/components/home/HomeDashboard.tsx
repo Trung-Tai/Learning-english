@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Briefcase, Check, ChevronDown, Clock, GraduationCap } from "lucide-react";
+import { ArrowRight, Briefcase, Check, ChevronDown, Clock, GraduationCap, Keyboard } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { PlanDay, PlanUnit, StudyPlan } from "@/core/interfaces/lesson";
@@ -81,6 +81,8 @@ export function HomeDashboard({ plans }: { plans: Record<TrackId, StudyPlan> }) 
   };
 
   const ready = progress !== null;
+  const masteredCount =
+    progress?.filter((p) => p.track === track).reduce((sum, p) => sum + p.masteredVocabIds.length, 0) ?? 0;
   const shownStage = openStage === undefined ? (next?.stageNumber ?? null) : openStage;
   const shownUnit = openUnit === undefined ? (next?.unit.id ?? null) : openUnit;
   const percent = Math.round((done.size / plan.totalDays) * 100);
@@ -173,6 +175,23 @@ export function HomeDashboard({ plans }: { plans: Record<TrackId, StudyPlan> }) 
           </div>
         )}
       </section>
+
+      {masteredCount > 0 && (
+        <section className="card flex flex-wrap items-center gap-x-4 gap-y-3 p-5">
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sun-300 text-ink">
+            <Keyboard className="h-5 w-5" />
+          </span>
+          <div className="min-w-0 flex-1 basis-48">
+            <h2 className="font-extrabold text-ink">Ôn từ đã thuộc</h2>
+            <p className="mt-0.5 text-sm text-slate-600">
+              Tự gõ lại từ để nhớ lâu. Bạn đã thuộc {masteredCount} từ.
+            </p>
+          </div>
+          <Link href={`/learn/${track}/review`} className="btn btn-ghost">
+            Ôn {Math.min(masteredCount, 10)} từ
+          </Link>
+        </section>
+      )}
 
       {/* LỘ TRÌNH */}
       <section>

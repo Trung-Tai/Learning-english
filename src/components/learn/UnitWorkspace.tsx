@@ -204,6 +204,7 @@ export function UnitWorkspace({ unit }: { unit: UnitPayload }) {
               masteredIds={masteredVocabIds}
               canMark={masteredStatus === "ready"}
               onToggle={toggleMastered}
+              onRecall={logAttempt("recall")}
             />
           </div>
 

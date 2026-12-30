@@ -79,7 +79,7 @@ export function useUnitProgress(track: TrackId, unitId: string, allVocabIds: str
     });
   };
 
-  const logAttempt = (section: "vocab" | "grammar" | "exam") => {
+  const logAttempt = (section: "vocab" | "grammar" | "exam" | "recall") => {
     return (questionId: string, isCorrect: boolean, selectedAnswer: string) => {
       if (!userId) return;
       apiFetch("/api/v1/progress", {

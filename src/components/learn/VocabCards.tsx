@@ -1,27 +1,60 @@
 "use client";
 
 import { Check, Volume2 } from "lucide-react";
+import { useState } from "react";
 import type { VocabCard } from "@/core/interfaces/lesson";
 import { useApp } from "../providers/AppContext";
+import { WordRecall } from "./WordRecall";
 
 export function VocabCards({
   cards,
   masteredIds,
   canMark,
   onToggle,
+  onRecall,
 }: {
   cards: VocabCard[];
   masteredIds: string[];
   /** false khi chưa nạp xong các từ đã thuộc. */
   canMark: boolean;
   onToggle: (id: string) => void;
+  onRecall: (id: string, isCorrect: boolean, typed: string) => void;
 }) {
   const { speakEnglish } = useApp();
+  // Từ đang được che đi để người học tự gõ lại.
+  const [recallId, setRecallId] = useState<string | null>(null);
 
   return (
     <div className="grid gap-4 md:grid-cols-2">
       {cards.map((card) => {
         const isDone = masteredIds.includes(card.id);
+        if (recallId === card.id) {
+          return (
+            <article key={card.id} data-study-item="Từ đang tự kiểm tra" className="card border-ink p-5">
+              <WordRecall
+                card={card}
+                onAnswer={(isCorrect, typed) => {
+                  onRecall(card.id, isCorrect, typed);
+                  if (!isCorrect) return;
+                  onToggle(card.id);
+                  setRecallId(null);
+                }}
+                actions={(result, retry) => (
+                  <>
+                    {result === "wrong" && (
+                      <button type="button" autoFocus onClick={retry} className="btn btn-primary btn-sm">
+                        Gõ lại
+                      </button>
+                    )}
+                    <button type="button" onClick={() => setRecallId(null)} className="btn btn-ghost btn-sm">
+                      Xem lại từ
+                    </button>
+                  </>
+                )}
+              />
+            </article>
+          );
+        }
         return (
           <article
             key={card.id}
@@ -108,8 +141,9 @@ export function VocabCards({
             <div className="mt-auto pt-4">
               <button
                 type="button"
-                onClick={() => onToggle(card.id)}
+                onClick={() => (isDone ? onToggle(card.id) : setRecallId(card.id))}
                 disabled={!canMark}
+                title={isDone ? "Bấm để bỏ đánh dấu" : "Gõ đúng từ này để đánh dấu đã thuộc"}
                 aria-pressed={isDone}
                 className={`flex w-full cursor-pointer items-center justify-center gap-1.5 rounded-full py-2 text-xs font-bold transition disabled:cursor-not-allowed disabled:opacity-50 ${
                   isDone
@@ -118,7 +152,7 @@ export function VocabCards({
                 }`}
               >
                 {isDone && <Check className="h-3.5 w-3.5" />}
-                {isDone ? "Đã thuộc từ này" : "Đánh dấu đã thuộc"}
+                {isDone ? "Đã thuộc từ này" : "Mình thuộc từ này"}
               </button>
             </div>
           </article>

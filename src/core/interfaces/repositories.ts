@@ -64,6 +64,11 @@ export interface IProgressRepository {
     isCorrect: boolean;
     selectedAnswer?: string;
   }): Promise<void>;
+  /** Lần trả lời gần nhất của từng câu trong một phần. */
+  listLatestAttempts(
+    userId: string,
+    section: string
+  ): Promise<Array<{ questionId: string; isCorrect: boolean; createdAt: Date }>>;
 }
 
 export interface ConversationMemory {

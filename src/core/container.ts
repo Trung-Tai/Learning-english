@@ -19,6 +19,7 @@ import { AuthService } from "./services/AuthService";
 import { ChatService } from "./services/ChatService";
 import { LessonService } from "./services/LessonService";
 import { ProgressService } from "./services/ProgressService";
+import { ReviewService } from "./services/ReviewService";
 
 const userRepo = new PrismaUserRepository(prisma);
 const refreshTokenRepo = new PrismaRefreshTokenRepository(prisma);
@@ -45,5 +46,6 @@ export const authService = new AuthService(
 
 export const lessonService = new LessonService(lessonRepo);
 export const progressService = new ProgressService(progressRepo);
+export const reviewService = new ReviewService(lessonRepo, progressRepo);
 export const chatService = new ChatService(new PrismaChatRepository(prisma), new AnthropicTutor());
 export const analyticsService = new AnalyticsService(analyticsRepo);

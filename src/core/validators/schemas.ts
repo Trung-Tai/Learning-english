@@ -39,10 +39,14 @@ export const saveProgressSchema = z.object({
 
 export const attemptSchema = z.object({
   unitId: z.string().min(1),
-  section: z.enum(["vocab", "grammar", "exam"]),
+  section: z.enum(["vocab", "grammar", "exam", "recall"]),
   questionId: z.string().min(1),
   isCorrect: z.boolean(),
   selectedAnswer: z.string().optional(),
+});
+
+export const reviewQuerySchema = z.object({
+  track: z.enum(["worker_fast_track", "thpt_8plus"]),
 });
 
 export const chatMessageSchema = z.object({

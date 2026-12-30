@@ -1,4 +1,4 @@
-import type { StudyDayPage, StudyPlan } from "./lesson";
+import type { ReviewRound, StudyDayPage, StudyPlan } from "./lesson";
 import type {
   AnalyticsSummaryDto,
   AuthTokenResponse,
@@ -52,6 +52,11 @@ export interface ILessonService {
   getStudyPlan(track: TrackId): Promise<StudyPlan>;
   /** `dayNumber` tính từ 1, chạy liên tục qua mọi bài của lộ trình. */
   getStudyDay(track: TrackId, dayNumber: number): Promise<StudyDayPage>;
+}
+
+export interface IReviewService {
+  /** Một lượt ôn các từ đã thuộc, từ hay quên và lâu chưa ôn được chọn trước. */
+  getRound(userId: string, track: TrackId): Promise<ReviewRound>;
 }
 
 export interface IProgressService {
