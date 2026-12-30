@@ -176,7 +176,7 @@ export function ChatPanel({
 function UserMessage({ message, onSpeak }: { message: ChatMessageDto; onSpeak: (text: string) => void }) {
   const { corrections } = message;
   return (
-    <div className="ml-auto flex max-w-[85%] flex-col items-end gap-2">
+    <div data-question className="ml-auto flex max-w-[85%] flex-col items-end gap-2">
       <div className="rounded-3xl rounded-br-lg bg-brand-600 px-4 py-2.5 text-sm break-words whitespace-pre-wrap text-white sm:text-base">
         {message.content}
       </div>

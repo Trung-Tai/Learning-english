@@ -18,6 +18,11 @@ interface ChatSessionOptions {
   getStudyContext?: () => StudyContextInput | undefined;
   /** Báo mã đoạn chat đang dùng sau khi gửi tin, hoặc null khi bắt đầu đoạn mới. */
   onConversation?: (id: string | null) => void;
+  /** Báo khi bắt đầu chờ AI, và khi có câu trả lời hoặc lỗi; vẫn được gọi dù khung chat đã gỡ khỏi trang. */
+  onSending?: () => void;
+  onSettled?: (result: { reply: string } | { error: string }) => void;
+  /** Khung chat có đang hiện không; khi khép thì không tự đọc to câu trả lời. */
+  visible?: boolean;
   initialMicLang?: MicLang;
 }
 
@@ -49,6 +54,9 @@ export function useChatSession({
   pickConversation,
   getStudyContext,
   onConversation,
+  onSending,
+  onSettled,
+  visible = true,
   initialMicLang = "en",
 }: ChatSessionOptions) {
   const { speakEnglish } = useApp();
@@ -66,9 +74,9 @@ export function useChatSession({
   const [autoSpeak, setAutoSpeak] = useState(false);
   const [micLang, setMicLang] = useState<MicLang>(initialMicLang);
 
-  const options = useRef({ pickConversation, getStudyContext, onConversation });
+  const options = useRef({ pickConversation, getStudyContext, onConversation, onSending, onSettled, visible });
   useEffect(() => {
-    options.current = { pickConversation, getStudyContext, onConversation };
+    options.current = { pickConversation, getStudyContext, onConversation, onSending, onSettled, visible };
   });
 
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -181,6 +189,7 @@ export function useChatSession({
     setError(null);
     setDraft("");
     setPendingText(content);
+    options.current.onSending?.();
     try {
       const data = await callApi<{ conversation: ChatConversationDto; messages: ChatMessageDto[] }>(
         "/api/v1/chat/messages",
@@ -204,14 +213,18 @@ export function useChatSession({
       ]);
       const answer = data.messages.at(-1);
       // Không có bản dịch nghĩa là câu trả lời bằng tiếng Việt, không đọc bằng giọng Anh.
-      if (autoSpeak && answer?.translationVi) speakEnglish(answer.content);
+      if (autoSpeak && options.current.visible && answer?.translationVi) speakEnglish(answer.content);
+      options.current.onSettled?.({ reply: answer?.content ?? "" });
     } catch (e) {
       setError(messageOf(e));
+      options.current.onSettled?.({ error: messageOf(e) });
       // Trả lại nội dung để người học không phải gõ lại.
       setDraft((current) => current || content);
     } finally {
       setPendingText(null);
-      inputRef.current?.focus();
+      // Người học có thể đang gõ bài tập trong lúc chờ, nên không giành con trỏ của ô khác.
+      const active = document.activeElement;
+      if (!active || active === document.body || active.matches(":disabled")) inputRef.current?.focus();
     }
   };
 

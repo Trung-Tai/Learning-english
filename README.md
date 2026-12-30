@@ -74,7 +74,7 @@ Trang `/chat` cho người học trò chuyện tiếng Anh với AI (Claude). AI
 
 Nói bằng mic dùng tính năng nhận giọng nói có sẵn của Chrome/Edge; âm thanh do dịch vụ của trình duyệt xử lý và mic chỉ bật được qua `http://localhost` hoặc `https://`.
 
-Ngoài trang `/chat`, mọi trang đều có nút chat nổi ở góc dưới bên phải. Khi mở trong bài học, mỗi tin gửi kèm nội dung đang hiện trên màn hình và câu hoặc từ vừa bấm (`studyContext`, không lưu lại), để AI giải thích đúng chỗ đang học. Phần tử nào có thể hỏi riêng thì gắn `data-study-item`, xem `src/lib/studyFocus.ts`. Mỗi bài có một đoạn chat riêng.
+Ngoài trang `/chat`, mọi trang đều có nút chat nổi ở góc dưới bên phải. Khi mở trong bài học, mỗi tin gửi kèm nội dung đang hiện trên màn hình và câu hoặc từ vừa bấm (`studyContext`, không lưu lại), để AI giải thích đúng chỗ đang học. Phần tử nào có thể hỏi riêng thì gắn `data-study-item`, xem `src/lib/studyFocus.ts`. Mỗi bài có một đoạn chat riêng. Khép khung chat trong lúc chờ thì AI vẫn trả lời tiếp, xong sẽ báo tin chưa đọc trên nút chat.
 
 ---
 

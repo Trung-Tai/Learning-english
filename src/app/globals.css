@@ -77,13 +77,6 @@ h3 {
   outline-offset: 2px;
 }
 
-/* Khung chat AI mở cạnh bài: trang co lại để không bị che */
-@media (min-width: 1024px) {
-  html[data-tutor-open] body {
-    padding-right: 400px;
-  }
-}
-
 /* Hàng cuộn ngang (menu, tab) không hiện thanh cuộn */
 .no-scrollbar {
   scrollbar-width: none;
