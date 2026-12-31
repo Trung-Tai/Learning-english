@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import { NextResponse, type NextRequest } from "next/server";
 import { oauthRegistry } from "@/core/container";
+import { getAppOrigin } from "@/core/http/appOrigin";
 import { redirectToLoginError } from "@/core/http/oauthError";
 
 export async function GET(
@@ -11,7 +12,7 @@ export async function GET(
     const { provider: providerName } = await context.params;
     const provider = oauthRegistry.getProvider(providerName);
 
-    const origin = process.env.NEXT_PUBLIC_APP_URL ?? req.nextUrl.origin;
+    const origin = getAppOrigin(req);
     const redirectUri = `${origin}/api/v1/auth/oauth/${provider.name}/callback`;
     const state = crypto.randomBytes(24).toString("hex");
     const authUrl = provider.getAuthorizationUrl(state, redirectUri);

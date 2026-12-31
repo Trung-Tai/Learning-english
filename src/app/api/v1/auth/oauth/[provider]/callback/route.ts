@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { authService, oauthRegistry } from "@/core/container";
 import { ValidationError } from "@/core/errors/AppError";
+import { getAppOrigin } from "@/core/http/appOrigin";
 import { setAuthCookies } from "@/core/http/cookies";
 import { redirectToLoginError } from "@/core/http/oauthError";
 
@@ -20,7 +21,7 @@ export async function GET(
       throw new ValidationError("OAuth 2.0 state hoặc authorization code không hợp lệ.");
     }
 
-    const origin = process.env.NEXT_PUBLIC_APP_URL ?? req.nextUrl.origin;
+    const origin = getAppOrigin(req);
     const redirectUri = `${origin}/api/v1/auth/oauth/${provider.name}/callback`;
     const profile = await provider.exchangeCodeForProfile(code, redirectUri);
     const tokens = await authService.loginWithOAuth(profile);

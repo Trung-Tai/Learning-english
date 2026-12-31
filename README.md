@@ -24,7 +24,7 @@ docker compose up --build -d
 
 ### Deploy lên Vercel
 
-1. **Database:** trong project trên Vercel mở **Storage** → tạo Postgres (Neon) → **Connect** vào project. Vercel tự thêm `DATABASE_URL`.
+1. **Database:** trong project trên Vercel mở **Storage** → tạo Postgres (Neon hoặc Prisma Postgres) → **Connect** vào project. Web nhận `DATABASE_URL`, hoặc `ENGPATH_DATABASE_URL` nếu lúc kết nối có đặt tiền tố `ENGPATH`. Địa chỉ `localhost` sẽ bị bỏ qua.
 2. **Settings → Environment Variables**, thêm cho môi trường Production:
    - `JWT_SECRET`: chuỗi ngẫu nhiên từ 32 ký tự, tạo riêng cho bản này
    - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: nếu muốn đăng nhập bằng Google
