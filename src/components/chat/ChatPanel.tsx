@@ -28,7 +28,7 @@ export function ChatPanel({
   composerTop?: ReactNode;
 }) {
   const {
-    enabled, messages, hasMore, loading, pendingText, sending, draft, setDraft, error, listening,
+    enabled, canChat, confirmAdult, messages, hasMore, loading, pendingText, sending, draft, setDraft, error, listening,
     micLang, setMicLang, scrollRef, inputRef, loadOlder, send, toggleMic, speakEnglish,
   } = chat;
 
@@ -50,12 +50,14 @@ export function ChatPanel({
           </p>
         )}
 
-        {!loading && messages.length === 0 && !sending && enabled !== null && (
+        {!loading && enabled && !canChat && <AdultGate onConfirm={confirmAdult} />}
+
+        {!loading && messages.length === 0 && !sending && (canChat || enabled === false) && (
           <div className="mx-auto max-w-lg py-6 text-center">
             <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-ink text-sun-300">
               <MessagesSquare className="h-6 w-6" />
             </span>
-            {enabled ? (
+            {canChat ? (
               <>
                 <h2 className="mt-4 text-xl font-extrabold text-ink">{emptyTitle}</h2>
                 <p className="mt-1.5 text-sm text-slate-600">{emptyText}</p>
@@ -73,7 +75,7 @@ export function ChatPanel({
               <>
                 <h2 className="mt-4 text-xl font-extrabold text-ink">Chat AI chưa được bật</h2>
                 <p className="mt-1.5 text-sm text-slate-600">
-                  Quản trị viên cần điền <code className="font-semibold">ANTHROPIC_API_KEY</code> vào file{" "}
+                  Quản trị viên cần điền <code className="font-semibold">GEMINI_API_KEY</code> vào file{" "}
                   <code className="font-semibold">.env</code> rồi khởi động lại web.
                 </p>
               </>
@@ -120,7 +122,7 @@ export function ChatPanel({
         <button
           type="button"
           onClick={toggleMic}
-          disabled={sending || !enabled}
+          disabled={sending || !canChat}
           aria-label={listening ? "Dừng thu âm" : "Nói bằng mic"}
           aria-pressed={listening}
           title={listening ? "Dừng thu âm" : "Nói bằng mic"}
@@ -133,7 +135,7 @@ export function ChatPanel({
         <button
           type="button"
           onClick={() => setMicLang(micLang === "vi" ? "en" : "vi")}
-          disabled={listening || !enabled}
+          disabled={listening || !canChat}
           aria-label={`Mic đang nghe tiếng ${micLang === "vi" ? "Việt" : "Anh"}, bấm để đổi`}
           title={`Mic đang nghe tiếng ${micLang === "vi" ? "Việt" : "Anh"}, bấm để đổi`}
           className="h-11 shrink-0 cursor-pointer rounded-full px-1.5 text-xs font-extrabold text-slate-600 transition hover:text-ink disabled:pointer-events-none disabled:opacity-50"
@@ -154,14 +156,14 @@ export function ChatPanel({
           rows={1}
           maxLength={MAX_LENGTH}
           readOnly={listening}
-          disabled={!enabled}
+          disabled={!canChat}
           aria-label="Tin nhắn"
           placeholder={listening ? `Đang nghe bạn nói tiếng ${micLang === "vi" ? "Việt" : "Anh"}...` : placeholder}
           className="input min-h-11 flex-1 resize-none rounded-3xl px-4 py-2.5 text-base"
         />
         <button
           type="submit"
-          disabled={!draft.trim() || sending || loading || !enabled}
+          disabled={!draft.trim() || sending || loading || !canChat}
           aria-label="Gửi"
           title="Gửi"
           className="flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-full bg-brand-600 text-white transition hover:bg-brand-700 disabled:pointer-events-none disabled:opacity-50"
@@ -170,6 +172,35 @@ export function ChatPanel({
         </button>
       </form>
     </>
+  );
+}
+
+/** Điều khoản của Gemini API chỉ cho người từ 18 tuổi dùng, nên phải xác nhận trước khi chat. */
+function AdultGate({ onConfirm }: { onConfirm: () => Promise<void> }) {
+  const [saving, setSaving] = useState(false);
+  return (
+    <div className="mx-auto max-w-md py-6 text-center">
+      <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-ink text-lg font-extrabold text-sun-300">
+        18+
+      </span>
+      <h2 className="mt-4 text-xl font-extrabold text-ink">Bạn đã đủ 18 tuổi chưa?</h2>
+      <p className="mt-1.5 text-sm text-slate-600">
+        Chat AI dùng Gemini của Google và chỉ dành cho người từ 18 tuổi. Tin nhắn được gửi tới Google để trả lời, nên
+        bạn đừng viết thông tin riêng tư.
+      </p>
+      <button
+        type="button"
+        disabled={saving}
+        onClick={() => {
+          setSaving(true);
+          void onConfirm().finally(() => setSaving(false));
+        }}
+        className="btn btn-primary mt-5"
+      >
+        Tôi đã đủ 18 tuổi
+      </button>
+      <p className="mt-4 text-sm text-slate-600">Chưa đủ tuổi thì bạn vẫn học bài và ôn từ bình thường.</p>
+    </div>
   );
 }
 

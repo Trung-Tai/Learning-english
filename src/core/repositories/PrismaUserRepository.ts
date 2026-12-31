@@ -26,6 +26,15 @@ export class PrismaUserRepository implements IUserRepository {
     });
   }
 
+  async hasConfirmedAdult(id: string): Promise<boolean> {
+    const user = await this.db.user.findUnique({ where: { id }, select: { adultConfirmedAt: true } });
+    return Boolean(user?.adultConfirmedAt);
+  }
+
+  async confirmAdult(id: string): Promise<void> {
+    await this.db.user.updateMany({ where: { id, adultConfirmedAt: null }, data: { adultConfirmedAt: new Date() } });
+  }
+
   async countAll(): Promise<number> {
     return this.db.user.count();
   }

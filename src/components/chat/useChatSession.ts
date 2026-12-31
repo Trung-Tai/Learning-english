@@ -62,6 +62,7 @@ export function useChatSession({
   const { speakEnglish } = useApp();
 
   const [enabled, setEnabled] = useState<boolean | null>(null);
+  const [adultConfirmed, setAdultConfirmed] = useState(false);
   const [conversations, setConversations] = useState<ChatConversationDto[]>([]);
   const [activeId, setActiveId] = useState<string | null>(null);
   const [messages, setMessages] = useState<ChatMessageDto[]>([]);
@@ -86,6 +87,7 @@ export function useChatSession({
   const openIdRef = useRef<string | null>(null);
 
   const sending = pendingText !== null;
+  const canChat = Boolean(enabled) && adultConfirmed;
 
   const openConversation = useCallback(async (id: string) => {
     openIdRef.current = id;
@@ -113,11 +115,14 @@ export function useChatSession({
     let cancelled = false;
     const load = async () => {
       try {
-        const data = await callApi<{ enabled: boolean; conversations: ChatConversationDto[] }>(
-          "/api/v1/chat/conversations"
-        );
+        const data = await callApi<{
+          enabled: boolean;
+          adultConfirmed: boolean;
+          conversations: ChatConversationDto[];
+        }>("/api/v1/chat/conversations");
         if (cancelled) return;
         setEnabled(data.enabled);
+        setAdultConfirmed(data.adultConfirmed);
         setConversations(data.conversations);
         const first = options.current.pickConversation(data.conversations);
         if (first) await openConversation(first.id);
@@ -184,7 +189,7 @@ export function useChatSession({
 
   const send = async (text: string) => {
     const content = text.trim();
-    if (!content || sending || loading || !enabled) return;
+    if (!content || sending || loading || !canChat) return;
     recognitionRef.current?.abort();
     setError(null);
     setDraft("");
@@ -225,6 +230,16 @@ export function useChatSession({
       // Người học có thể đang gõ bài tập trong lúc chờ, nên không giành con trỏ của ô khác.
       const active = document.activeElement;
       if (!active || active === document.body || active.matches(":disabled")) inputRef.current?.focus();
+    }
+  };
+
+  const confirmAdult = async () => {
+    setError(null);
+    try {
+      await callApi("/api/v1/chat/adult-confirmation", { method: "POST" });
+      setAdultConfirmed(true);
+    } catch (e) {
+      setError(messageOf(e));
     }
   };
 
@@ -289,6 +304,8 @@ export function useChatSession({
 
   return {
     enabled,
+    canChat,
+    confirmAdult,
     conversations,
     activeId,
     messages,

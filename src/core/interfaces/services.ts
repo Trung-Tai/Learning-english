@@ -106,7 +106,11 @@ export interface ITutorAi {
 }
 
 export interface IChatService {
-  getOverview(userId: string): Promise<{ enabled: boolean; conversations: ChatConversationDto[] }>;
+  getOverview(
+    userId: string
+  ): Promise<{ enabled: boolean; adultConfirmed: boolean; conversations: ChatConversationDto[] }>;
+  /** Ghi nhận người dùng tự xác nhận đã đủ 18 tuổi; chưa xác nhận thì không gửi tin được. */
+  confirmAdult(userId: string): Promise<void>;
   getMessages(
     userId: string,
     conversationId: string,

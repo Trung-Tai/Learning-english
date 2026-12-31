@@ -1,5 +1,5 @@
-import { NotFoundError, ServiceUnavailableError, TooManyRequestsError, ValidationError } from "../errors/AppError";
-import type { IChatRepository } from "../interfaces/repositories";
+import { ForbiddenError, NotFoundError, ServiceUnavailableError, TooManyRequestsError, ValidationError } from "../errors/AppError";
+import type { IChatRepository, IUserRepository } from "../interfaces/repositories";
 import type { IChatService, ITutorAi } from "../interfaces/services";
 import type { ChatConversationDto, ChatMessageDto, StudyContextInput } from "../interfaces/types";
 
@@ -32,14 +32,22 @@ function toTitle(text: string): string {
 export class ChatService implements IChatService {
   constructor(
     private readonly chatRepo: IChatRepository,
+    private readonly userRepo: IUserRepository,
     private readonly tutor: ITutorAi
   ) {}
 
-  async getOverview(userId: string): Promise<{ enabled: boolean; conversations: ChatConversationDto[] }> {
-    return {
-      enabled: this.tutor.isConfigured(),
-      conversations: await this.chatRepo.listConversations(userId),
-    };
+  async getOverview(
+    userId: string
+  ): Promise<{ enabled: boolean; adultConfirmed: boolean; conversations: ChatConversationDto[] }> {
+    const [adultConfirmed, conversations] = await Promise.all([
+      this.userRepo.hasConfirmedAdult(userId),
+      this.chatRepo.listConversations(userId),
+    ]);
+    return { enabled: this.tutor.isConfigured(), adultConfirmed, conversations };
+  }
+
+  async confirmAdult(userId: string): Promise<void> {
+    await this.userRepo.confirmAdult(userId);
   }
 
   async getMessages(
@@ -58,6 +66,10 @@ export class ChatService implements IChatService {
   ): Promise<{ conversation: ChatConversationDto; messages: ChatMessageDto[] }> {
     if (!this.tutor.isConfigured()) {
       throw new ServiceUnavailableError("Chat AI chưa được bật trên máy chủ này.");
+    }
+    // Điều khoản của Gemini API không cho người dưới 18 tuổi dùng.
+    if (!(await this.userRepo.hasConfirmedAdult(userId))) {
+      throw new ForbiddenError("Chat AI chỉ dành cho người từ 18 tuổi. Bạn hãy tải lại trang và xác nhận tuổi trước.");
     }
     const memory = input.conversationId
       ? await this.requireConversation(userId, input.conversationId)

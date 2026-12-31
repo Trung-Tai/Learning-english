@@ -28,7 +28,7 @@ docker compose up --build -d
 2. **Settings → Environment Variables**, thêm cho môi trường Production:
    - `JWT_SECRET`: chuỗi ngẫu nhiên từ 32 ký tự, tạo riêng cho bản này
    - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: nếu muốn đăng nhập bằng Google
-   - `ANTHROPIC_API_KEY`: nếu muốn bật Chat AI
+   - `GEMINI_API_KEY`: nếu muốn bật Chat AI
    - Không thêm `NEXT_PUBLIC_APP_URL`, web tự lấy theo tên miền đang mở.
 3. **Google Cloud Console → Credentials**, thêm vào *Authorized redirect URIs*: `https://<tên-miền>/api/v1/auth/oauth/google/callback`
 4. **Deployments → Redeploy.** Biến môi trường chỉ có hiệu lực từ lần deploy sau. Bảng trong database được tạo tự động lúc build (`scripts/vercel-build.mjs`).
@@ -77,17 +77,19 @@ Từ mới chỉ được đánh dấu "đã thuộc" khi người học tự g�
 
 ## 6. Chat AI
 
-Trang `/chat` cho người học trò chuyện tiếng Anh với AI (Claude). AI trả lời theo trình độ, sửa lỗi từng tin kèm giải thích tiếng Việt, có bản dịch, nói bằng mic và đọc to câu trả lời. Đoạn chat lưu theo tài khoản; khi dài quá 40 tin, phần cũ được tóm tắt lại để AI vẫn nhớ ngữ cảnh.
+Trang `/chat` cho người học trò chuyện tiếng Anh với AI (Gemini). AI trả lời theo trình độ, sửa lỗi từng tin kèm giải thích tiếng Việt, có bản dịch, nói bằng mic và đọc to câu trả lời. Đoạn chat lưu theo tài khoản; khi dài quá 40 tin, phần cũ được tóm tắt lại để AI vẫn nhớ ngữ cảnh.
 
-Để bật, tạo API key trong [Claude Console](https://platform.claude.com/) (tính phí theo lượng dùng), điền vào `.env` rồi chạy lại `docker compose up -d web`:
+Điều khoản Gemini API không cho người dưới 18 tuổi dùng, nên người học phải xác nhận đủ 18 tuổi trước khi chat, và chat không hiện trong lộ trình THPT. Ở gói miễn phí, Google có thể dùng nội dung chat để cải thiện sản phẩm; gói trả phí thì không.
 
-- `ANTHROPIC_API_KEY` — để trống thì trang báo Chat AI chưa được bật
-- `CHAT_MODEL` — mặc định `claude-opus-5-6`
+Để bật, tạo API key trong [Google AI Studio](https://aistudio.google.com/apikey), điền vào `.env` rồi chạy lại `docker compose up -d web`:
+
+- `GEMINI_API_KEY` — để trống thì trang báo Chat AI chưa được bật
+- `GEMINI_MODEL` — mặc định `gemini-3.8-flash`
 - `CHAT_DAILY_LIMIT` — số tin tối đa mỗi người mỗi ngày, mặc định 100
 
 Nói bằng mic dùng tính năng nhận giọng nói có sẵn của Chrome/Edge; âm thanh do dịch vụ của trình duyệt xử lý và mic chỉ bật được qua `http://localhost` hoặc `https://`.
 
-Ngoài trang `/chat`, mọi trang đều có nút chat nổi ở góc dưới bên phải. Khi mở trong bài học, mỗi tin gửi kèm nội dung đang hiện trên màn hình và câu hoặc từ vừa bấm (`studyContext`, không lưu lại), để AI giải thích đúng chỗ đang học. Phần tử nào có thể hỏi riêng thì gắn `data-study-item`, xem `src/lib/studyFocus.ts`. Mỗi bài có một đoạn chat riêng. Khép khung chat trong lúc chờ thì AI vẫn trả lời tiếp, xong sẽ báo tin chưa đọc trên nút chat.
+Ngoài trang `/chat`, các trang khác (trừ lộ trình THPT) đều có nút chat nổi ở góc dưới bên phải. Khi mở trong bài học, mỗi tin gửi kèm nội dung đang hiện trên màn hình và câu hoặc từ vừa bấm (`studyContext`, không lưu lại), để AI giải thích đúng chỗ đang học. Phần tử nào có thể hỏi riêng thì gắn `data-study-item`, xem `src/lib/studyFocus.ts`. Mỗi bài có một đoạn chat riêng. Khép khung chat trong lúc chờ thì AI vẫn trả lời tiếp, xong sẽ báo tin chưa đọc trên nút chat.
 
 ---
 

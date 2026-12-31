@@ -24,6 +24,8 @@ export interface IUserRepository {
   findById(id: string): Promise<UserEntity | null>;
   findByEmail(email: string): Promise<UserEntity | null>;
   create(data: CreateUserInput): Promise<UserEntity>;
+  hasConfirmedAdult(id: string): Promise<boolean>;
+  confirmAdult(id: string): Promise<void>;
   countAll(): Promise<number>;
 }
 

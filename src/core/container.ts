@@ -1,4 +1,4 @@
-import { AnthropicTutor } from "./ai/AnthropicTutor";
+import { GeminiTutor } from "./ai/GeminiTutor";
 import { BcryptPasswordHasher } from "./auth/BcryptPasswordHasher";
 import { JoseTokenService } from "./auth/JoseTokenService";
 import {
@@ -47,5 +47,5 @@ export const authService = new AuthService(
 export const lessonService = new LessonService(lessonRepo);
 export const progressService = new ProgressService(progressRepo);
 export const reviewService = new ReviewService(lessonRepo, progressRepo);
-export const chatService = new ChatService(new PrismaChatRepository(prisma), new AnthropicTutor());
+export const chatService = new ChatService(new PrismaChatRepository(prisma), userRepo, new GeminiTutor());
 export const analyticsService = new AnalyticsService(analyticsRepo);

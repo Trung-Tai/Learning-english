@@ -3,6 +3,7 @@
 import { ChevronDown, Loader2, MessageCircle, MessageSquarePlus, Volume2, VolumeX, X } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { isChatHidden } from "@/lib/chatAccess";
 import {
   captureStudyContext,
   clearStudyItem,
@@ -35,7 +36,7 @@ type Notice = { kind: "reply" | "error"; text: string };
 /** Thời gian hiện câu trả lời xem trước cạnh nút chat; sau đó chỉ còn chấm báo chưa đọc. */
 const PREVIEW_MS = 12000;
 
-/** Nút chat nổi có ở mọi trang (trừ trang Chat AI); mở ra thành khung chat nổi trên bài học. */
+/** Nút chat nổi có ở mọi trang (trừ trang Chat AI và lộ trình THPT); mở ra thành khung chat nổi trên bài học. */
 export function TutorDock() {
   const { user } = useApp();
   return user ? <Dock key={user.id} userId={user.id} /> : null;
@@ -51,7 +52,7 @@ function Dock({ userId }: { userId: string }) {
   const [unread, setUnread] = useState<Notice | null>(null);
   const [showPreview, setShowPreview] = useState(false);
 
-  const available = !HIDDEN_ON.some((path) => pathname.startsWith(path));
+  const available = !isChatHidden(pathname) && !HIDDEN_ON.some((path) => pathname.startsWith(path));
   const visible = available && open;
   const visibleRef = useRef(visible);
   useEffect(() => {
@@ -212,7 +213,7 @@ function DockChat({
     visible: open,
     initialMicLang: "vi",
   });
-  const { enabled, loading, sending, messages, autoSpeak, inputRef, scrollRef } = chat;
+  const { canChat, loading, sending, messages, autoSpeak, inputRef, scrollRef } = chat;
 
   useEffect(() => {
     const box = scrollRef.current;
@@ -226,8 +227,8 @@ function DockChat({
 
   useEffect(() => {
     // Trên điện thoại không tự mở bàn phím, để còn thấy bài.
-    if (open && enabled && window.matchMedia("(pointer: fine)").matches) inputRef.current?.focus({ preventScroll: true });
-  }, [open, enabled, inputRef]);
+    if (open && canChat && window.matchMedia("(pointer: fine)").matches) inputRef.current?.focus({ preventScroll: true });
+  }, [open, canChat, inputRef]);
 
   const close = () => {
     chat.stopMic();
@@ -236,7 +237,7 @@ function DockChat({
   };
 
   const prompts = place ? LESSON_PROMPTS : GENERAL_PROMPTS;
-  const canAsk = Boolean(enabled) && !loading && !sending;
+  const canAsk = canChat && !loading && !sending;
 
   return (
     <aside
@@ -274,7 +275,7 @@ function DockChat({
         starters={[]}
         placeholder={place ? "Hỏi về bài đang học..." : "Viết câu hỏi..."}
         composerTop={
-          enabled && (
+          canChat && (
             <div className="space-y-2 border-t border-slate-200 p-3">
               {item && (
                 <div className="flex items-center gap-1 rounded-xl bg-sun-100 py-1 pr-1 pl-3 text-xs text-ink">
