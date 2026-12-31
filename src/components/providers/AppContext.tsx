@@ -3,6 +3,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import type { SafeUserDto } from "@/core/interfaces/types";
 import { apiFetch } from "@/lib/apiFetch";
+import { pickEnglishVoice, splitForSpeech } from "@/lib/englishVoice";
 
 interface AppContextValue {
   user: SafeUserDto | null;
@@ -65,20 +66,23 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const speakEnglish = useCallback((text: string, rate = 0.95) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
     window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "en-US";
-    utterance.rate = rate;
-    const voices = window.speechSynthesis.getVoices();
-    const preferred =
-      voices.find((v) => v.lang.startsWith("en-US") && v.name.includes("Natural")) ??
-      voices.find((v) => v.lang.startsWith("en-US")) ??
-      voices.find((v) => v.lang.startsWith("en"));
-    if (preferred) utterance.voice = preferred;
-    window.speechSynthesis.speak(utterance);
+    const voice = pickEnglishVoice(window.speechSynthesis.getVoices());
+    for (const part of splitForSpeech(text)) {
+      const utterance = new SpeechSynthesisUtterance(part);
+      utterance.lang = voice?.lang ?? "en-US";
+      utterance.rate = rate;
+      if (voice) utterance.voice = voice;
+      window.speechSynthesis.speak(utterance);
+    }
   }, []);
 
   const setActiveStudyContext = useCallback((ctx: { track?: string | null; unitId?: string | null }) => {
     studyContextRef.current = ctx;
+  }, []);
+
+  useEffect(() => {
+    // Trình duyệt tải danh sách giọng chậm; gọi trước để lần bấm loa đầu tiên đã có giọng nữ.
+    window.speechSynthesis?.getVoices();
   }, []);
 
   useEffect(() => {
