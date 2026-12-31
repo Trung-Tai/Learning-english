@@ -85,6 +85,7 @@ Trang `/chat` cho người học trò chuyện tiếng Anh với AI (Gemini). AI
 
 - `GEMINI_API_KEY` — để trống thì trang báo Chat AI chưa được bật
 - `GEMINI_MODEL` — mặc định `gemini-3.8-flash`
+- `GEMINI_FALLBACK_MODEL` — mặc định `gemini-3.5-flash-lite`, dùng khi bản chính quá 10 giây chưa trả lời, quá tải hoặc hết lượt
 - `CHAT_DAILY_LIMIT` — số tin tối đa mỗi người mỗi ngày, mặc định 100
 
 Nói bằng mic dùng tính năng nhận giọng nói có sẵn của Chrome/Edge; âm thanh do dịch vụ của trình duyệt xử lý và mic chỉ bật được qua `http://localhost` hoặc `https://`.

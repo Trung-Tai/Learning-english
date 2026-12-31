@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { NextResponse, type NextRequest } from "next/server";
 import { oauthRegistry } from "@/core/container";
-import { getAppOrigin } from "@/core/http/appOrigin";
+import { getAppOrigin, getMainSiteUrl } from "@/core/http/appOrigin";
 import { redirectToLoginError } from "@/core/http/oauthError";
 
 export async function GET(
@@ -9,6 +9,10 @@ export async function GET(
   context: { params: Promise<{ provider: string }> }
 ) {
   try {
+    // Phải chuyển trước khi đặt cookie state, vì cookie chỉ dùng được ở địa chỉ đã đặt.
+    const mainSite = getMainSiteUrl(req);
+    if (mainSite) return NextResponse.redirect(mainSite);
+
     const { provider: providerName } = await context.params;
     const provider = oauthRegistry.getProvider(providerName);
 

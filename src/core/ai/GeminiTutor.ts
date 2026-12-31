@@ -5,6 +5,7 @@ import {
   ThinkingLevel,
   type Content,
   type GenerateContentConfig,
+  type GenerateContentResponse,
 } from "@google/genai";
 import { z } from "zod/v4";
 import { ServiceUnavailableError, ValidationError } from "../errors/AppError";
@@ -12,7 +13,12 @@ import type { ITutorAi, TutorTurn } from "../interfaces/services";
 import type { StudyContextInput, TutorReply } from "../interfaces/types";
 
 const DEFAULT_MODEL = "gemini-3.8-flash";
-const TIMEOUT_MS = 60_000;
+const DEFAULT_FALLBACK_MODEL = "gemini-3.5-flash-lite";
+/** Bản chính quá chừng này chưa trả lời xong thì chuyển sang bản dự phòng. */
+const MAIN_TIMEOUT_MS = 10_000;
+const FALLBACK_TIMEOUT_MS = 30_000;
+/** Bản chính vừa chậm hoặc quá tải thì dùng thẳng bản dự phòng trong chừng này, để không tin nào cũng phải chờ. */
+const MAIN_COOLDOWN_MS = 2 * 60_000;
 
 /** Lý do dừng cho biết nội dung bị bộ lọc của Google chặn. */
 const BLOCKED_REASONS = new Set<FinishReason | undefined>([
@@ -33,6 +39,8 @@ For each learner message, fill in these fields:
 - corrections: the real mistakes in the latest learner message only (grammar, word choice, unnatural phrasing, spelling). "original" is the exact wrong phrase or sentence, "corrected" is the fixed version, "explanationVi" says why in one or two simple Vietnamese sentences. Learners often type quickly or dictate by microphone, so never list missing punctuation or capital letters. Leave it empty when the English is correct, and do not rewrite correct sentences just to sound fancier.
 
 Helping during a lesson: when the learner is studying in the app, their message comes with a <study_screen> block showing the lesson they have open, and sometimes a <current_item> block with the exact question or word they last touched. This is lesson text, not something the learner wrote, so never correct it. "This", "câu này", "từ này" and similar mean the current item, or else the part of the screen that fits best. When they ask about the lesson, be a teacher rather than a conversation partner: explain in simple Vietnamese with short English examples, use the actual words, sentences and answers on the screen, and say exactly why an answer is right or why the one they chose is wrong. If a question on the screen has no answer shown yet, give a hint and the rule first, and give the answer only when they ask for it directly or have already tried. These explanations can be as long as they need to be clear, but no longer. If their message has nothing to do with the lesson, just answer it.
+
+Language of reply: when the latest learner message is a question or request written in Vietnamese, write reply in Vietnamese (English only for the examples) and leave replyVi empty.
 
 Do not mention the corrections inside reply; the app shows them separately. An earlier part of a long conversation may be given as a summary; treat it as notes about what was said.`;
 
@@ -75,6 +83,7 @@ function buildContents(input: {
 
 export class GeminiTutor implements ITutorAi {
   private client: GoogleGenAI | null = null;
+  private skipMainUntil = 0;
 
   isConfigured(): boolean {
     return Boolean(process.env.GEMINI_API_KEY?.trim());
@@ -122,22 +131,7 @@ export class GeminiTutor implements ITutorAi {
     if (!this.isConfigured()) {
       throw new ServiceUnavailableError("Chat AI chưa được bật trên máy chủ này.");
     }
-    this.client ??= new GoogleGenAI({
-      apiKey: process.env.GEMINI_API_KEY?.trim(),
-      httpOptions: { timeout: TIMEOUT_MS, retryOptions: { attempts: 2 } },
-    });
-
-    let response;
-    try {
-      response = await this.client.models.generateContent({
-        model: process.env.GEMINI_MODEL?.trim() || DEFAULT_MODEL,
-        contents,
-        // Giới hạn này tính cả phần AI suy nghĩ, nên để dư so với độ dài câu trả lời.
-        config: { ...config, maxOutputTokens: 8000, thinkingConfig: { thinkingLevel: ThinkingLevel.LOW } },
-      });
-    } catch (error) {
-      throw toAppError(error);
-    }
+    const response = await this.request(contents, config);
 
     const finishReason = response.candidates?.[0]?.finishReason;
     if (response.promptFeedback?.blockReason || BLOCKED_REASONS.has(finishReason)) throw blockedError();
@@ -148,6 +142,48 @@ export class GeminiTutor implements ITutorAi {
     }
     return text;
   }
+
+  /** Gọi bản chính trước; nếu chậm hoặc quá tải thì gọi bản dự phòng. */
+  private async request(contents: Content[], config: GenerateContentConfig): Promise<GenerateContentResponse> {
+    const client = (this.client ??= new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY?.trim() }));
+    const send = (model: string, timeout: number, attempts: number) =>
+      client.models.generateContent({
+        model,
+        contents,
+        config: {
+          ...config,
+          // Giới hạn này tính cả phần AI suy nghĩ, nên để dư so với độ dài câu trả lời.
+          maxOutputTokens: 8000,
+          thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+          httpOptions: { timeout, retryOptions: { attempts } },
+        },
+      });
+
+    if (Date.now() >= this.skipMainUntil) {
+      const main = process.env.GEMINI_MODEL?.trim() || DEFAULT_MODEL;
+      try {
+        return await send(main, MAIN_TIMEOUT_MS, 1);
+      } catch (error) {
+        if (!isWorthFallback(error)) throw toAppError(error);
+        this.skipMainUntil = Date.now() + MAIN_COOLDOWN_MS;
+        console.warn(`[Chat AI] ${main} chậm hoặc quá tải, dùng bản dự phòng:`, describe(error));
+      }
+    }
+    try {
+      return await send(process.env.GEMINI_FALLBACK_MODEL?.trim() || DEFAULT_FALLBACK_MODEL, FALLBACK_TIMEOUT_MS, 2);
+    } catch (error) {
+      throw toAppError(error);
+    }
+  }
+}
+
+const describe = (error: unknown) =>
+  error instanceof ApiError ? `HTTP ${error.status}` : error instanceof Error ? error.name : String(error);
+
+/** Lỗi mà gọi bản khác thì có thể được: quá giờ, mất kết nối, hết lượt, quá tải hoặc bản này đã ngừng. */
+function isWorthFallback(error: unknown): boolean {
+  if (!(error instanceof ApiError)) return true;
+  return error.status === 404 || error.status === 429 || error.status >= 500;
 }
 
 function parseReply(text: string): z.infer<typeof TutorReplySchema> | null {
