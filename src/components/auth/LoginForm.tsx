@@ -4,10 +4,23 @@ import { KeyRound, Lock, Mail } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 
-export function LoginForm({ next }: { next: string }) {
+const PROVIDER_LABELS: Record<string, string> = { google: "Google", github: "GitHub" };
+
+export function LoginForm({
+  next,
+  providers,
+  oauthFailed,
+}: {
+  next: string;
+  /** Các cách đăng nhập nhanh đã được cấu hình trên máy chủ. */
+  providers: string[];
+  oauthFailed: boolean;
+}) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(
+    oauthFailed ? "Chưa đăng nhập được bằng tài khoản ngoài. Bạn thử lại hoặc dùng email nhé." : null
+  );
   const [submitting, setSubmitting] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -93,26 +106,22 @@ export function LoginForm({ next }: { next: string }) {
         </button>
       </form>
 
-      <div className="my-5 flex items-center gap-3 text-xs text-slate-400">
-        <div className="h-px flex-1 bg-slate-200" />
-        <span>hoặc tiếp tục với</span>
-        <div className="h-px flex-1 bg-slate-200" />
-      </div>
-
-      <div className="grid grid-cols-2 gap-2.5">
-        <a
-          href="/api/v1/auth/oauth/google"
-          className="btn btn-ghost py-2.5"
-        >
-          Google
-        </a>
-        <a
-          href="/api/v1/auth/oauth/github"
-          className="btn btn-ghost py-2.5"
-        >
-          GitHub
-        </a>
-      </div>
+      {providers.length > 0 && (
+        <>
+          <div className="my-5 flex items-center gap-3 text-xs text-slate-400">
+            <div className="h-px flex-1 bg-slate-200" />
+            <span>hoặc tiếp tục với</span>
+            <div className="h-px flex-1 bg-slate-200" />
+          </div>
+          <div className="flex gap-2.5">
+            {providers.map((name) => (
+              <a key={name} href={`/api/v1/auth/oauth/${name}`} className="btn btn-ghost flex-1 py-2.5">
+                {PROVIDER_LABELS[name] ?? name}
+              </a>
+            ))}
+          </div>
+        </>
+      )}
 
       <p className="mt-6 text-center text-sm text-slate-600">
         Chưa có tài khoản?{" "}

@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { NextResponse, type NextRequest } from "next/server";
 import { oauthRegistry } from "@/core/container";
-import { handleApiError } from "@/core/http/apiResponse";
+import { redirectToLoginError } from "@/core/http/oauthError";
 
 export async function GET(
   req: NextRequest,
@@ -25,6 +25,6 @@ export async function GET(
     });
     return res;
   } catch (error) {
-    return handleApiError(error);
+    return redirectToLoginError(req, error);
   }
 }

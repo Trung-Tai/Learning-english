@@ -1,8 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { authService, oauthRegistry } from "@/core/container";
 import { ValidationError } from "@/core/errors/AppError";
-import { handleApiError } from "@/core/http/apiResponse";
 import { setAuthCookies } from "@/core/http/cookies";
+import { redirectToLoginError } from "@/core/http/oauthError";
 
 export async function GET(
   req: NextRequest,
@@ -30,6 +30,6 @@ export async function GET(
     res.cookies.set("engpath_oauth_state", "", { maxAge: 0, path: "/" });
     return res;
   } catch (error) {
-    return handleApiError(error);
+    return redirectToLoginError(req, error);
   }
 }

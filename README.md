@@ -22,6 +22,17 @@ docker compose up --build -d
 - Web Next.js: `http://localhost:3311`
 - PostgreSQL 16: `localhost:5432` (tự chạy `prisma db push` khi container khởi động)
 
+### Deploy lên Vercel
+
+1. **Database:** trong project trên Vercel mở **Storage** → tạo Postgres (Neon) → **Connect** vào project. Vercel tự thêm `DATABASE_URL`.
+2. **Settings → Environment Variables**, thêm cho môi trường Production:
+   - `JWT_SECRET`: chuỗi ngẫu nhiên từ 32 ký tự, tạo riêng cho bản này
+   - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: nếu muốn đăng nhập bằng Google
+   - `ANTHROPIC_API_KEY`: nếu muốn bật Chat AI
+   - Không thêm `NEXT_PUBLIC_APP_URL`, web tự lấy theo tên miền đang mở.
+3. **Google Cloud Console → Credentials**, thêm vào *Authorized redirect URIs*: `https://<tên-miền>/api/v1/auth/oauth/google/callback`
+4. **Deployments → Redeploy.** Biến môi trường chỉ có hiệu lực từ lần deploy sau. Bảng trong database được tạo tự động lúc build (`scripts/vercel-build.mjs`).
+
 ---
 
 ## 3. Chạy phát triển local (không dùng Docker cho Web)
